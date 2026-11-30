@@ -1,0 +1,8 @@
+node_modules
+.next
+.env*
+*.tsbuildinfo
+next-env.d.ts
+# личные медицинские документы и сырые материалы не коммитим
+docs/reference/pdf/
+docs/reference/screens/
