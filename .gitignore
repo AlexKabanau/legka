@@ -9,3 +9,6 @@ docs/reference/screens/
 
 # генерируется скриптом при сборке
 public/manifest.webmanifest
+
+# сырой архив USDA (сотни МБ) не коммитим; нужный срез лежит в src/data/usda-subset.json
+docs/reference/usda/

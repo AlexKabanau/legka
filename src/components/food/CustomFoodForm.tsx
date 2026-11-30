@@ -65,12 +65,12 @@ export default function CustomFoodForm({
 
       <div className="mt-4 text-xs tracking-widest text-gray-400">К КАКОЙ ГРУППЕ ОТНОСИТСЯ</div>
       <div className="mt-2 grid grid-cols-3 gap-2">
-        {([['protein', 'Белки'], ['fat', 'Жиры'], ['carb', 'Углеводы']] as const).map(([k, l]) => (
+        {([['protein', 'Белки'], ['fat', 'Жиры'], ['carb', 'Углеводы'], ['veggie', 'Овощи'], ['combo', 'Комбо']] as const).map(([k, l]) => (
           <button key={k} type="button" onClick={() => { setManualCat(true); setD((x) => ({ ...x, category: k })); }}
             className={`rounded-2xl py-3 ${d.category === k ? 'bg-brand text-white' : 'bg-white'}`}>{l}</button>
         ))}
       </div>
-      <p className="mt-1 text-xs text-gray-400">От группы зависит, к какой части приёма пищи продукт относится в подсказках «нужно съесть».</p>
+      <p className="mt-1 text-xs text-gray-400">От группы зависит, где продукт показан в плане. «Комбо» — готовые блюда, они не входят в квоты «нужно съесть».</p>
 
       <label className="card mt-4 flex items-center justify-between p-4">
         <span><span className="block">Штучный продукт</span><span className="block text-xs text-gray-400">яйцо, банан — вводить по штукам</span></span>

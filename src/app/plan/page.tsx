@@ -189,11 +189,36 @@ export default function PlanPage() {
 
       <section className="mt-4 overflow-hidden rounded-3xl bg-white shadow-sm">
         <div className="flex items-center justify-between p-4">
+          <div className="font-display text-xl">{CATEGORY_TITLES.combo.emoji} {CATEGORY_TITLES.combo.title}</div>
+          <div className="text-sm text-gray-400">{Math.round(slotEntries.filter((e) => groupById(e.groupId)?.category === 'combo').reduce((s, e) => s + e.grams, 0))} г</div>
+        </div>
+        {slotEntries.filter((e) => groupById(e.groupId)?.category === 'combo').map((e) => {
+          const g = groupById(e.groupId)!;
+          return (
+            <div key={e.id} className="flex items-center gap-3 bg-sky-50 px-4 py-2">
+              <span className="text-3xl">{g.emoji}</span>
+              <div className="flex-1"><div>{g.name}</div><div className="text-sm text-gray-400">{e.grams} г · {Math.round((g.kcal * e.grams) / 100)} ккал</div></div>
+              <button onClick={() => removeEntry(p.slug, date, e.id)} aria-label="Убрать"><X size={20} className="text-gray-400" /></button>
+            </div>
+          );
+        })}
+        {myFoods.filter((g) => g.category === 'combo').map((g) => (
+          <button key={g.id} onClick={() => setAdding(g)} className="flex w-full items-center gap-3 px-4 py-2 text-left">
+            <span className="text-3xl">{g.emoji}</span>
+            <div className="flex-1"><div>{g.name}</div><div className="text-sm text-gray-400">{g.kcal} ккал/100 г</div></div>
+            <Plus size={20} className="text-gray-400" />
+          </button>
+        ))}
+        <p className="p-3 text-xs text-gray-500">Готовые блюда и сложные продукты (пирог, пицца, суши). Их состава у нас нет — заведите продукт по этикетке через «Найти / свой продукт» и отметьте «Комбо».</p>
+      </section>
+
+      <section className="mt-4 overflow-hidden rounded-3xl bg-white shadow-sm">
+        <div className="flex items-center justify-between p-4">
           <div className="font-display text-xl">{CATEGORY_TITLES.veggie.emoji} {CATEGORY_TITLES.veggie.title}</div>
           <div className="text-sm text-gray-400">{Math.round(slotEntries.filter((e) => groupById(e.groupId)?.category === 'veggie').reduce((s, e) => s + e.grams, 0))} г</div>
         </div>
         <div className="bg-[#ECFDF5]">
-          {FOOD_GROUPS.filter((g) => g.category === 'veggie').map((g) => (
+          {[...FOOD_GROUPS, ...myFoods].filter((g) => g.category === 'veggie').map((g) => (
             <div key={g.id}>
               {slotEntries.filter((e) => e.groupId === g.id).map((e) => (
                 <div key={e.id} className="flex items-center gap-3 bg-sky-100 px-4 py-2">

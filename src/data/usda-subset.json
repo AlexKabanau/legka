@@ -1,0 +1,146 @@
+[
+ {
+  "id": 169228,
+  "name": "Eggplant, raw",
+  "kcal": 25.0,
+  "p": 0.98,
+  "f": 0.18,
+  "c": 5.88,
+  "fiber": 3.0
+ },
+ {
+  "id": 170393,
+  "name": "Carrots, raw",
+  "kcal": 41.0,
+  "p": 0.93,
+  "f": 0.24,
+  "c": 9.58,
+  "fiber": 2.8
+ },
+ {
+  "id": 169145,
+  "name": "Beets, raw",
+  "kcal": 43.0,
+  "p": 1.61,
+  "f": 0.17,
+  "c": 9.56,
+  "fiber": 2.8
+ },
+ {
+  "id": 169276,
+  "name": "Radishes, raw",
+  "kcal": 16.0,
+  "p": 0.68,
+  "f": 0.1,
+  "c": 3.4,
+  "fiber": 1.6
+ },
+ {
+  "id": 169988,
+  "name": "Celery, raw",
+  "kcal": 14.0,
+  "p": 0.69,
+  "f": 0.17,
+  "c": 2.97,
+  "fiber": 1.6
+ },
+ {
+  "id": 170000,
+  "name": "Onions, raw",
+  "kcal": 40.0,
+  "p": 1.1,
+  "f": 0.1,
+  "c": 9.34,
+  "fiber": 1.7
+ },
+ {
+  "id": 168448,
+  "name": "Pumpkin, raw",
+  "kcal": 26.0,
+  "p": 1.0,
+  "f": 0.1,
+  "c": 6.5,
+  "fiber": 0.5
+ },
+ {
+  "id": 169096,
+  "name": "Olives, pickled, canned or bottled, green",
+  "kcal": 145.0,
+  "p": 1.03,
+  "f": 15.32,
+  "c": 3.84,
+  "fiber": 3.3
+ },
+ {
+  "id": 169094,
+  "name": "Olives, ripe, canned (small-extra large)",
+  "kcal": 116.0,
+  "p": 0.84,
+  "f": 10.9,
+  "c": 6.04,
+  "fiber": 1.6
+ },
+ {
+  "id": 171009,
+  "name": "Salad dressing, mayonnaise, regular",
+  "kcal": 680.0,
+  "p": 0.96,
+  "f": 74.85,
+  "c": 0.57,
+  "fiber": 0.0
+ },
+ {
+  "id": 171257,
+  "name": "Cream, sour, cultured",
+  "kcal": 198.0,
+  "p": 2.44,
+  "f": 19.35,
+  "c": 4.63,
+  "fiber": 0.0
+ },
+ {
+  "id": 168893,
+  "name": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)",
+  "kcal": 340.0,
+  "p": 13.21,
+  "f": 2.5,
+  "c": 71.97,
+  "fiber": 10.7
+ },
+ {
+  "id": 172688,
+  "name": "Bread, whole-wheat, commercially prepared",
+  "kcal": 252.0,
+  "p": 12.45,
+  "f": 3.5,
+  "c": 42.71,
+  "fiber": 6.0
+ },
+ {
+  "id": 169640,
+  "name": "Honey",
+  "kcal": 304.0,
+  "p": 0.3,
+  "f": 0.0,
+  "c": 82.4,
+  "fiber": 0.2
+ },
+ {
+  "id": 170273,
+  "name": "Chocolate, dark, 70-85% cacao solids",
+  "kcal": 598.0,
+  "p": 7.79,
+  "f": 42.63,
+  "c": 45.9,
+  "fiber": 10.9
+ },
+ {
+  "id": 167995,
+  "name": "Candies, marshmallows",
+  "kcal": 318.0,
+  "p": 1.8,
+  "f": 0.2,
+  "c": 81.3,
+  "fiber": 0.1
+ }
+]

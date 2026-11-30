@@ -66,6 +66,27 @@ export const FOOD_GROUPS: FoodGroup[] = [
   { id: 'veg-zucchini', name: 'Кабачок', category: 'veggie', light: 'green', kcal: 17, p: 1.21, f: 0.32, c: 3.11, fiber: 1.0, emoji: '🥒', source: 'USDA 169291 Squash, summer, zucchini, raw' },
   { id: 'veg-spinach', name: 'Шпинат', category: 'veggie', light: 'green', kcal: 23, p: 2.86, f: 0.39, c: 3.63, fiber: 2.2, emoji: '🌿', source: 'USDA 168462 Spinach, raw' },
   { id: 'veg-broccoli', name: 'Брокколи', category: 'veggie', light: 'green', kcal: 34, p: 2.82, f: 0.37, c: 6.64, fiber: 2.6, emoji: '🥦', source: 'USDA 170379 Broccoli, raw' },
+
+  // --- Добавлено из локального архива USDA FoodData Central (SR Legacy, CSV 2026-10-29) ---
+  // Светофор у шоколада и мёда в ТЗ не уточнён («жёлтые и красные»): стоит жёлтый — ДОПУЩЕНИЕ, поменять при необходимости.
+  { id: 'veg-eggplant', name: "Баклажан", category: 'veggie', light: 'green', kcal: 25, p: 0.98, f: 0.18, c: 5.88, fiber: 3, emoji: '🍆', source: 'USDA 169228 Eggplant, raw' },
+  { id: 'veg-carrot', name: "Морковь", category: 'veggie', light: 'green', kcal: 41, p: 0.93, f: 0.24, c: 9.58, fiber: 2.8, emoji: '🥕', source: 'USDA 170393 Carrots, raw' },
+  { id: 'veg-beet', name: "Свёкла", category: 'veggie', light: 'green', kcal: 43, p: 1.61, f: 0.17, c: 9.56, fiber: 2.8, emoji: '🟣', source: 'USDA 169145 Beets, raw' },
+  { id: 'veg-radish', name: "Редис", category: 'veggie', light: 'green', kcal: 16, p: 0.68, f: 0.1, c: 3.4, fiber: 1.6, emoji: '🌱', source: 'USDA 169276 Radishes, raw' },
+  { id: 'veg-celery', name: "Сельдерей", category: 'veggie', light: 'green', kcal: 14, p: 0.69, f: 0.17, c: 2.97, fiber: 1.6, emoji: '🌿', source: 'USDA 169988 Celery, raw' },
+  { id: 'veg-onion', name: "Лук репчатый", category: 'veggie', light: 'green', kcal: 40, p: 1.1, f: 0.1, c: 9.34, fiber: 1.7, emoji: '🧅', source: 'USDA 170000 Onions, raw' },
+  { id: 'veg-pumpkin', name: "Тыква", category: 'veggie', light: 'green', kcal: 26, p: 1, f: 0.1, c: 6.5, fiber: 0.5, emoji: '🎃', source: 'USDA 168448 Pumpkin, raw' },
+  { id: 'olives-green', name: "Оливки", category: 'fat', light: 'yellow', kcal: 145, p: 1.03, f: 15.32, c: 3.84, fiber: 3.3, emoji: '🫒', source: 'USDA 169096 Olives, pickled, canned or bottled, green' },
+  { id: 'olives-black', name: "Маслины", category: 'fat', light: 'yellow', kcal: 116, p: 0.84, f: 10.9, c: 6.04, fiber: 1.6, emoji: '🫒', source: 'USDA 169094 Olives, ripe, canned (small-extra large)' },
+  { id: 'mayo', name: "Майонез", category: 'fat', light: 'yellow', kcal: 680, p: 0.96, f: 74.85, c: 0.57, fiber: 0, emoji: '🥄', source: 'USDA 171009 Salad dressing, mayonnaise, regular' },
+  { id: 'sour-cream-20', name: "Сметана 20%", category: 'fat', light: 'yellow', kcal: 198, p: 2.44, f: 19.35, c: 4.63, fiber: 0, emoji: '🥄', source: 'USDA 171257 Cream, sour, cultured' },
+  { id: 'flour', name: "Мука", category: 'carb', light: 'yellow', kcal: 340, p: 13.21, f: 2.5, c: 71.97, fiber: 10.7, emoji: '🌾', source: 'USDA 168893 Wheat flour, whole-grain (Includes foods for USD' },
+  { id: 'bread', name: "Хлеб", category: 'carb', light: 'yellow', kcal: 252, p: 12.45, f: 3.5, c: 42.71, fiber: 6, emoji: '🍞', source: 'USDA 172688 Bread, whole-wheat, commercially prepared' },
+  { id: 'honey', name: "Мёд", category: 'carb', light: 'yellow', kcal: 304, p: 0.3, f: 0, c: 82.4, fiber: 0.2, emoji: '🍯', source: 'USDA 169640 Honey' },
+  { id: 'dark-chocolate', name: "Горький шоколад", category: 'carb', light: 'yellow', kcal: 598, p: 7.79, f: 42.63, c: 45.9, fiber: 10.9, emoji: '🍫', source: 'USDA 170273 Chocolate, dark, 70-85% cacao solids' },
+  { id: 'marshmallow', name: "Зефир", category: 'carb', light: 'yellow', kcal: 318, p: 1.8, f: 0.2, c: 81.3, fiber: 0.1, emoji: '🍡', source: 'USDA 167995 Candies, marshmallows' },
+  { id: 'kefir', name: 'Кефир, ряженка до 3,2%', category: 'protein', light: 'green', kcal: 55, p: 3, f: 2.5, c: 4, fiber: 0, emoji: '🥛', source: 'ТЗ, раздел 6.1' },
+  { id: 'veg-juice', name: 'Овощной сок', category: 'carb', light: 'yellow', kcal: 28, p: 1, f: 0, c: 6, fiber: 0.8, emoji: '🧃', source: 'ТЗ, раздел 6.1 («Местное Известное»); цвет — по скрину оригинала' },
 ];
 
 export const CATEGORY_TITLES: Record<MacroCategory, { title: string; emoji: string }> = {

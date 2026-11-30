@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { amountText, nearestVariant, parseKey, scaleFactor, searchText, type Recipe } from './recipes';
-import { gramsOf, mapVariant, matchGroup } from './match';
+import { gramsOf, isComposite, mapVariant, matchGroup } from './match';
 
 describe('выбор варианта и масштаб', () => {
   const keys = ['cutting:1200', 'cutting:1400', 'cutting:1600', 'cutting:1800', 'keto:1400'];
@@ -99,9 +99,9 @@ describe('сопоставление с справочником', () => {
   });
 
   it('значимое без группы попадает в skipped, мелочь молча', () => {
-    const r = mapVariant({ i: { p: [], f: [], c: [{ n: 'Баклажан', g: 200 }], o: [{ n: 'Соль' }] } }, 1);
+    const r = mapVariant({ i: { p: [], f: [], c: [{ n: 'Гранатовый сок', g: 200 }], o: [{ n: 'Соль' }] } }, 1);
     expect(r.items).toEqual([]);
-    expect(r.skipped).toEqual(['Баклажан']);
+    expect(r.skipped).toEqual(['Гранатовый сок']);
   });
 });
 
@@ -131,10 +131,10 @@ describe('овощи в справочнике', () => {
     ['Капуста белокочанная', 'veg-cabbage'],
     ['Листья салата', 'veg-greens'],
   ])('%s → %s', (name, id) => expect(matchGroup(name)).toBe(id));
-  it('цветная, брюссельская капуста и зелёный лук не подменяются', () => {
+  it('цветная и брюссельская капуста не подменяются белокочанной', () => {
     expect(matchGroup('Цветная капуста')).toBeNull();
     expect(matchGroup('Брюссельская капуста')).toBeNull();
-    expect(matchGroup('Зелёный лук')).toBeNull();
+    expect(matchGroup('Зелёный лук')).toBe('veg-onion');
   });
   it('«лён» и «чиа» ловятся как слова, но не внутри «зелёный»', () => {
     expect(matchGroup('Семена льна')).toBe('nuts');
@@ -147,5 +147,71 @@ describe('овощи в справочнике', () => {
     const r = mapVariant({ i: { p: [], f: [], c: [], o: [{ n: 'Огурец', g: 150 }, { n: 'Помидор', g: 100 }] } }, 1);
     expect(r.items.map((x) => x.groupId).sort()).toEqual(['veg-cucumber', 'veg-tomato']);
     expect(r.skipped).toEqual([]);
+  });
+});
+
+describe('продукты из USDA в сопоставлении', () => {
+  it.each([
+    ['Майонез', 'mayo'],
+    ['Кефир', 'kefir'],
+    ['Ряженка', 'kefir'],
+    ['Оливки', 'olives-green'],
+    ['Маслины', 'olives-black'],
+    ['Горький шоколад', 'dark-chocolate'],
+    ['Шоколад без добавок (лучше темный)', 'dark-chocolate'],
+    ['Мед', 'honey'],
+    ['Мёд', 'honey'],
+    ['Мед жидкий', 'honey'],
+    ['Овощной сок', 'veg-juice'],
+    ['Мука', 'flour'],
+    ['Хлеб', 'bread'],
+    ['Тостовый хлеб', 'bread'],
+    ['Лаваш тонкий', 'bread'],
+    ['Баклажан', 'veg-eggplant'],
+    ['Баклажаны', 'veg-eggplant'],
+    ['Морковь', 'veg-carrot'],
+    ['Свекла вареная', 'veg-beet'],
+    ['Редис', 'veg-radish'],
+    ['Тыква', 'veg-pumpkin'],
+    ['Лук', 'veg-onion'],
+    ['Лук репчатый', 'veg-onion'],
+    ['Красный лук', 'veg-onion'],
+    ['Сметана 20%', 'sour-cream-20'],
+    ['Сметана', 'sour-cream'],
+    ['Хлебцы', 'crispbread'],
+  ])('%s → %s', (name, id) => expect(matchGroup(name)).toBe(id));
+
+  it('не подменяет похожее другим продуктом', () => {
+    expect(matchGroup('Соевая мука')).toBeNull();
+    expect(matchGroup('Овсяная мука')).toBeNull();
+    expect(matchGroup('Рисовая мука')).toBeNull();
+    expect(matchGroup('Лук-порей')).toBeNull();
+    expect(matchGroup('Печень трески')).toBeNull();
+    expect(matchGroup('Шоколад')).toBeNull();
+    expect(matchGroup('Соевое мясо')).toBeNull();
+  });
+
+  it('составная запись не приписывается одному продукту', () => {
+    expect(isComposite('лук, морковь, специи')).toBe(true);
+    expect(isComposite('лук репчатый и зеленый')).toBe(true);
+    expect(isComposite('помидоры черри')).toBe(false);
+    expect(matchGroup('кабачок, морковь')).toBeNull();
+    expect(matchGroup('лук, морковь, специи, лавровый лист, зеленые овощи')).toBeNull();
+    expect(matchGroup('чеснок, лук')).toBeNull();
+  });
+
+  it('значения совпадают с архивом USDA (локальная выгрузка SR Legacy)', async () => {
+    const subset = (await import('@/data/usda-subset.json')).default as { id: number; kcal: number; p: number; f: number; c: number; fiber: number }[];
+    const { FOOD_GROUPS } = await import('@/data/food-groups');
+    let checked = 0;
+    for (const g of FOOD_GROUPS) {
+      const m = g.source?.match(/^USDA (\d+)/);
+      if (!m) continue;
+      const u = subset.find((x) => x.id === +m[1]);
+      if (!u) continue; // овощи первой партии проверены отдельно, разово
+      checked++;
+      expect([g.id, g.kcal, g.p, g.f, g.c]).toEqual([g.id, u.kcal, u.p, u.f, u.c]);
+    }
+    expect(checked).toBeGreaterThanOrEqual(16);
   });
 });
