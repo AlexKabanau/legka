@@ -7,6 +7,8 @@ import type { Measurement, Profile } from '@/lib/types';
 import { derive } from '@/lib/derive';
 import { stepHistory, SEDENTARY_THRESHOLD } from '@/lib/steps';
 import { MIN_SAFE_KCAL } from '@/lib/medical-engine';
+import { AUTH_KEY } from '@/lib/auth';
+import { Lock } from 'lucide-react';
 import { NumField, SectionTitle } from '@/components/profile/Field';
 import BodyScaleForm from '@/components/profile/BodyScaleForm';
 
@@ -243,6 +245,10 @@ export default function ProfilePage() {
       {!valid && <p className="mt-4 text-sm text-red-500">Заполните: {missing.join(', ')}.</p>}
       <button onClick={save} disabled={!valid} className="mt-4 w-full rounded-full bg-brand py-4 text-lg font-semibold text-white disabled:opacity-40">
         Сохранить
+      </button>
+      <button onClick={() => { try { localStorage.removeItem(AUTH_KEY); } catch { /* */ } location.reload(); }}
+        className="mt-6 flex w-full items-center justify-center gap-2 rounded-full bg-white py-3 text-gray-600">
+        <Lock size={16} /> Заблокировать приложение
       </button>
       <div className="mt-8 rounded-2xl border border-red-100 p-4">
         <div className="font-semibold text-red-500">Начать заново</div>
