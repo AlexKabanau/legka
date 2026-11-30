@@ -10,9 +10,18 @@ export type { Entry, DayLog } from './types';
 
 export const EMPTY_LOG: DayLog = {
   waterMl: 0, bed: '23:00', wake: '07:10', sleepSet: false, steps: 0, workoutKcal: 0,
+  workoutsDone: [], customWorkouts: [],
   motivation: null, energy: null, weightKg: null, note: '',
   cheat: false, closed: false, score: null, pointsEarned: 0, pointsSpent: 0, balanceBefore: null,
 };
+
+import { WORKOUT_DAILY_CAP_KCAL, findWorkout } from '@/data/workouts';
+
+/** Сумма ккал выполненных упражнений и своих тренировок, не выше суточного потолка. */
+export function workoutKcalOf(done: string[], custom: { kcal: number }[]): number {
+  const sum = done.reduce((s, id) => s + (findWorkout(id)?.kcal ?? 0), 0) + custom.reduce((s, c) => s + c.kcal, 0);
+  return Math.min(WORKOUT_DAILY_CAP_KCAL, Math.round(sum));
+}
 
 export const todayStr = ts;
 export const dayKey = dk;
@@ -60,6 +69,11 @@ interface State {
   saveMeasurement: (slug: string, m: Measurement) => void;
   saveWeight: (slug: string, date: string, kg: number) => void;
   patchLog: (slug: string, date: string, patch: Partial<DayLog>) => void;
+  programs: Record<string, number[]>;
+  toggleWorkout: (slug: string, date: string, id: string) => void;
+  addCustomWorkout: (slug: string, date: string, w: { name: string; minutes: number; kcal: number }) => void;
+  removeCustomWorkout: (slug: string, date: string, id: string) => void;
+  toggleProgramDay: (slug: string, programId: string, day: number) => void;
   closeDay: (slug: string, date: string, r: { score: number; earned: number; spent: number; newBalance: number }) => void;
   reopenDay: (slug: string, date: string) => void;
   addEntry: (slug: string, date: string, e: Omit<Entry, 'id'>) => void;
@@ -74,6 +88,7 @@ export const useStore = create<State>()(
       entries: {},
       logs: {},
       measurements: {},
+      programs: {},
 
       setActive: (slug) => set({ activeSlug: slug }),
 
@@ -119,6 +134,37 @@ export const useStore = create<State>()(
         set((s) => {
           const k = dayKey(slug, date);
           return { logs: { ...s.logs, [k]: { ...EMPTY_LOG, ...s.logs[k], ...patch } } };
+        }),
+
+      toggleWorkout: (slug, date, id) =>
+        set((s) => {
+          const k = dayKey(slug, date);
+          const cur = { ...EMPTY_LOG, ...s.logs[k] };
+          const done = cur.workoutsDone.includes(id) ? cur.workoutsDone.filter((x) => x !== id) : [...cur.workoutsDone, id];
+          return { logs: { ...s.logs, [k]: { ...cur, workoutsDone: done, workoutKcal: workoutKcalOf(done, cur.customWorkouts) } } };
+        }),
+
+      addCustomWorkout: (slug, date, w) =>
+        set((s) => {
+          const k = dayKey(slug, date);
+          const cur = { ...EMPTY_LOG, ...s.logs[k] };
+          const custom = [...cur.customWorkouts, { ...w, id: `c${Date.now().toString(36)}` }];
+          return { logs: { ...s.logs, [k]: { ...cur, customWorkouts: custom, workoutKcal: workoutKcalOf(cur.workoutsDone, custom) } } };
+        }),
+
+      removeCustomWorkout: (slug, date, id) =>
+        set((s) => {
+          const k = dayKey(slug, date);
+          const cur = { ...EMPTY_LOG, ...s.logs[k] };
+          const custom = cur.customWorkouts.filter((x) => x.id !== id);
+          return { logs: { ...s.logs, [k]: { ...cur, customWorkouts: custom, workoutKcal: workoutKcalOf(cur.workoutsDone, custom) } } };
+        }),
+
+      toggleProgramDay: (slug, programId, day) =>
+        set((s) => {
+          const k = `${slug}|${programId}`;
+          const cur = s.programs[k] ?? [];
+          return { programs: { ...s.programs, [k]: cur.includes(day) ? cur.filter((x) => x !== day) : [...cur, day] } };
         }),
 
       // Закрытие дня: запоминаем баланс «до», чтобы день можно было открыть заново

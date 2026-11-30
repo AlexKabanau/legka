@@ -42,8 +42,10 @@ export interface DayLog {
   wake: string;
   sleepSet: boolean;
   steps: number;
-  /** ккал от тренировок за день (заполняет вкладка «Спорт») */
+  /** ккал от тренировок за день (считается из workoutsDone и customWorkouts, не выше потолка) */
   workoutKcal: number;
+  workoutsDone: string[];
+  customWorkouts: { id: string; name: string; minutes: number; kcal: number }[];
   motivation: number | null;
   energy: number | null;
   weightKg: number | null;

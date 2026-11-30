@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { ChevronRight, Droplet, Footprints, Leaf, Moon, PiggyBank, Scale, Utensils, Info } from 'lucide-react';
+import WorkoutLogSheet from '@/components/report/WorkoutLogSheet';
+import { Dumbbell, ChevronRight, Droplet, Footprints, Leaf, Moon, PiggyBank, Scale, Utensils, Info } from 'lucide-react';
 import { summarize } from '@/lib/day';
 import PiggySheet from '@/components/PiggySheet';
 import CloseDaySheet from '@/components/report/CloseDaySheet';
@@ -18,7 +19,7 @@ import WeightSheet from '@/components/report/WeightSheet';
 import DynamicsSheet from '@/components/report/DynamicsSheet';
 import NoteSheet from '@/components/report/NoteSheet';
 
-type SheetId = null | 'deficit' | 'water' | 'sleep' | 'motivation' | 'energy' | 'steps' | 'weight' | 'note' | 'dynamics' | 'piggy' | 'close';
+type SheetId = null | 'deficit' | 'water' | 'sleep' | 'motivation' | 'energy' | 'steps' | 'weight' | 'note' | 'dynamics' | 'piggy' | 'close' | 'workout';
 
 const MONTHS = ['ЯНВАРЬ', 'ФЕВРАЛЬ', 'МАРТ', 'АПРЕЛЬ', 'МАЙ', 'ИЮНЬ', 'ИЮЛЬ', 'АВГУСТ', 'СЕНТЯБРЬ', 'ОКТЯБРЬ', 'НОЯБРЬ', 'ДЕКАБРЬ'];
 const WEEKDAYS = ['ВОСКРЕСЕНЬЕ', 'ПОНЕДЕЛЬНИК', 'ВТОРНИК', 'СРЕДА', 'ЧЕТВЕРГ', 'ПЯТНИЦА', 'СУББОТА'];
@@ -60,7 +61,7 @@ export default function ReportPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const [sheet, setSheet] = useState<SheetId>(null);
-  const { profiles, activeSlug, entries, logs, measurements, patchLog, saveWeight, closeDay, reopenDay } = useStore();
+  const { profiles, activeSlug, entries, logs, measurements, patchLog, saveWeight, closeDay, reopenDay, addCustomWorkout, removeCustomWorkout } = useStore();
   if (!mounted) return null;
 
   const p0 = profiles.find((x) => x.slug === activeSlug)!;
@@ -212,7 +213,10 @@ export default function ReportPage() {
         <Row icon={<Footprints size={26} />} label="ШАГИ" value={log.steps.toLocaleString('ru')} sub={`/ ${p.stepsGoal.toLocaleString('ru')}`}
           badge={log.steps ? undefined : <Badge tone="blue">внести</Badge>}
           progress={eng.percent(log.steps, p.stepsGoal)} onClick={() => setSheet('steps')} />
-        <div className="card p-4 text-center text-gray-400">Тренировки появятся вместе с вкладкой «Спорт»</div>
+        <Row icon={<Dumbbell size={26} />} label="ТРЕНИРОВКА"
+          value={log.workoutKcal ? `${log.workoutKcal}` : 'Не внесена'} sub={log.workoutKcal ? 'ккал' : undefined}
+          badge={log.workoutKcal ? undefined : <Badge tone="blue">внести</Badge>}
+          progress={eng.percent(log.workoutKcal, 600)} onClick={() => setSheet('workout')} />
       </div>
 
       <h2 className="mt-6 font-display text-lg">Дневник</h2>
@@ -233,6 +237,11 @@ export default function ReportPage() {
       {sheet === 'deficit' && (
         <DeficitSheet deficit={deficit} eaten={eaten} target={p.targetKcal} dayInProgress={inProgress}
           bmrPart={base} stepsPart={stepsPart} workoutPart={workoutPart} onClose={() => setSheet(null)} />
+      )}
+      {sheet === 'workout' && (
+        <WorkoutLogSheet log={log} weightKg={weight}
+          onAdd={(w) => addCustomWorkout(p.slug, date, w)} onRemove={(id) => removeCustomWorkout(p.slug, date, id)}
+          onClose={() => setSheet(null)} />
       )}
       {sheet === 'piggy' && (
         <PiggySheet balance={sum.points.available} s={sum} onCheat={(on) => patch({ cheat: on })} onClose={() => setSheet(null)} />
