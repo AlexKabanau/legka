@@ -1,7 +1,9 @@
 'use client';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { Gender, MealsPerDay } from './medical-engine';
+import type { Measurement, Profile } from './types';
+
+export type { Profile, Measurement } from './types';
 
 export interface Entry {
   id: string;
@@ -9,30 +11,6 @@ export interface Entry {
   slot: string;
   grams: number;
 }
-
-export interface Profile {
-  slug: string;
-  name: string;
-  gender: Gender;
-  targetKcal: number;
-  weightKg: number;
-  targetWeightKg: number;
-  mealsPerDay: MealsPerDay;
-  piggyPoints: number;
-  waterGoalMl: number;
-  stepsGoal: number;
-  /** true — данные-заглушки, надо заполнить анкету */
-  placeholder: boolean;
-}
-
-/**
- * Заглушки. У Саши цифры 1900 ккал / 79.3 кг / цель 67 взяты со скринов оригинала.
- * У Насти данных нет — значения ориентировочные, анкету нужно заполнить.
- */
-const DEFAULTS: Profile[] = [
-  { slug: 'sasha', name: 'Саша', gender: 'male', targetKcal: 1900, weightKg: 79.3, targetWeightKg: 67, mealsPerDay: 3, piggyPoints: 444, waterGoalMl: 1500, stepsGoal: 9091, placeholder: false },
-  { slug: 'nastya', name: 'Настя', gender: 'female', targetKcal: 1500, weightKg: 65, targetWeightKg: 58, mealsPerDay: 3, piggyPoints: 0, waterGoalMl: 1500, stepsGoal: 9091, placeholder: true },
-];
 
 export interface DayLog {
   waterMl: number;
@@ -52,23 +30,55 @@ export const EMPTY_LOG: DayLog = {
   motivation: null, energy: null, weightKg: null, note: '', closed: false,
 };
 
+export const todayStr = (d = new Date()) =>
+  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+export const dayKey = (slug: string, date: string) => `${slug}|${date}`;
+
+const newProfile = (over: Partial<Profile> & Pick<Profile, 'slug' | 'name' | 'gender'>): Profile => ({
+  nameLocked: false,
+  birthDate: null,
+  heightCm: null,
+  startWeightKg: 70,
+  weightKg: 70,
+  targetWeightKg: 65,
+  startDate: todayStr(),
+  palBase: 1.2,
+  mealsPerDay: 3,
+  targetKcalOverride: null,
+  piggyPoints: 0,
+  waterGoalMl: 1500,
+  stepsGoal: 9091,
+  stage: 2,
+  completed: false,
+  ...over,
+});
+
+/**
+ * Две предустановленные анкеты — пустые заготовки. Личные данные вносятся через
+ * экран «Профиль». Исключение: дата старта и целевой вес Саши взяты со скринов
+ * оригинала, чтобы счётчик «День N» сразу был верным.
+ */
+const DEFAULTS: Profile[] = [
+  newProfile({ slug: 'sasha', name: 'Саша', nameLocked: true, gender: 'male', startDate: '2026-09-21', targetWeightKg: 67, weightKg: 79.3, startWeightKg: 81.2 }),
+  newProfile({ slug: 'nastya', name: 'Настя', nameLocked: true, gender: 'female' }),
+];
+
 interface State {
   profiles: Profile[];
   activeSlug: string;
-  /** ключ: slug|YYYY-MM-DD */
   entries: Record<string, Entry[]>;
   logs: Record<string, DayLog>;
-  /** дата старта программы по профилю */
-  startDates: Record<string, string>;
-  patchLog: (slug: string, date: string, patch: Partial<DayLog>) => void;
+  /** slug → замеры (весы Xiaomi, обхваты) */
+  measurements: Record<string, Measurement[]>;
+
   setActive: (slug: string) => void;
+  patchProfile: (slug: string, patch: Partial<Profile>) => void;
+  addProfile: (name: string, gender: Profile['gender']) => string;
+  saveMeasurement: (slug: string, m: Measurement) => void;
+  patchLog: (slug: string, date: string, patch: Partial<DayLog>) => void;
   addEntry: (slug: string, date: string, e: Omit<Entry, 'id'>) => void;
   removeEntry: (slug: string, date: string, id: string) => void;
 }
-
-export const dayKey = (slug: string, date: string) => `${slug}|${date}`;
-export const todayStr = (d = new Date()) =>
-  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 
 export const useStore = create<State>()(
   persist(
@@ -77,26 +87,50 @@ export const useStore = create<State>()(
       activeSlug: 'sasha',
       entries: {},
       logs: {},
-      // Саша: старт 21 сентября (скрин «Твоя история»); у Насти пока сегодня.
-      startDates: { sasha: '2026-09-21', nastya: todayStr() },
+      measurements: {},
+
+      setActive: (slug) => set({ activeSlug: slug }),
+
+      patchProfile: (slug, patch) =>
+        set((s) => ({ profiles: s.profiles.map((p) => (p.slug === slug ? { ...p, ...patch } : p)) })),
+
+      addProfile: (name, gender) => {
+        const slug = `u${Date.now().toString(36)}`;
+        set((s) => ({ profiles: [...s.profiles, newProfile({ slug, name, gender })], activeSlug: slug }));
+        return slug;
+      },
+
+      saveMeasurement: (slug, m) =>
+        set((s) => {
+          const rest = (s.measurements[slug] ?? []).filter((x) => x.date !== m.date);
+          const list = [...rest, m].sort((a, b) => a.date.localeCompare(b.date));
+          // актуальный вес профиля — по самому свежему замеру
+          const latest = list[list.length - 1];
+          return {
+            measurements: { ...s.measurements, [slug]: list },
+            profiles: s.profiles.map((p) => (p.slug === slug ? { ...p, weightKg: latest.weightKg } : p)),
+          };
+        }),
+
       patchLog: (slug, date, patch) =>
         set((s) => {
           const k = dayKey(slug, date);
           return { logs: { ...s.logs, [k]: { ...EMPTY_LOG, ...s.logs[k], ...patch } } };
         }),
-      setActive: (slug) => set({ activeSlug: slug }),
+
       addEntry: (slug, date, e) =>
         set((s) => {
           const k = dayKey(slug, date);
           const id = `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
           return { entries: { ...s.entries, [k]: [...(s.entries[k] ?? []), { ...e, id }] } };
         }),
+
       removeEntry: (slug, date, id) =>
         set((s) => {
           const k = dayKey(slug, date);
           return { entries: { ...s.entries, [k]: (s.entries[k] ?? []).filter((x) => x.id !== id) } };
         }),
     }),
-    { name: 'legka-store-v1' },
+    { name: 'legka-store-v2' },
   ),
 );

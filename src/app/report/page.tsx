@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { useStore, dayKey, todayStr, EMPTY_LOG } from '@/lib/store';
 import { groupById } from '@/data/food-groups';
 import * as eng from '@/lib/medical-engine';
+import { derive } from '@/lib/derive';
 import DeficitSheet from '@/components/report/DeficitSheet';
 import WaterSheet from '@/components/report/WaterSheet';
 import SleepSheet from '@/components/report/SleepSheet';
@@ -55,11 +56,13 @@ export default function ReportPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const [sheet, setSheet] = useState<SheetId>(null);
-  const { profiles, activeSlug, entries, logs, startDates, patchLog } = useStore();
+  const { profiles, activeSlug, entries, logs, measurements, patchLog } = useStore();
   if (!mounted) return null;
 
-  const p = profiles.find((x) => x.slug === activeSlug)!;
+  const p0 = profiles.find((x) => x.slug === activeSlug)!;
   const date = todayStr();
+  const dv = derive(p0, measurements[p0.slug] ?? [], date);
+  const p = { ...p0, targetKcal: dv.targetKcal };
   const log = logs[dayKey(p.slug, date)] ?? EMPTY_LOG;
   const list = entries[dayKey(p.slug, date)] ?? [];
   const patch = (x: Partial<typeof EMPTY_LOG>) => patchLog(p.slug, date, x);
@@ -68,12 +71,8 @@ export default function ReportPage() {
   const fiber = list.reduce((s, e) => s + ((groupById(e.groupId)?.fiber ?? 0) * e.grams) / 100, 0);
   const weight = log.weightKg ?? p.weightKg;
 
-  /**
-   * ДОПУЩЕНИЕ: рост и возраст пока не заданы (анкеты нет), поэтому для расчёта
-   * обмена берём заглушки: 175 см, 35 лет. После экрана анкеты заменить.
-   */
-  const bmr = eng.bmr({ gender: p.gender, weightKg: weight, heightCm: 175, ageYears: 35 });
-  const base = bmr * eng.PAL_SEDENTARY;
+  // обмен и быт — из анкеты (Кетч-Макардл при наличии % жира с весов, иначе Миффлин)
+  const base = dv.base;
   const stepsPart = eng.stepsKcal(log.steps, weight);
   const tdee = base + stepsPart;
   const deficit = eng.realDeficit(tdee, eaten);
@@ -83,7 +82,7 @@ export default function ReportPage() {
 
   const sleepMin = log.sleepSet ? eng.sleepMinutes(log.bed, log.wake) : null;
   const sleepSt = sleepMin ? eng.sleepStatus(sleepMin) : null;
-  const dayNo = eng.dayNumber(startDates[p.slug] ?? date, date);
+  const dayNo = eng.dayNumber(p.startDate, date);
   const d = new Date();
   const stepsLeft = Math.max(0, p.stepsGoal - log.steps);
   const deficitColor = deficit < 0 ? 'text-red-500' : 'text-emerald-500';
@@ -100,6 +99,12 @@ export default function ReportPage() {
         </div>
         <div className="rounded-full bg-white px-4 py-2 text-sm">{p.name}</div>
       </header>
+
+      {!p.completed && (
+        <Link href="/profile" className="mt-3 block rounded-2xl bg-amber-50 p-3 text-sm text-amber-700">
+          Анкета не заполнена: дефицит считается приблизительно. Заполнить →
+        </Link>
+      )}
 
       <div className="relative mx-auto mt-4 h-72 w-72">
         <svg viewBox="0 0 280 280" className="h-full w-full">

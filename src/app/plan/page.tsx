@@ -6,6 +6,9 @@ import * as eng from '@/lib/medical-engine';
 import { FOOD_GROUPS, CATEGORY_TITLES, groupById, type FoodGroup, type MacroCategory } from '@/data/food-groups';
 import Ring from '@/components/Ring';
 import AddSheet from '@/components/AddSheet';
+import { derive } from '@/lib/derive';
+import Link from 'next/link';
+import { Settings } from 'lucide-react';
 
 const SLOT_TITLES: Record<string, string> = {
   breakfast: '🍳 Завтрак', lunch: '🍲 Обед', dinner: '🥗 Ужин', snack1: '🍎 Перекус', snack2: '🍎 Перекус 2',
@@ -21,8 +24,12 @@ export default function PlanPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const { profiles, activeSlug, entries, setActive, addEntry, removeEntry } = useStore();
-  const p = profiles.find((x) => x.slug === activeSlug)!;
+  const p0 = profiles.find((x) => x.slug === activeSlug)!;
   const today = todayStr();
+  const measurements = useStore((s) => s.measurements[p0.slug]) ?? [];
+  const dv = derive(p0, measurements, today);
+  // targetKcal для остальной страницы — из анкеты (авто или ручная)
+  const p = { ...p0, targetKcal: dv.targetKcal };
   const [date, setDate] = useState(today);
   const [slot, setSlot] = useState('breakfast');
   const [adding, setAdding] = useState<FoodGroup | null>(null);
@@ -74,20 +81,21 @@ export default function PlanPage() {
           <div className="text-[11px] tracking-widest text-gray-400">КАЛЬКУЛЯТОР КАЛОРИЙ</div>
           <h1 className="font-display text-2xl">План питания</h1>
         </div>
-        <div className="flex gap-1">
+        <div className="flex items-center gap-1">
           {profiles.map((x) => (
             <button key={x.slug} onClick={() => setActive(x.slug)}
               className={`rounded-full px-3 py-2 text-sm ${x.slug === p.slug ? 'bg-brand text-white' : 'bg-white'}`}>
               {x.name}
             </button>
           ))}
+          <Link href="/profile" aria-label="Профиль" className="rounded-full bg-white p-2.5"><Settings size={18} /></Link>
         </div>
       </header>
 
-      {p.placeholder && (
-        <div className="mt-2 rounded-2xl bg-amber-50 p-3 text-xs text-amber-700">
-          Для профиля «{p.name}» пока значения-заглушки. Анкета появится в следующей версии.
-        </div>
+      {!p.completed && (
+        <Link href="/profile" className="mt-2 block rounded-2xl bg-amber-50 p-3 text-sm text-amber-700">
+          Анкета «{p.name}» не заполнена: цель {dv.targetKcal} ккал приблизительная. Заполнить →
+        </Link>
       )}
 
       <div className="mt-3 flex gap-2">
