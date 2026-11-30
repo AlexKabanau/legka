@@ -8,7 +8,9 @@ import Ring from '@/components/Ring';
 import AddSheet from '@/components/AddSheet';
 import { derive } from '@/lib/derive';
 import Link from 'next/link';
-import { Settings } from 'lucide-react';
+import { PiggyBank, Settings } from 'lucide-react';
+import { summarize } from '@/lib/day';
+import PiggySheet from '@/components/PiggySheet';
 
 const SLOT_TITLES: Record<string, string> = {
   breakfast: '🍳 Завтрак', lunch: '🍲 Обед', dinner: '🥗 Ужин', snack1: '🍎 Перекус', snack2: '🍎 Перекус 2',
@@ -23,7 +25,8 @@ const shiftDate = (d: string, n: number) => {
 export default function PlanPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
-  const { profiles, activeSlug, entries, setActive, addEntry, removeEntry } = useStore();
+  const { profiles, activeSlug, entries, logs, setActive, addEntry, removeEntry, patchLog } = useStore();
+  const [piggy, setPiggy] = useState(false);
   const p0 = profiles.find((x) => x.slug === activeSlug)!;
   const today = todayStr();
   const measurements = useStore((s) => s.measurements[p0.slug]) ?? [];
@@ -88,6 +91,9 @@ export default function PlanPage() {
               {x.name}
             </button>
           ))}
+          <button onClick={() => setPiggy(true)} aria-label="Копилка" className="flex items-center gap-1 rounded-full bg-white px-3 py-2 text-sm text-brand">
+            <PiggyBank size={16} /> <b>{p0.piggyPoints}</b>
+          </button>
           <Link href="/profile" aria-label="Профиль" className="rounded-full bg-white p-2.5"><Settings size={18} /></Link>
         </div>
       </header>
@@ -174,6 +180,12 @@ export default function PlanPage() {
       <p className="mt-6 text-xs text-gray-400">
         «Лёгка» — не медицинская услуга и не заменяет консультацию врача. Планы и показатели носят справочный характер.
       </p>
+
+      {piggy && (() => {
+        const L = logs[dayKey(p.slug, date)];
+        const sum = summarize({ p, entries, logs, date, moveKcal: (L?.steps ?? 0) * p.weightKg * 0.0005 + (L?.workoutKcal ?? 0) });
+        return <PiggySheet balance={sum.points.available} s={sum} onCheat={(on) => patchLog(p.slug, date, { cheat: on })} onClose={() => setPiggy(false)} />;
+      })()}
 
       {adding && (
         <AddSheet

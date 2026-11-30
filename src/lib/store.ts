@@ -1,38 +1,21 @@
 'use client';
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import type { Measurement, Profile } from './types';
+import type { DayLog, Entry, Measurement, Profile } from './types';
+import { dayKey as dk, todayStr as ts } from './dates';
 
 export type { Profile, Measurement } from './types';
 
-export interface Entry {
-  id: string;
-  groupId: string;
-  slot: string;
-  grams: number;
-}
-
-export interface DayLog {
-  waterMl: number;
-  bed: string;
-  wake: string;
-  sleepSet: boolean;
-  steps: number;
-  motivation: number | null;
-  energy: number | null;
-  weightKg: number | null;
-  note: string;
-  closed: boolean;
-}
+export type { Entry, DayLog } from './types';
 
 export const EMPTY_LOG: DayLog = {
-  waterMl: 0, bed: '23:00', wake: '07:10', sleepSet: false, steps: 0,
-  motivation: null, energy: null, weightKg: null, note: '', closed: false,
+  waterMl: 0, bed: '23:00', wake: '07:10', sleepSet: false, steps: 0, workoutKcal: 0,
+  motivation: null, energy: null, weightKg: null, note: '',
+  cheat: false, closed: false, score: null, pointsEarned: 0, pointsSpent: 0, balanceBefore: null,
 };
 
-export const todayStr = (d = new Date()) =>
-  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
-export const dayKey = (slug: string, date: string) => `${slug}|${date}`;
+export const todayStr = ts;
+export const dayKey = dk;
 
 const newProfile = (over: Partial<Profile> & Pick<Profile, 'slug' | 'name' | 'gender'>): Profile => ({
   nameLocked: false,
@@ -77,6 +60,8 @@ interface State {
   saveMeasurement: (slug: string, m: Measurement) => void;
   saveWeight: (slug: string, date: string, kg: number) => void;
   patchLog: (slug: string, date: string, patch: Partial<DayLog>) => void;
+  closeDay: (slug: string, date: string, r: { score: number; earned: number; spent: number; newBalance: number }) => void;
+  reopenDay: (slug: string, date: string) => void;
   addEntry: (slug: string, date: string, e: Omit<Entry, 'id'>) => void;
   removeEntry: (slug: string, date: string, id: string) => void;
 }
@@ -134,6 +119,34 @@ export const useStore = create<State>()(
         set((s) => {
           const k = dayKey(slug, date);
           return { logs: { ...s.logs, [k]: { ...EMPTY_LOG, ...s.logs[k], ...patch } } };
+        }),
+
+      // Закрытие дня: запоминаем баланс «до», чтобы день можно было открыть заново
+      // без двойного начисления. Открывать заново безопасно только для последнего закрытого дня.
+      closeDay: (slug, date, r) =>
+        set((s) => {
+          const k = dayKey(slug, date);
+          const prof = s.profiles.find((p) => p.slug === slug);
+          if (!prof || s.logs[k]?.closed) return {};
+          return {
+            logs: {
+              ...s.logs,
+              [k]: { ...EMPTY_LOG, ...s.logs[k], closed: true, score: r.score, pointsEarned: r.earned, pointsSpent: r.spent, balanceBefore: prof.piggyPoints },
+            },
+            profiles: s.profiles.map((p) => (p.slug === slug ? { ...p, piggyPoints: r.newBalance } : p)),
+          };
+        }),
+
+      reopenDay: (slug, date) =>
+        set((s) => {
+          const k = dayKey(slug, date);
+          const log = s.logs[k];
+          if (!log?.closed || log.balanceBefore == null) return {};
+          const before = log.balanceBefore;
+          return {
+            logs: { ...s.logs, [k]: { ...log, closed: false, score: null, pointsEarned: 0, pointsSpent: 0, balanceBefore: null } },
+            profiles: s.profiles.map((p) => (p.slug === slug ? { ...p, piggyPoints: before } : p)),
+          };
         }),
 
       addEntry: (slug, date, e) =>

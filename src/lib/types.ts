@@ -29,6 +29,36 @@ export interface Measurement {
   custom?: CustomMetric[];
 }
 
+export interface Entry {
+  id: string;
+  groupId: string;
+  slot: string;
+  grams: number;
+}
+
+export interface DayLog {
+  waterMl: number;
+  bed: string;
+  wake: string;
+  sleepSet: boolean;
+  steps: number;
+  /** ккал от тренировок за день (заполняет вкладка «Спорт») */
+  workoutKcal: number;
+  motivation: number | null;
+  energy: number | null;
+  weightKg: number | null;
+  note: string;
+  /** читмил: за этот день баллы не списываются */
+  cheat: boolean;
+  closed: boolean;
+  /** итоги закрытого дня */
+  score: number | null;
+  pointsEarned: number;
+  pointsSpent: number;
+  /** баланс копилки до закрытия — нужен, чтобы открыть день заново */
+  balanceBefore: number | null;
+}
+
 export interface Profile {
   slug: string;
   name: string;

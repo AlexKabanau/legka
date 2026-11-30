@@ -1,6 +1,9 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { ChevronRight, Droplet, Footprints, Leaf, Moon, Scale, Utensils, Info } from 'lucide-react';
+import { ChevronRight, Droplet, Footprints, Leaf, Moon, PiggyBank, Scale, Utensils, Info } from 'lucide-react';
+import { summarize } from '@/lib/day';
+import PiggySheet from '@/components/PiggySheet';
+import CloseDaySheet from '@/components/report/CloseDaySheet';
 import Link from 'next/link';
 import { useStore, dayKey, todayStr, EMPTY_LOG } from '@/lib/store';
 import { groupById } from '@/data/food-groups';
@@ -15,7 +18,7 @@ import WeightSheet from '@/components/report/WeightSheet';
 import DynamicsSheet from '@/components/report/DynamicsSheet';
 import NoteSheet from '@/components/report/NoteSheet';
 
-type SheetId = null | 'deficit' | 'water' | 'sleep' | 'motivation' | 'energy' | 'steps' | 'weight' | 'note' | 'dynamics';
+type SheetId = null | 'deficit' | 'water' | 'sleep' | 'motivation' | 'energy' | 'steps' | 'weight' | 'note' | 'dynamics' | 'piggy' | 'close';
 
 const MONTHS = ['ЯНВАРЬ', 'ФЕВРАЛЬ', 'МАРТ', 'АПРЕЛЬ', 'МАЙ', 'ИЮНЬ', 'ИЮЛЬ', 'АВГУСТ', 'СЕНТЯБРЬ', 'ОКТЯБРЬ', 'НОЯБРЬ', 'ДЕКАБРЬ'];
 const WEEKDAYS = ['ВОСКРЕСЕНЬЕ', 'ПОНЕДЕЛЬНИК', 'ВТОРНИК', 'СРЕДА', 'ЧЕТВЕРГ', 'ПЯТНИЦА', 'СУББОТА'];
@@ -57,7 +60,7 @@ export default function ReportPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const [sheet, setSheet] = useState<SheetId>(null);
-  const { profiles, activeSlug, entries, logs, measurements, patchLog, saveWeight } = useStore();
+  const { profiles, activeSlug, entries, logs, measurements, patchLog, saveWeight, closeDay, reopenDay } = useStore();
   if (!mounted) return null;
 
   const p0 = profiles.find((x) => x.slug === activeSlug)!;
@@ -75,8 +78,20 @@ export default function ReportPage() {
   // обмен и быт — из анкеты (Кетч-Макардл при наличии % жира с весов, иначе Миффлин)
   const base = dv.base;
   const stepsPart = eng.stepsKcal(log.steps, weight);
-  const tdee = base + stepsPart;
+  const workoutPart = log.workoutKcal;
+  const tdee = base + stepsPart + workoutPart;
   const deficit = eng.realDeficit(tdee, eaten);
+
+  // копилка и оценка дня
+  const sum = summarize({ p, entries, logs, date, moveKcal: stepsPart + workoutPart });
+  const macro = eng.macroTargets(p.targetWeightKg, p.targetKcal);
+  const sleepForScore = log.sleepSet ? eng.sleepMinutes(log.bed, log.wake) : null;
+  const scored = eng.dayScore({
+    deficit, proteinG: sum.totals.p, proteinMin: macro.protein.min, proteinTarget: macro.protein.target,
+    waterMl: log.waterMl, waterGoal: p.waterGoalMl, steps: log.steps, stepsGoal: p.stepsGoal,
+    sleepMin: sleepForScore, short: sum.points.short,
+  });
+  const shownScore = log.closed && log.score != null ? log.score : scored.score;
   const inProgress = eng.isDayInProgress(eaten, p.targetKcal, log.closed);
   const left = Math.max(0, p.targetKcal - eaten);
   const ringFrac = Math.min(1, eaten / p.targetKcal);
@@ -98,7 +113,13 @@ export default function ReportPage() {
           <div className="text-[11px] tracking-widest text-gray-400">{MONTHS[d.getMonth()]}, {WEEKDAYS[d.getDay()]}</div>
           <h1 className="font-display text-3xl">ДЕНЬ <span className="text-brand">{dayNo}</span></h1>
         </div>
-        <div className="rounded-full bg-white px-4 py-2 text-sm">{p.name}</div>
+        <div className="flex items-center gap-2">
+          <button onClick={() => setSheet('piggy')} className="relative flex items-center gap-1 rounded-full bg-white px-4 py-2 text-brand">
+            <PiggyBank size={20} /> <b>{p.piggyPoints}</b>
+            {sum.cheatOn && <span className="absolute -right-0.5 -top-0.5 h-3 w-3 rounded-full bg-orange-400" />}
+          </button>
+          <div className="rounded-full bg-white px-4 py-2 text-sm">{p.name}</div>
+        </div>
       </header>
 
       {!p.completed && (
@@ -185,7 +206,7 @@ export default function ReportPage() {
 
       <div className="mt-6 flex items-baseline justify-between">
         <h2 className="font-display text-lg">Активность</h2>
-        <span className="text-xs tracking-widest text-gray-400">+{Math.round(stepsPart)} ККАЛ</span>
+        <span className="text-xs tracking-widest text-gray-400">+{Math.round(stepsPart + workoutPart)} ККАЛ</span>
       </div>
       <div className="mt-2 space-y-3">
         <Row icon={<Footprints size={26} />} label="ШАГИ" value={log.steps.toLocaleString('ru')} sub={`/ ${p.stepsGoal.toLocaleString('ru')}`}
@@ -201,8 +222,8 @@ export default function ReportPage() {
           onClick={() => setSheet('note')} />
       </div>
 
-      <button disabled className="mt-4 w-full rounded-full bg-brand/50 py-4 text-lg font-semibold text-white">
-        🔥 ЗАКРЫТЬ ДЕНЬ · скоро
+      <button onClick={() => setSheet('close')} className="mt-4 w-full rounded-full bg-brand py-4 text-lg font-semibold text-white">
+        {log.closed ? `✓ ДЕНЬ ЗАКРЫТ · ${log.score}/10` : '🔥 ЗАКРЫТЬ ДЕНЬ'}
       </button>
 
       <p className="mt-6 text-xs text-gray-400">
@@ -211,7 +232,25 @@ export default function ReportPage() {
 
       {sheet === 'deficit' && (
         <DeficitSheet deficit={deficit} eaten={eaten} target={p.targetKcal} dayInProgress={inProgress}
-          bmrPart={base} stepsPart={stepsPart} workoutPart={0} onClose={() => setSheet(null)} />
+          bmrPart={base} stepsPart={stepsPart} workoutPart={workoutPart} onClose={() => setSheet(null)} />
+      )}
+      {sheet === 'piggy' && (
+        <PiggySheet balance={sum.points.available} s={sum} onCheat={(on) => patch({ cheat: on })} onClose={() => setSheet(null)} />
+      )}
+      {sheet === 'close' && (
+        <CloseDaySheet
+          score={shownScore} parts={scored.parts}
+          earned={log.closed ? log.pointsEarned : sum.points.earned}
+          spent={log.closed ? log.pointsSpent : sum.points.spent}
+          overrun={sum.points.overrun}
+          newBalance={log.closed ? p.piggyPoints : sum.points.newBalance}
+          closed={log.closed}
+          onConfirm={() => {
+            closeDay(p.slug, date, { score: scored.score, earned: sum.points.earned, spent: sum.points.spent, newBalance: sum.points.newBalance });
+          }}
+          onReopen={() => reopenDay(p.slug, date)}
+          onClose={() => setSheet(null)}
+        />
       )}
       {sheet === 'water' && <WaterSheet ml={log.waterMl} goal={p.waterGoalMl} onChange={(v) => patch({ waterMl: v })} onClose={() => setSheet(null)} />}
       {sheet === 'sleep' && <SleepSheet bed={log.bed} wake={log.wake} onSave={(bed, wake) => patch({ bed, wake, sleepSet: true })} onClose={() => setSheet(null)} />}

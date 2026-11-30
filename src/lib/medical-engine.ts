@@ -270,6 +270,91 @@ export function piggyCost(light: TrafficLight, kcal: number, stage: 1 | 2, cheat
 export const dailySweetsLimitKcal = (target: number): number =>
   Math.round(target * SWEETS_DAILY_LIMIT_SHARE);
 
+/* ---------- Копилка за день ---------- */
+
+export interface DayPointsInput {
+  /** ккал от шагов и тренировок */
+  moveKcal: number;
+  eaten: number;
+  target: number;
+  /** жёлтые и красные порции за день */
+  sweets: { light: TrafficLight; kcal: number }[];
+  stage: 1 | 2;
+  cheat: boolean;
+  /** баланс копилки на начало дня */
+  balance: number;
+}
+
+export interface DayPoints {
+  earned: number;
+  overrun: number;
+  spent: number;
+  /** баланс после учёта дня (может быть отрицательным — тогда не хватило баллов) */
+  available: number;
+  /** баланс, который сохранится при закрытии дня (не ниже 0) */
+  newBalance: number;
+  short: boolean;
+}
+
+/**
+ * Баллы за день. ДОПУЩЕНИЕ: в читмил-день не списывается и перебор калорий —
+ * иначе читмил терял бы смысл (в ТЗ сказано только «отключает списание баллов»).
+ */
+export function dayPoints(i: DayPointsInput): DayPoints {
+  const earned = Math.min(PIGGY_DAILY_CAP, Math.round(i.moveKcal * 0.5));
+  const overrun = i.cheat ? 0 : Math.max(0, Math.round(i.eaten - i.target));
+  const spent = i.sweets.reduce((s, x) => s + piggyCost(x.light, x.kcal, i.stage, i.cheat), 0);
+  const available = i.balance + earned - overrun - spent;
+  return { earned, overrun, spent, available, newBalance: Math.max(0, available), short: spent > 0 && available < 0 };
+}
+
+/* ---------- Оценка дня (1–10) ---------- */
+
+export interface ScoreInput {
+  /** реальный дефицит дня: расход − съедено */
+  deficit: number;
+  proteinG: number;
+  proteinMin: number;
+  proteinTarget: number;
+  waterMl: number;
+  waterGoal: number;
+  steps: number;
+  stepsGoal: number;
+  sleepMin: number | null;
+  /** не хватило баллов на вкусняшку */
+  short: boolean;
+}
+
+export interface ScoreParts {
+  calories: number;
+  protein: number;
+  water: number;
+  steps: number;
+  sleep: number;
+  penalty: number;
+}
+
+/**
+ * ДОПУЩЕНИЕ: точная формула оригинала неизвестна. В ТЗ названы четыре критерия
+ * (калораж/дефицит, белок, вода, шаги/сон) и штраф −5 за нехватку баллов.
+ * Веса подобраны так, чтобы идеальный день давал ровно 10:
+ * калораж 2.5 + белок 2.5 + вода 2.5 + шаги 1.25 + сон 1.25.
+ */
+export function dayScore(i: ScoreInput): { score: number; parts: ScoreParts } {
+  const z = deficitZone(i.deficit);
+  const calories = z === 'ideal' || z === 'good' ? 2.5 : z === 'maintain' || z === 'low_food' ? 1.25 : 0;
+  const protein = i.proteinG >= i.proteinTarget ? 2.5 : i.proteinG >= i.proteinMin ? 1.25 : 0;
+  const water = i.waterMl >= i.waterGoal ? 2.5 : i.waterMl >= i.waterGoal * 0.7 ? 1.25 : 0;
+  const steps = i.steps >= i.stepsGoal ? 1.25 : i.steps >= i.stepsGoal * 0.7 ? 0.625 : 0;
+  const sleep = i.sleepMin != null && sleepStatus(i.sleepMin) === 'norm' ? 1.25 : 0;
+  const penalty = i.short ? NOT_ENOUGH_POINTS_PENALTY : 0;
+  const raw = calories + protein + water + steps + sleep - penalty;
+  return {
+    score: Math.max(1, Math.min(10, Math.round(raw))),
+    parts: { calories, protein, water, steps, sleep, penalty },
+  };
+}
+
 /* ---------- Отчёт: сон, день, возраст ---------- */
 
 const toMin = (hhmm: string): number => {
