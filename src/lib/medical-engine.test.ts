@@ -31,6 +31,15 @@ describe('шаги и тренировки', () => {
   });
 });
 
+describe('тренировки: нетто', () => {
+  it('(MET − 1) × вес × часы', () => {
+    expect(m.workoutKcalNet(7.3, 79, 60)).toBeCloseTo(6.3 * 79, 5);
+    expect(m.workoutKcalNet(6, 80, 30)).toBe(200);
+  });
+  it('MET ≤ 1 не даёт отрицательных ккал', () => expect(m.workoutKcalNet(0.9, 80, 60)).toBe(0));
+  it('нетто всегда меньше брутто', () => expect(m.workoutKcalNet(7.3, 79, 60)).toBeLessThan(m.workoutKcal(7.3, 79, 60)));
+});
+
 describe('бюджет и дефицит', () => {
   it('округление до 50', () => {
     expect(m.targetKcal(2347)).toBe(1950);

@@ -46,7 +46,7 @@ export interface DaySummary {
 }
 
 export function summarize(args: {
-  p: Pick<Profile, 'slug' | 'startDate' | 'piggyPoints' | 'stage'> & { targetKcal: number };
+  p: Pick<Profile, 'slug' | 'piggyPoints' | 'stage'> & { startDate: string; targetKcal: number };
   entries: Record<string, Entry[]>;
   logs: Record<string, DayLog>;
   date: string;

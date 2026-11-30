@@ -3,6 +3,8 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { DayLog, Entry, Measurement, Profile } from './types';
 import { dayKey as dk, todayStr as ts } from './dates';
+import { INITIAL_STEP_GOAL, reviewStepGoal, stepHistory } from './steps';
+import { ageYears } from './medical-engine';
 
 export type { Profile, Measurement } from './types';
 
@@ -23,6 +25,12 @@ export function workoutKcalOf(done: string[], custom: { kcal: number }[]): numbe
   return Math.min(WORKOUT_DAILY_CAP_KCAL, Math.round(sum));
 }
 
+/** v3: чистый старт. Данные сборок v2 (в них была дата старта и вес из скринов оригинала) не переносятся. */
+const STORE_KEY = 'legka-store-v3';
+if (typeof window !== 'undefined') {
+  try { window.localStorage.removeItem('legka-store-v2'); } catch { /* приватный режим */ }
+}
+
 export const todayStr = ts;
 export const dayKey = dk;
 
@@ -30,28 +38,29 @@ const newProfile = (over: Partial<Profile> & Pick<Profile, 'slug' | 'name' | 'ge
   nameLocked: false,
   birthDate: null,
   heightCm: null,
-  startWeightKg: 70,
-  weightKg: 70,
-  targetWeightKg: 65,
-  startDate: todayStr(),
+  startWeightKg: 0,
+  weightKg: 0,
+  targetWeightKg: 0,
+  startDate: null,
   palBase: 1.2,
   mealsPerDay: 3,
   targetKcalOverride: null,
   piggyPoints: 0,
   waterGoalMl: 1500,
-  stepsGoal: 9091,
+  stepGoal: INITIAL_STEP_GOAL,
+  stepGoalManual: null,
+  health: { pregnant: false, cvd: false, jointPain: false },
   stage: 2,
   completed: false,
   ...over,
 });
 
 /**
- * Две предустановленные анкеты — пустые заготовки. Личные данные вносятся через
- * экран «Профиль». Исключение: дата старта и целевой вес Саши взяты со скринов
- * оригинала, чтобы счётчик «День N» сразу был верным.
+ * Две предустановленные анкеты — пустые заготовки: ни веса, ни даты старта.
+ * Путь начинается в день первого сохранения анкеты (см. startPath).
  */
 const DEFAULTS: Profile[] = [
-  newProfile({ slug: 'sasha', name: 'Саша', nameLocked: true, gender: 'male', startDate: '2026-09-21', targetWeightKg: 67, weightKg: 79.3, startWeightKg: 81.2 }),
+  newProfile({ slug: 'sasha', name: 'Саша', nameLocked: true, gender: 'male' }),
   newProfile({ slug: 'nastya', name: 'Настя', nameLocked: true, gender: 'female' }),
 ];
 
@@ -65,6 +74,12 @@ interface State {
 
   setActive: (slug: string) => void;
   patchProfile: (slug: string, patch: Partial<Profile>) => void;
+  /** Первое сохранение анкеты: фиксирует дату старта и стартовый вес. Повторный вызов ничего не меняет. */
+  startPath: (slug: string, date: string) => void;
+  /** Еженедельный пересмотр цели по шагам. */
+  reviewSteps: (slug: string, date: string) => void;
+  /** Полный сброс данных профиля (путь начинается заново). */
+  resetProfile: (slug: string) => void;
   addProfile: (name: string, gender: Profile['gender']) => string;
   saveMeasurement: (slug: string, m: Measurement) => void;
   saveWeight: (slug: string, date: string, kg: number) => void;
@@ -94,6 +109,37 @@ export const useStore = create<State>()(
 
       patchProfile: (slug, patch) =>
         set((s) => ({ profiles: s.profiles.map((p) => (p.slug === slug ? { ...p, ...patch } : p)) })),
+
+      startPath: (slug, date) =>
+        set((s) => ({
+          profiles: s.profiles.map((p) =>
+            p.slug !== slug || p.startDate
+              ? p
+              : { ...p, startDate: date, startWeightKg: p.startWeightKg > 0 ? p.startWeightKg : p.weightKg },
+          ),
+        })),
+
+      reviewSteps: (slug, date) =>
+        set((s) => {
+          const p = s.profiles.find((x) => x.slug === slug);
+          if (!p || !p.startDate) return {};
+          const age = p.birthDate ? ageYears(p.birthDate, date) : 35;
+          const next = reviewStepGoal(p.stepGoal, stepHistory(s.logs, slug), date, { age, ...p.health });
+          return next === p.stepGoal ? {} : { profiles: s.profiles.map((x) => (x.slug === slug ? { ...x, stepGoal: next } : x)) };
+        }),
+
+      resetProfile: (slug) =>
+        set((s) => {
+          const fresh = DEFAULTS.find((d) => d.slug === slug) ?? newProfile({ slug, name: s.profiles.find((x) => x.slug === slug)?.name ?? slug, gender: 'female' });
+          const drop = <T,>(o: Record<string, T>) => Object.fromEntries(Object.entries(o).filter(([k]) => !k.startsWith(`${slug}|`)));
+          return {
+            profiles: s.profiles.map((p) => (p.slug === slug ? { ...fresh, name: p.name, gender: p.gender, nameLocked: p.nameLocked } : p)),
+            entries: drop(s.entries),
+            logs: drop(s.logs),
+            measurements: Object.fromEntries(Object.entries(s.measurements).filter(([k]) => k !== slug)),
+            programs: drop(s.programs),
+          };
+        }),
 
       addProfile: (name, gender) => {
         const slug = `u${Date.now().toString(36)}`;
@@ -208,6 +254,6 @@ export const useStore = create<State>()(
           return { entries: { ...s.entries, [k]: (s.entries[k] ?? []).filter((x) => x.id !== id) } };
         }),
     }),
-    { name: 'legka-store-v2' },
+    { name: STORE_KEY },
   ),
 );

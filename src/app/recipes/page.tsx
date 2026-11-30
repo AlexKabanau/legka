@@ -2,7 +2,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Search } from 'lucide-react';
 import { useStore, todayStr } from '@/lib/store';
-import { derive } from '@/lib/derive';
+import { deriveFor } from '@/lib/derive';
 import { CAT_TITLES, PLAN_TITLES, loadRecipes, nearestVariant, searchText, parseKey, type PlanDay, type Recipe, type RecipeDb } from '@/lib/recipes';
 import RecipeSheet, { type Target } from '@/components/recipes/RecipeSheet';
 
@@ -24,11 +24,11 @@ export default function RecipesPage() {
   const [q, setQ] = useState('');
   const [open, setOpen] = useState<Recipe | null>(null);
   const [applied, setApplied] = useState<string | null>(null);
-  const { profiles, activeSlug, measurements, addEntry } = useStore();
+  const { profiles, activeSlug, measurements, logs, addEntry } = useStore();
 
   const targets: Target[] = useMemo(
-    () => profiles.map((p) => ({ slug: p.slug, name: p.name, kcal: derive(p, measurements[p.slug] ?? [], todayStr()).targetKcal })),
-    [profiles, measurements],
+    () => profiles.map((p) => ({ slug: p.slug, name: p.name, kcal: deriveFor(p, { measurements, logs }, todayStr()).targetKcal })),
+    [profiles, measurements, logs],
   );
   const byId = useMemo(() => new Map((db?.recipes ?? []).map((r) => [r.id, r])), [db]);
   const index = useMemo(() => new Map((db?.recipes ?? []).map((r) => [r.id, searchText(r)])), [db]);

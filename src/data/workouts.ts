@@ -52,15 +52,38 @@ export const PROGRAMS: Program[] = [
 /** Верхний предел ккал от тренировок за день (шторка «Тренировка»: «0 из 600 ккал»). */
 export const WORKOUT_DAILY_CAP_KCAL = 600;
 
-/** Свои тренировки: MET по Compendium of Physical Activities (округлённые средние). */
-export const ACTIVITIES: { id: string; name: string; met: number }[] = [
-  { id: 'walk', name: 'Ходьба (средний темп)', met: 3.5 },
-  { id: 'run', name: 'Бег (трусцой)', met: 8.0 },
-  { id: 'bike', name: 'Велосипед (умеренно)', met: 7.5 },
-  { id: 'swim', name: 'Плавание', met: 6.0 },
-  { id: 'strength', name: 'Силовая тренировка', met: 5.0 },
-  { id: 'yoga', name: 'Йога / растяжка', met: 2.5 },
-  { id: 'dance', name: 'Танцы', met: 5.0 },
+export interface Activity {
+  id: string;
+  name: string;
+  group: 'Игровые' | 'Кардио' | 'Силовые и гибкость' | 'Ходьба и бег' | 'Вода';
+  met: number;
+  /** код в Compendium of Physical Activities 2024 (pacompendium.com) */
+  code: string;
+}
+
+/**
+ * Значения MET — из Compendium of Physical Activities 2024 (pacompendium.com), сверены по самим
+ * таблицам на сайте. Прежние округлённые значения «по памяти» заменены.
+ * Для сквоша в Compendium две строки: 15652 «Squash, general» = 7,3 и 15650 «Squash (Taylor 530)» = 12,0.
+ */
+export const ACTIVITIES: Activity[] = [
+  { id: 'squash', name: 'Сквош, обычная игра', group: 'Игровые', met: 7.3, code: '15652' },
+  { id: 'squash-hard', name: 'Сквош, интенсивная игра', group: 'Игровые', met: 12.0, code: '15650' },
+  { id: 'tennis', name: 'Теннис, общий', group: 'Игровые', met: 6.8, code: '15675' },
+  { id: 'badminton', name: 'Бадминтон, для удовольствия', group: 'Игровые', met: 5.5, code: '15030' },
+  { id: 'cardio-aerobic', name: 'Кардио: аэробика, общая', group: 'Кардио', met: 7.3, code: '02000' },
+  { id: 'cardio-hiit', name: 'Кардио: интервалы (HIIT), умеренно', group: 'Кардио', met: 7.0, code: '02210' },
+  { id: 'cardio-elliptical', name: 'Кардио: эллипс, умеренно', group: 'Кардио', met: 5.0, code: '02048' },
+  { id: 'cardio-rowing', name: 'Кардио: гребной тренажёр, умеренно', group: 'Кардио', met: 5.0, code: '02071' },
+  { id: 'cardio-bike', name: 'Кардио: велотренажёр, общий', group: 'Кардио', met: 6.8, code: '01200' },
+  { id: 'run', name: 'Бег, свободный темп', group: 'Ходьба и бег', met: 7.5, code: '12020' },
+  { id: 'walk-brisk', name: 'Быстрая ходьба для упражнения (5,6–6,3 км/ч)', group: 'Ходьба и бег', met: 4.8, code: '17200' },
+  { id: 'bike', name: 'Велосипед, умеренный темп', group: 'Ходьба и бег', met: 7.0, code: '01016' },
+  { id: 'swim', name: 'Плавание, кроль, медленно', group: 'Вода', met: 5.8, code: '18292' },
+  { id: 'strength-light', name: 'Силовая, несколько упражнений 8–15 повторов', group: 'Силовые и гибкость', met: 3.5, code: '02054' },
+  { id: 'strength-hard', name: 'Силовая, интенсивная', group: 'Силовые и гибкость', met: 6.0, code: '02050' },
+  { id: 'circuit', name: 'Круговая тренировка, умеренно', group: 'Силовые и гибкость', met: 5.0, code: '02035' },
+  { id: 'yoga', name: 'Йога, хатха', group: 'Силовые и гибкость', met: 2.3, code: '02150' },
 ];
 
 export const findWorkout = (id: string): Workout | undefined =>

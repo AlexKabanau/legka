@@ -9,7 +9,8 @@ import Link from 'next/link';
 import { useStore, dayKey, todayStr, EMPTY_LOG } from '@/lib/store';
 import { groupById } from '@/data/food-groups';
 import * as eng from '@/lib/medical-engine';
-import { derive } from '@/lib/derive';
+import { deriveFor } from '@/lib/derive';
+import { stepKcal } from '@/lib/steps';
 import DeficitSheet from '@/components/report/DeficitSheet';
 import WaterSheet from '@/components/report/WaterSheet';
 import SleepSheet from '@/components/report/SleepSheet';
@@ -61,13 +62,16 @@ export default function ReportPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const [sheet, setSheet] = useState<SheetId>(null);
-  const { profiles, activeSlug, entries, logs, measurements, patchLog, saveWeight, closeDay, reopenDay, addCustomWorkout, removeCustomWorkout } = useStore();
+  const store = useStore();
+  const { profiles, activeSlug, entries, logs, measurements, patchLog, saveWeight, closeDay, reopenDay, addCustomWorkout, removeCustomWorkout, reviewSteps } = store;
+  const reviewKey = `${activeSlug}|${todayStr()}`;
+  useEffect(() => { reviewSteps(activeSlug, todayStr()); }, [reviewKey, reviewSteps, activeSlug]);
   if (!mounted) return null;
 
   const p0 = profiles.find((x) => x.slug === activeSlug)!;
   const date = todayStr();
-  const dv = derive(p0, measurements[p0.slug] ?? [], date);
-  const p = { ...p0, targetKcal: dv.targetKcal };
+  const dv = deriveFor(p0, { measurements, logs }, date);
+  const p = { ...p0, targetKcal: dv.targetKcal, stepsGoal: dv.goal.base };
   const log = logs[dayKey(p.slug, date)] ?? EMPTY_LOG;
   const list = entries[dayKey(p.slug, date)] ?? [];
   const patch = (x: Partial<typeof EMPTY_LOG>) => patchLog(p.slug, date, x);
@@ -78,13 +82,13 @@ export default function ReportPage() {
 
   // обмен и быт — из анкеты (Кетч-Макардл при наличии % жира с весов, иначе Миффлин)
   const base = dv.base;
-  const stepsPart = eng.stepsKcal(log.steps, weight);
+  const stepsPart = stepKcal(log.steps, weight, dv.heightCm, p.gender);
   const workoutPart = log.workoutKcal;
   const tdee = base + stepsPart + workoutPart;
   const deficit = eng.realDeficit(tdee, eaten);
 
   // копилка и оценка дня
-  const sum = summarize({ p, entries, logs, date, moveKcal: stepsPart + workoutPart });
+  const sum = summarize({ p: { ...p, startDate: p.startDate ?? date }, entries, logs, date, moveKcal: stepsPart + workoutPart });
   const macro = eng.macroTargets(p.targetWeightKg, p.targetKcal);
   const sleepForScore = log.sleepSet ? eng.sleepMinutes(log.bed, log.wake) : null;
   const scored = eng.dayScore({
@@ -99,7 +103,8 @@ export default function ReportPage() {
 
   const sleepMin = log.sleepSet ? eng.sleepMinutes(log.bed, log.wake) : null;
   const sleepSt = sleepMin ? eng.sleepStatus(sleepMin) : null;
-  const dayNo = eng.dayNumber(p.startDate, date);
+  const started = !!p.startDate;
+  const dayNo = started ? eng.dayNumber(p.startDate as string, date) : 0;
   const d = new Date();
   const stepsLeft = Math.max(0, p.stepsGoal - log.steps);
   const deficitColor = deficit < 0 ? 'text-red-500' : 'text-emerald-500';
@@ -112,7 +117,7 @@ export default function ReportPage() {
       <header className="flex items-start justify-between">
         <div>
           <div className="text-[11px] tracking-widest text-gray-400">{MONTHS[d.getMonth()]}, {WEEKDAYS[d.getDay()]}</div>
-          <h1 className="font-display text-3xl">ДЕНЬ <span className="text-brand">{dayNo}</span></h1>
+          <h1 className="font-display text-3xl">{started ? <>ДЕНЬ <span className="text-brand">{dayNo}</span></> : <span className="text-gray-400">Путь не начат</span>}</h1>
         </div>
         <div className="flex items-center gap-2">
           <button onClick={() => setSheet('piggy')} className="relative flex items-center gap-1 rounded-full bg-white px-4 py-2 text-brand">
@@ -125,7 +130,7 @@ export default function ReportPage() {
 
       {!p.completed && (
         <Link href="/profile" className="mt-3 block rounded-2xl bg-amber-50 p-3 text-sm text-amber-700">
-          Анкета не заполнена: дефицит считается приблизительно. Заполнить →
+          Анкета не заполнена: цифры приблизительные, а отсчёт пути ещё не начат. Заполнить →
         </Link>
       )}
 
@@ -266,7 +271,7 @@ export default function ReportPage() {
       {(sheet === 'motivation' || sheet === 'energy') && (
         <ScoreSheet kind={sheet} value={log[sheet]} onSave={(v) => patch({ [sheet]: v })} onClose={() => setSheet(null)} />
       )}
-      {sheet === 'steps' && <StepsSheet steps={log.steps} base={p.stepsGoal} max={12091} weightKg={weight} onSave={(n) => patch({ steps: n })} onClose={() => setSheet(null)} />}
+      {sheet === 'steps' && <StepsSheet steps={log.steps} base={dv.goal.base} max={dv.goal.max} kcalPer1000={stepKcal(1000, weight, dv.heightCm, p.gender)} onSave={(n) => patch({ steps: n })} onClose={() => setSheet(null)} />}
       {sheet === 'weight' && <WeightSheet value={weight} onSave={(kg) => saveWeight(p.slug, date, kg)} onClose={() => setSheet(null)} onCharts={() => setSheet('dynamics')} />}
       {sheet === 'dynamics' && (
         <DynamicsSheet measurements={measurements[p.slug] ?? []} startWeightKg={p.startWeightKg} targetWeightKg={p.targetWeightKg} onClose={() => setSheet(null)} />

@@ -64,6 +64,14 @@ export function workoutKcal(met: number, weightKg: number, minutes: number): num
   return met * weightKg * (minutes / 60);
 }
 
+/**
+ * Нетто-расход тренировки: (MET − 1) × вес × часы. Покой в эти минуты уже учтён в BMR × PAL,
+ * поэтому брутто-формула из ТЗ (MET × вес × часы) считала бы его дважды — так же, как и для шагов.
+ */
+export function workoutKcalNet(met: number, weightKg: number, minutes: number): number {
+  return Math.max(0, met - 1) * weightKg * (minutes / 60);
+}
+
 export function tdee(p: {
   bmr: number;
   palBase: number;

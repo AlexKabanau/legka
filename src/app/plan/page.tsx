@@ -6,7 +6,8 @@ import * as eng from '@/lib/medical-engine';
 import { FOOD_GROUPS, CATEGORY_TITLES, groupById, type FoodGroup, type MacroCategory } from '@/data/food-groups';
 import Ring from '@/components/Ring';
 import AddSheet from '@/components/AddSheet';
-import { derive } from '@/lib/derive';
+import { deriveFor } from '@/lib/derive';
+import { stepKcal } from '@/lib/steps';
 import Link from 'next/link';
 import { PiggyBank, Settings } from 'lucide-react';
 import { summarize } from '@/lib/day';
@@ -25,12 +26,13 @@ const shiftDate = (d: string, n: number) => {
 export default function PlanPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
-  const { profiles, activeSlug, entries, logs, setActive, addEntry, removeEntry, patchLog } = useStore();
+  const { profiles, activeSlug, entries, setActive, addEntry, removeEntry, patchLog } = useStore();
   const [piggy, setPiggy] = useState(false);
   const p0 = profiles.find((x) => x.slug === activeSlug)!;
   const today = todayStr();
   const measurements = useStore((s) => s.measurements[p0.slug]) ?? [];
-  const dv = derive(p0, measurements, today);
+  const logs = useStore((s) => s.logs);
+  const dv = deriveFor(p0, { measurements: { [p0.slug]: measurements }, logs }, today);
   // targetKcal для остальной страницы — из анкеты (авто или ручная)
   const p = { ...p0, targetKcal: dv.targetKcal };
   const [date, setDate] = useState(today);
@@ -183,7 +185,7 @@ export default function PlanPage() {
 
       {piggy && (() => {
         const L = logs[dayKey(p.slug, date)];
-        const sum = summarize({ p, entries, logs, date, moveKcal: (L?.steps ?? 0) * p.weightKg * 0.0005 + (L?.workoutKcal ?? 0) });
+        const sum = summarize({ p: { ...p, startDate: p.startDate ?? date }, entries, logs, date, moveKcal: stepKcal(L?.steps ?? 0, dv.weightKg, dv.heightCm, p.gender) + (L?.workoutKcal ?? 0) });
         return <PiggySheet balance={sum.points.available} s={sum} onCheat={(on) => patchLog(p.slug, date, { cheat: on })} onClose={() => setPiggy(false)} />;
       })()}
 

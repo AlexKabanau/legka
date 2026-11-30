@@ -1,4 +1,5 @@
 import type { Gender, MealsPerDay } from './medical-engine';
+import type { StepGoalState } from './steps';
 
 export interface CustomMetric {
   name: string;
@@ -68,10 +69,14 @@ export interface Profile {
   gender: Gender;
   birthDate: string | null;
   heightCm: number | null;
+  /** 0 — не задан; при первом сохранении анкеты берётся текущий вес */
   startWeightKg: number;
+  /** 0 — не задан */
   weightKg: number;
+  /** 0 — не задан */
   targetWeightKg: number;
-  startDate: string;
+  /** null — путь ещё не начат; ставится в день первого сохранения анкеты */
+  startDate: string | null;
   /** PAL бытовой активности без шагов: 1.2 / 1.3 / 1.4 */
   palBase: number;
   mealsPerDay: MealsPerDay;
@@ -79,7 +84,12 @@ export interface Profile {
   targetKcalOverride: number | null;
   piggyPoints: number;
   waterGoalMl: number;
-  stepsGoal: number;
+  /** состояние расчётной цели по шагам (см. steps.ts) */
+  stepGoal: StepGoalState;
+  /** своя цель по шагам; null — использовать расчётную */
+  stepGoalManual: number | null;
+  /** отметки, при которых цель по шагам не растёт, а при беременности нет калорийного дефицита */
+  health: { pregnant: boolean; cvd: boolean; jointPain: boolean };
   /** 1 или 2; на 2-м этапе вкусняшки вдвое дешевле */
   stage: 1 | 2;
   /** анкета заполнена */
