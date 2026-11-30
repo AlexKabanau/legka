@@ -75,6 +75,7 @@ interface State {
   patchProfile: (slug: string, patch: Partial<Profile>) => void;
   addProfile: (name: string, gender: Profile['gender']) => string;
   saveMeasurement: (slug: string, m: Measurement) => void;
+  saveWeight: (slug: string, date: string, kg: number) => void;
   patchLog: (slug: string, date: string, patch: Partial<DayLog>) => void;
   addEntry: (slug: string, date: string, e: Omit<Entry, 'id'>) => void;
   removeEntry: (slug: string, date: string, id: string) => void;
@@ -108,6 +109,23 @@ export const useStore = create<State>()(
           const latest = list[list.length - 1];
           return {
             measurements: { ...s.measurements, [slug]: list },
+            profiles: s.profiles.map((p) => (p.slug === slug ? { ...p, weightKg: latest.weightKg } : p)),
+          };
+        }),
+
+      // Вес за день: пишем и в дневной лог, и в замеры (для графиков), не затирая
+      // остальные поля замера этого дня. Текущий вес профиля — по самой свежей дате.
+      saveWeight: (slug, date, kg) =>
+        set((s) => {
+          const k = dayKey(slug, date);
+          const list = s.measurements[slug] ?? [];
+          const prev = list.find((x) => x.date === date);
+          const merged = { ...(prev ?? { date }), date, weightKg: kg };
+          const next = [...list.filter((x) => x.date !== date), merged].sort((a, b) => a.date.localeCompare(b.date));
+          const latest = next[next.length - 1];
+          return {
+            logs: { ...s.logs, [k]: { ...EMPTY_LOG, ...s.logs[k], weightKg: kg } },
+            measurements: { ...s.measurements, [slug]: next },
             profiles: s.profiles.map((p) => (p.slug === slug ? { ...p, weightKg: latest.weightKg } : p)),
           };
         }),

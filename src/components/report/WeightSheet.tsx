@@ -3,12 +3,13 @@ import { useState } from 'react';
 import Sheet from '@/components/Sheet';
 
 export default function WeightSheet({
-  value, onSave, onClose,
-}: { value: number; onSave: (kg: number) => void; onClose: () => void }) {
+  value, onSave, onClose, onCharts,
+}: { value: number; onSave: (kg: number) => void; onClose: () => void; onCharts: () => void }) {
   const [w, setW] = useState(value);
   const step = (d: number) => setW((x) => Math.round((x + d) * 10) / 10);
   return (
     <Sheet title="Вес сегодня" subtitle="Утром, натощак — самое точное" onClose={onClose}>
+      <button onClick={onCharts} className="mb-3 w-full rounded-full border border-gray-200 bg-white py-2 text-brand">📈 Графики</button>
       <div className="flex items-center justify-center gap-4">
         <button onClick={() => step(-0.1)} className="h-12 w-12 rounded-full bg-white text-2xl">−</button>
         <div className="font-display text-6xl">{w.toFixed(1)}<span className="ml-1 text-lg text-gray-400">кг</span></div>

@@ -12,9 +12,10 @@ import SleepSheet from '@/components/report/SleepSheet';
 import ScoreSheet from '@/components/report/ScoreSheet';
 import StepsSheet from '@/components/report/StepsSheet';
 import WeightSheet from '@/components/report/WeightSheet';
+import DynamicsSheet from '@/components/report/DynamicsSheet';
 import NoteSheet from '@/components/report/NoteSheet';
 
-type SheetId = null | 'deficit' | 'water' | 'sleep' | 'motivation' | 'energy' | 'steps' | 'weight' | 'note';
+type SheetId = null | 'deficit' | 'water' | 'sleep' | 'motivation' | 'energy' | 'steps' | 'weight' | 'note' | 'dynamics';
 
 const MONTHS = ['ЯНВАРЬ', 'ФЕВРАЛЬ', 'МАРТ', 'АПРЕЛЬ', 'МАЙ', 'ИЮНЬ', 'ИЮЛЬ', 'АВГУСТ', 'СЕНТЯБРЬ', 'ОКТЯБРЬ', 'НОЯБРЬ', 'ДЕКАБРЬ'];
 const WEEKDAYS = ['ВОСКРЕСЕНЬЕ', 'ПОНЕДЕЛЬНИК', 'ВТОРНИК', 'СРЕДА', 'ЧЕТВЕРГ', 'ПЯТНИЦА', 'СУББОТА'];
@@ -56,7 +57,7 @@ export default function ReportPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
   const [sheet, setSheet] = useState<SheetId>(null);
-  const { profiles, activeSlug, entries, logs, measurements, patchLog } = useStore();
+  const { profiles, activeSlug, entries, logs, measurements, patchLog, saveWeight } = useStore();
   if (!mounted) return null;
 
   const p0 = profiles.find((x) => x.slug === activeSlug)!;
@@ -218,7 +219,10 @@ export default function ReportPage() {
         <ScoreSheet kind={sheet} value={log[sheet]} onSave={(v) => patch({ [sheet]: v })} onClose={() => setSheet(null)} />
       )}
       {sheet === 'steps' && <StepsSheet steps={log.steps} base={p.stepsGoal} max={12091} weightKg={weight} onSave={(n) => patch({ steps: n })} onClose={() => setSheet(null)} />}
-      {sheet === 'weight' && <WeightSheet value={weight} onSave={(kg) => patch({ weightKg: kg })} onClose={() => setSheet(null)} />}
+      {sheet === 'weight' && <WeightSheet value={weight} onSave={(kg) => saveWeight(p.slug, date, kg)} onClose={() => setSheet(null)} onCharts={() => setSheet('dynamics')} />}
+      {sheet === 'dynamics' && (
+        <DynamicsSheet measurements={measurements[p.slug] ?? []} startWeightKg={p.startWeightKg} targetWeightKg={p.targetWeightKg} onClose={() => setSheet(null)} />
+      )}
       {sheet === 'note' && <NoteSheet value={log.note} onSave={(t) => patch({ note: t })} onClose={() => setSheet(null)} />}
     </div>
   );
