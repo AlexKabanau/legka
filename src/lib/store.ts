@@ -5,6 +5,7 @@ import type { DayLog, Entry, Measurement, Profile } from './types';
 import { dayKey as dk, todayStr as ts } from './dates';
 import { INITIAL_STEP_GOAL, reviewStepGoal, stepHistory } from './steps';
 import { ageYears } from './medical-engine';
+import { toggleInList } from './articles';
 
 export type { Profile, Measurement } from './types';
 
@@ -85,6 +86,9 @@ interface State {
   saveWeight: (slug: string, date: string, kg: number) => void;
   patchLog: (slug: string, date: string, patch: Partial<DayLog>) => void;
   programs: Record<string, number[]>;
+  /** slug → id статей в закладках */
+  bookmarks: Record<string, string[]>;
+  toggleBookmark: (slug: string, articleId: string) => void;
   toggleWorkout: (slug: string, date: string, id: string) => void;
   addCustomWorkout: (slug: string, date: string, w: { name: string; minutes: number; kcal: number }) => void;
   removeCustomWorkout: (slug: string, date: string, id: string) => void;
@@ -104,6 +108,10 @@ export const useStore = create<State>()(
       logs: {},
       measurements: {},
       programs: {},
+      bookmarks: {},
+
+      toggleBookmark: (slug, articleId) =>
+        set((s) => ({ bookmarks: { ...s.bookmarks, [slug]: toggleInList(s.bookmarks[slug] ?? [], articleId) } })),
 
       setActive: (slug) => set({ activeSlug: slug }),
 
