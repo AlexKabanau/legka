@@ -109,6 +109,30 @@ describe('копилка', () => {
   });
 });
 
+describe('сон и дни', () => {
+  it('23:00 → 07:10 = 8 ч 10 м (скрин)', () => {
+    expect(m.sleepMinutes('23:00', '07:10')).toBe(490);
+    expect(m.formatDuration(490)).toBe('8 ч 10 м');
+  });
+  it('границы статусов', () => {
+    expect(m.sleepStatus(419)).toBe('short');
+    expect(m.sleepStatus(420)).toBe('norm');
+    expect(m.sleepStatus(540)).toBe('norm');
+    expect(m.sleepStatus(541)).toBe('long');
+  });
+  it('день 58 на 17 ноября при старте 21 сентября (скрин)', () => {
+    expect(m.dayNumber('2026-09-21', '2026-11-17')).toBe(58);
+  });
+  it('возраст', () => {
+    expect(m.ageYears('1989-12-01', '2026-11-30')).toBe(36);
+    expect(m.ageYears('1989-11-30', '2026-11-30')).toBe(37);
+  });
+  it('проценты', () => {
+    expect(m.percent(250, 1500)).toBe(17);
+    expect(m.percent(756, 1900)).toBe(40);
+  });
+});
+
 describe('вода', () => {
   it('30–35 мл/кг', () => {
     expect(m.totalFluidNeedMl(70)).toEqual({ min: 2100, max: 2450 });

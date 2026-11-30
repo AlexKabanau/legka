@@ -34,11 +34,33 @@ const DEFAULTS: Profile[] = [
   { slug: 'nastya', name: 'Настя', gender: 'female', targetKcal: 1500, weightKg: 65, targetWeightKg: 58, mealsPerDay: 3, piggyPoints: 0, waterGoalMl: 1500, stepsGoal: 9091, placeholder: true },
 ];
 
+export interface DayLog {
+  waterMl: number;
+  bed: string;
+  wake: string;
+  sleepSet: boolean;
+  steps: number;
+  motivation: number | null;
+  energy: number | null;
+  weightKg: number | null;
+  note: string;
+  closed: boolean;
+}
+
+export const EMPTY_LOG: DayLog = {
+  waterMl: 0, bed: '23:00', wake: '07:10', sleepSet: false, steps: 0,
+  motivation: null, energy: null, weightKg: null, note: '', closed: false,
+};
+
 interface State {
   profiles: Profile[];
   activeSlug: string;
   /** ключ: slug|YYYY-MM-DD */
   entries: Record<string, Entry[]>;
+  logs: Record<string, DayLog>;
+  /** дата старта программы по профилю */
+  startDates: Record<string, string>;
+  patchLog: (slug: string, date: string, patch: Partial<DayLog>) => void;
   setActive: (slug: string) => void;
   addEntry: (slug: string, date: string, e: Omit<Entry, 'id'>) => void;
   removeEntry: (slug: string, date: string, id: string) => void;
@@ -54,6 +76,14 @@ export const useStore = create<State>()(
       profiles: DEFAULTS,
       activeSlug: 'sasha',
       entries: {},
+      logs: {},
+      // Саша: старт 21 сентября (скрин «Твоя история»); у Насти пока сегодня.
+      startDates: { sasha: '2026-09-21', nastya: todayStr() },
+      patchLog: (slug, date, patch) =>
+        set((s) => {
+          const k = dayKey(slug, date);
+          return { logs: { ...s.logs, [k]: { ...EMPTY_LOG, ...s.logs[k], ...patch } } };
+        }),
       setActive: (slug) => set({ activeSlug: slug }),
       addEntry: (slug, date, e) =>
         set((s) => {

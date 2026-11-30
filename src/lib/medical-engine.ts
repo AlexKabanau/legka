@@ -269,3 +269,51 @@ export function piggyCost(light: TrafficLight, kcal: number, stage: 1 | 2, cheat
 
 export const dailySweetsLimitKcal = (target: number): number =>
   Math.round(target * SWEETS_DAILY_LIMIT_SHARE);
+
+/* ---------- Отчёт: сон, день, возраст ---------- */
+
+const toMin = (hhmm: string): number => {
+  const [h, m] = hhmm.split(':').map(Number);
+  return h * 60 + m;
+};
+
+/** Длительность сна в минутах; подъём «на следующий день», если он раньше отбоя. */
+export function sleepMinutes(bed: string, wake: string): number {
+  const diff = toMin(wake) - toMin(bed);
+  return diff > 0 ? diff : diff + 24 * 60;
+}
+
+export type SleepStatus = 'short' | 'norm' | 'long';
+/** < 7 ч — мало, 7–9 ч — норма, > 9 ч — много (по ТЗ и экрану сна). */
+export function sleepStatus(minutes: number): SleepStatus {
+  if (minutes < 7 * 60) return 'short';
+  if (minutes > 9 * 60) return 'long';
+  return 'norm';
+}
+
+export function formatDuration(minutes: number): string {
+  return `${Math.floor(minutes / 60)} ч ${String(minutes % 60).padStart(2, '0')} м`;
+}
+
+/** Номер дня от даты старта (день старта = день 1). Даты в формате YYYY-MM-DD. */
+export function dayNumber(startDate: string, date: string): number {
+  const a = Date.parse(startDate + 'T00:00:00Z');
+  const b = Date.parse(date + 'T00:00:00Z');
+  return Math.floor((b - a) / 86_400_000) + 1;
+}
+
+export function ageYears(birthDate: string, onDate: string): number {
+  const b = new Date(birthDate + 'T00:00:00Z');
+  const d = new Date(onDate + 'T00:00:00Z');
+  let age = d.getUTCFullYear() - b.getUTCFullYear();
+  const beforeBirthday =
+    d.getUTCMonth() < b.getUTCMonth() ||
+    (d.getUTCMonth() === b.getUTCMonth() && d.getUTCDate() < b.getUTCDate());
+  if (beforeBirthday) age -= 1;
+  return age;
+}
+
+/** Прогресс по воде и по клетчатке для бейджей. */
+export const fiberBadge = (g: number): 'low' | 'norm' => (g >= 20 ? 'norm' : 'low');
+export const percent = (value: number, goal: number): number =>
+  goal > 0 ? Math.round((value / goal) * 100) : 0;
