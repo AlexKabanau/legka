@@ -1,0 +1,878 @@
+{
+  "collection": "snacks",
+  "source_pdf": "2042c914 1.pdf",
+  "note_calories": "Граммовка в рецептах указана из расчета 1500 ккал в день (сноска на страницах рецептов)",
+  "intro": null,
+  "recipes": [
+    {
+      "id": "kefir-s-khlebtsami",
+      "title": "Кефир с хлебцами",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "кефир",
+            "amount": 200,
+            "amount_g": 200,
+            "unit": "г",
+            "note": "",
+            "amount_max": 300
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": "",
+            "amount_max": 50
+          }
+        ],
+        "other": [
+          {
+            "name": "любые овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [],
+      "source_page": 2,
+      "uncertain": [
+        "диапазон в источнике: кефир 200-300; amount = нижняя граница",
+        "диапазон в источнике: хлебцы 30-50; amount = нижняя граница",
+        "шаги приготовления в источнике отсутствуют"
+      ]
+    },
+    {
+      "id": "yogurt-s-fruktami",
+      "title": "Йогурт с фруктами",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "йогурт",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": "",
+            "amount_max": 200
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "фрукты (апельсин, груша)",
+            "amount": 200,
+            "amount_g": 200,
+            "unit": "г",
+            "note": "",
+            "amount_max": 350
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Нарезаем фрукты кубиком, добавляем йогурт или выпиваем йогурт и съедаем фрукты."
+      ],
+      "source_page": 2,
+      "uncertain": [
+        "диапазон в источнике: йогурт 150-200; amount = нижняя граница",
+        "диапазон в источнике: фрукты (апельсин, груша) 200-350; amount = нижняя граница"
+      ]
+    },
+    {
+      "id": "tvorog-s-sukhofruktami",
+      "title": "Творог с сухофруктами",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": "",
+            "amount_max": 200
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "яблоко",
+            "amount": 200,
+            "amount_g": 200,
+            "unit": "г",
+            "note": "",
+            "amount_max": 350
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Смешиваем творог с фруктами или выкладываем"
+      ],
+      "source_page": 2,
+      "uncertain": [
+        "диапазон в источнике: творог 120-200; amount = нижняя граница",
+        "диапазон в источнике: яблоко 200-350; amount = нижняя граница",
+        "в оглавлении 'Творог с сухофруктами', но в рецепте указано яблоко 200-350 г, сухофрукты без граммовки; шаг обрывается на стр. 2 ('...или выкладываем')"
+      ]
+    },
+    {
+      "id": "smuzi-iz-yogurta-i-yagod",
+      "title": "Смузи из йогурта и ягод",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "йогурт",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": "",
+            "amount_max": 200
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "ягоды",
+            "amount": 200,
+            "amount_g": 200,
+            "unit": "г",
+            "note": "",
+            "amount_max": 350
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Положите все ингредиенты в блендер и измельчите до однородной консистенции. Налейте в стакан и подавайте."
+      ],
+      "source_page": 3,
+      "uncertain": [
+        "диапазон в источнике: йогурт 150-200; amount = нижняя граница",
+        "диапазон в источнике: ягоды 200-350; amount = нижняя граница"
+      ]
+    },
+    {
+      "id": "smuzi-iz-kefira-i-yagod",
+      "title": "Смузи из кефира и ягод",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "кефир",
+            "amount": 200,
+            "amount_g": 200,
+            "unit": "г",
+            "note": "",
+            "amount_max": 300
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "ягоды (ежевика, малина)",
+            "amount": 200,
+            "amount_g": 200,
+            "unit": "г",
+            "note": "",
+            "amount_max": 350
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Положите все ингредиенты в блендер и измельчите до однородной консистенции. Налейте в стакан и подавайте."
+      ],
+      "source_page": 3,
+      "uncertain": [
+        "диапазон в источнике: кефир 200-300; amount = нижняя граница",
+        "диапазон в источнике: ягоды (ежевика, малина) 200-350; amount = нижняя граница"
+      ]
+    },
+    {
+      "id": "yogurt-s-kakao-khlebtsy",
+      "title": "Йогурт с какао, хлебцы",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "йогурт",
+            "amount": 285,
+            "amount_g": 285,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 40,
+            "amount_g": 40,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "какао",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "ч.л.",
+            "note": ""
+          },
+          {
+            "name": "заменитель сахара по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Йогурт смешиваем с какао и сахарным заменителем, хорошо перемешиваем. Подаем с хлебцами."
+      ],
+      "source_page": 3,
+      "uncertain": []
+    },
+    {
+      "id": "puding-s-fruktami",
+      "title": "Пудинг с фруктами",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог мягкий",
+            "amount": 90,
+            "amount_g": 90,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "йогурт",
+            "amount": 140,
+            "amount_g": 140,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "апельсин",
+            "amount": 300,
+            "amount_g": 300,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "желатин",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Желатин замачиваем в небольшом количестве холодной воды. В небольшом сотейнике нагреваем его, до полного растворения всех гранул.",
+        "Йогурт смешать с фруктами, по желанию добавить заменитель сахара. Тонкой струйкой вливаем желатин и тщательно перемешиваем.",
+        "Разливаем в стаканчики и ставим в холодильник для застывания."
+      ],
+      "source_page": 4,
+      "uncertain": []
+    },
+    {
+      "id": "zhele-iz-ryazhenki-i-sukhofruktov",
+      "title": "Желе из ряженки и сухофруктов",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "ряженка",
+            "amount": 345,
+            "amount_g": 345,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "чернослив, курага (общий вес)",
+            "amount": 60,
+            "amount_g": 60,
+            "unit": "г",
+            "note": "вес указан на оба продукта вместе"
+          }
+        ],
+        "other": [
+          {
+            "name": "какао",
+            "amount": 5,
+            "amount_g": 5,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "желатин",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "воды",
+            "amount": 50,
+            "amount_g": null,
+            "unit": "мл",
+            "note": ""
+          },
+          {
+            "name": "подсластитель",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Желатин смешать с водой и ставим на 15 секунд в микроволновку.",
+        "Сухофрукты залить кипятком на 15 минут, порезать на кусочки.",
+        "К ряженке добавить какао и подсластитель, вливаем желатин и взбиваем. Добавляем сухофрукты, разливаем по формам и ставим в холодильник на 2 часа."
+      ],
+      "source_page": 4,
+      "uncertain": [
+        "'чернослив, курага 60 г' - 60 г указано на оба продукта вместе, раздельно не указано"
+      ]
+    },
+    {
+      "id": "salat-s-midiyami-khlebtsy",
+      "title": "Салат с мидиями, хлебцы",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "мидии",
+            "amount": 170,
+            "amount_g": 170,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "лимонный сок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок (",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "зубчика",
+            "note": ")"
+          },
+          {
+            "name": "салатный микс",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Мидии очищаем и тщательно промываем.",
+        "На разогретую сковороду выкладываем мидии, через пресс выдавливаем зубчик чеснока и обжариваем все на сухой сковороде в течении 3-5 минут постоянно перемешивая.",
+        "Делаем заправку: сок лимона смешиваем с соевым соусом, добавляем мелко рубленый или выдавленный через пресс чеснок, перец.",
+        "Выкладываем на тарелку микс салата, сверху помидор, мидии. Поливаем заправкой и подаем с хлебцами."
+      ],
+      "source_page": 5,
+      "uncertain": []
+    },
+    {
+      "id": "salat-s-tuntsom-khlebtsy",
+      "title": "Салат с тунцом, хлебцы",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "тунец консервированный",
+            "amount": 175,
+            "amount_g": 175,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "листья салата",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидоры",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Огурцы и помидор нарезаем полукольцами, или половинками, если используете черри.",
+        "Нарезаем лук кольцами, смешиваем с листьями салата, огурцом и помидором.",
+        "С тунца сливаем жидкость. Добавляем в салат, перемешиваем. Подаем вместе с хлебцами."
+      ],
+      "source_page": 5,
+      "uncertain": []
+    },
+    {
+      "id": "domashnie-sosiski-khlebtsy",
+      "title": "Домашние сосиски, хлебцы",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "куриное филе",
+            "amount": 70,
+            "amount_g": 70,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "ряженка",
+            "amount": 60,
+            "amount_g": 60,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 40,
+            "amount_g": 40,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Куриное филе, яйцо, ряженку, чеснок, соль, специи поместить в блендер и перемолоть.",
+        "Затем разделить полученный фарш на отдельные порции и завернуть в пищевую пленку, формируя сосиски.",
+        "Отварить в кипящей воде в течение 10 минут. Подавать с отварным брокколи и хлебцами."
+      ],
+      "source_page": 6,
+      "uncertain": []
+    },
+    {
+      "id": "pechenochnyy-pashtet",
+      "title": "Печеночный паштет",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "печень куриная",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": "",
+            "amount_max": 150
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": "",
+            "amount_max": 50
+          }
+        ],
+        "other": [
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "морковь",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Печень отвариваем на небольшом огне под крышкой до готовности. Лук нарезаем кубиком, морковь трем на терке.",
+        "Обжариваем на небольшом огне лук и морковь 2-3 минуты до золотистого цвета.",
+        "С помощью блендера делаем из печени и овощей паштет, добавляем соль, специи, если получается слишком сухой, доливаем немного бульона. Намазать на хлебцы."
+      ],
+      "source_page": 6,
+      "uncertain": [
+        "диапазон в источнике: печень куриная 100-150; amount = нижняя граница",
+        "диапазон в источнике: хлебцы 30-50; amount = нижняя граница"
+      ]
+    },
+    {
+      "id": "salat-s-kalmarom-i-risom",
+      "title": "Салат с кальмаром и рисом",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "кальмар (кольца)",
+            "amount": 80,
+            "amount_g": 80,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "йогурт",
+            "amount": 70,
+            "amount_g": 70,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "кукуруза",
+            "amount": 40,
+            "amount_g": 40,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "маленькая луковица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимонный сок по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую подсоленную воду засыпаем рис, варим до готовности.",
+        "Тушку кальмара моем, очищаем от пленок и варим после закипания в подсоленной воде около 4 минут. Остужаем. Сырые кольца кальмара варим около 4 минут, готовые лишь опускаем в кипящую воду.",
+        "Отвариваем яйцо вкрутую.",
+        "Лук нарезаем мелким кубиком, ошпариваем, по желанию можно сбрызнуть его лимонным соком.",
+        "Смешиваем рис, кольца кальмара, лук, кукурузу, нарезанное. Добавляем зелень и йогурт, добавляем соль, перец, перемешиваем."
+      ],
+      "source_page": 7,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "syrniki",
+      "title": "Сырники",
+      "category": "snack",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "йогурт",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис или овсяные хлопья",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": "",
+            "amount_max": 50
+          }
+        ],
+        "other": [
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": "по желанию"
+          }
+        ]
+      },
+      "steps": [
+        "Смешиваем творог и яйцо. По желанию добавляем сах.зам., смолотые в муку хлопья или рис.",
+        "Формируем сырники, жарим на сухой сковороде. Йогурт вприкуску."
+      ],
+      "source_page": 7,
+      "uncertain": [
+        "диапазон в источнике: рис или овсяные хлопья 30-50; amount = нижняя граница"
+      ]
+    }
+  ]
+}

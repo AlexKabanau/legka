@@ -1,0 +1,1912 @@
+{
+ "plan_type": "vegetarian",
+ "base_plan_kcal": 1600,
+ "source_pdf": "6deeee75 2.pdf",
+ "days": [
+  {
+   "day": 1,
+   "breakfast": "tvorozhnyy-desert",
+   "lunch": "soevoe-myaso-v-dukhovke",
+   "dinner": "smuzi-s-orekhami"
+  },
+  {
+   "day": 2,
+   "breakfast": "tosty-s-tofu",
+   "lunch": "burrito-s-adygeyskim-syrom",
+   "dinner": "kartofel-zapechennyy-s-pomidorami"
+  },
+  {
+   "day": 3,
+   "breakfast": "tvorozhnyy-desert-s-mindalem",
+   "lunch": "obzharennoe-soevoe-myaso",
+   "dinner": "salat-s-tvorogom-morkovyu-i-chernoslivom"
+  },
+  {
+   "day": 4,
+   "breakfast": "smuzi-s-ryazhenkoy-i-chernoy-smorodinoy",
+   "lunch": "shampinony-tushenye-v-grecheskom-yogurte",
+   "dinner": "salat-iz-fruktov-s-tvorogom"
+  },
+  {
+   "day": 5,
+   "breakfast": "yogurtovaya-granita-s-klubnikoy",
+   "lunch": "kuskus-s-ovoshchami",
+   "dinner": "salat-iz-pasty-s-ovoshchami-i-tvorogom"
+  },
+  {
+   "day": 6,
+   "breakfast": "lenivaya-ovsyanka-s-exponenta",
+   "lunch": "omlet-iz-tofu",
+   "dinner": "roll-s-seytanom"
+  },
+  {
+   "day": 7,
+   "breakfast": "risovaya-kasha-s-yagodami-i-yogurtom",
+   "lunch": "baklazhany-pod-belym-sousom-iz-tofu",
+   "dinner": "bananovyy-smuzi-s-lnyanoy-mukoy"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "tvorozhnyy-desert",
+   "title": "Творожный десерт",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Творог",
+      "amount": 125,
+      "amount_g": 125,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Йогурт",
+      "amount": 126,
+      "amount_g": 126,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Орехи",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Сухофрукты",
+      "amount": 80,
+      "amount_g": 80,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Желатин",
+      "amount": 5,
+      "amount_g": 5,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Вода",
+      "amount": 50,
+      "amount_g": 50,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Сахарозаменитель",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Залить желатин холодной кипяченой водой, перемешать и оставить набухать",
+    "В чашу добавить творог, йогурт и сахарозаменитель",
+    "Пробить все блендером до образования однородной массы",
+    "Когда желатин набухнет, растопить его в микроволновке в течение 30 секунд и вылить к творожной массе и перемешать",
+    "Добавить орехи и сухофрукты и еще раз перемешать",
+    "Переложить в подходящую форму и оставить до полного застывания"
+   ],
+   "source_page": 3,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "soevoe-myaso-v-dukhovke",
+   "title": "Соевое мясо в духовке",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Соевое мясо",
+      "amount": 70,
+      "amount_g": 70,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сметана",
+      "amount": 25,
+      "amount_g": 25,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Растительное масло",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Картофель",
+      "amount": 330,
+      "amount_g": 330,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соевый соус",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Морковь",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Перец, помидор",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок, лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Укроп",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Базилик, орегано",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Соевое мясо предварительно замочить в холодной воде на 10-20 минут",
+    "Слить воду и слегка отжать соевое мясо, затем добавить сметану и соевый соус, хорошо все перемешать",
+    "Все овощи очистить, лук нарезать перьями, чеснок измельчить под прессом, все остальное нарезать средними кусочками",
+    "В разогретой сковороде с растительным маслом обжарить сначала морковь и лук, затем добавить болгарский перец и помидор, обжарить до полуготовности",
+    "Выложить в форму для запекания соевое мясо в соевом соусе, обжаренные овощи и картошку, посолить, добавить орегано и базилик, хорошо перемешать",
+    "Накрыть форму для запекания фольгой и поставить в разогретую до 180 °C духовку на 30 минут",
+    "Убрать фольгу и запекать блюдо еще 10-15 минут",
+    "Подать соевое мясо на стол в горячем виде, посыпав нарубленным укропом"
+   ],
+   "source_page": 3,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "smuzi-s-orekhami",
+   "title": "Смузи с орехами",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Кефир",
+      "amount": 365,
+      "amount_g": 365,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Орехи",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Малина",
+      "amount": 140,
+      "amount_g": 140,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Яблоко",
+      "amount": 100,
+      "amount_g": 100,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Груша",
+      "amount": 140,
+      "amount_g": 140,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Сахарозаменитель",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Яблоко и грушу очистить от кожуры, вырезать сердцевину и нарезать фрукты не крупными ломтиками",
+    "Положить ломтики в стакан блендера и добавить малину",
+    "Влить кефир, взбить блендером до однородности",
+    "Добавить сахарозаменитель и еще раз взбить",
+    "Готовый смузи с малиной, яблоком и грушей разлить в стаканы",
+    "При подаче напиток украсить ягодами малины",
+    "Орехи подать со смузи"
+   ],
+   "source_page": 4,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "tosty-s-tofu",
+   "title": "Тосты с тофу",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Сыр тофу",
+      "amount": 275,
+      "amount_g": 275,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Авокадо",
+      "amount": 65,
+      "amount_g": 65,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Хлеб",
+      "amount": 90,
+      "amount_g": 90,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соль, перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     },
+     {
+      "name": "Соевый соус",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Петрушка",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Паприка",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Сыр тофу нарезать небольшими кубиками",
+    "Петрушку измельчить",
+    "В стакан для взбивания положить тофу, авокадо и петрушку, влить соевый соус, посолить и поперчить по вкусу, добавить паприку",
+    "Ломтики белого тостового хлеба подсушить на сухой сковороде или в тостере, чтобы они немного подрумянились",
+    "Разрезать тосты по диагонали (на треугольники)",
+    "Смазать сырной намазкой и выложить на тарелку"
+   ],
+   "source_page": 4,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "burrito-s-adygeyskim-syrom",
+   "title": "Буррито с адыгейским сыром",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Адыгейский сыр",
+      "amount": 100,
+      "amount_g": 100,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сметана",
+      "amount": 50,
+      "amount_g": 50,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Растительное масло",
+      "amount": 5,
+      "amount_g": 5,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Лаваш",
+      "amount": 85,
+      "amount_g": 85,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Красный лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Листья салата",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Кабачок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидор",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Огурец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Горчица",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Сметану смешать с одной чайной ложкой горчицы",
+    "Обжарить на гриле с добавлением масла сладкий перец, нарезанный кружками цукини с двух сторон до готовности",
+    "Нарезать все крупной соломкой",
+    "Огурцы и помидоры нарезать средними кубиками, лук - мелко",
+    "Выложить часть салатных листьев, помидоры, огурцы, лук, жареные овощи и адыгейский сыр на лаваш",
+    "Добавить сверху соус из сметаны",
+    "Загнуть края лепешек, скрутить в буррито",
+    "Обжарить с двух сторон на сухой сковороде"
+   ],
+   "source_page": 5,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Кабачок/цукини: в списке «Другое» указан «Кабачок», в шаге «цукини»"
+   ]
+  },
+  {
+   "id": "kartofel-zapechennyy-s-pomidorami",
+   "title": "Картофель, запеченный с помидорами",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Йогурт",
+      "amount": 300,
+      "amount_g": 300,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сыр",
+      "amount": 45,
+      "amount_g": 45,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Картофель",
+      "amount": 255,
+      "amount_g": 255,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соль, перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     },
+     {
+      "name": "Прованские травы",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидор",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Картофель и помидоры нарезать тонкими ломтиками",
+    "Уложить в форму 1-й слой картофельных долек далее слой помидора, посолить и поперчить по вкусу",
+    "Натереть сыр на терке, смешать его с йогуртом и прованскими травами, можно разбавить соус немного водой",
+    "Залить сверху готовым соусом картофель с помидорами",
+    "Запекать час при температуре 180°С"
+   ],
+   "source_page": 5,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "tvorozhnyy-desert-s-mindalem",
+   "title": "Творожный десерт с миндалем",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Творог",
+      "amount": 215,
+      "amount_g": 215,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Миндаль",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Банан",
+      "amount": 152,
+      "amount_g": 152,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Горький шоколад",
+      "amount": 17,
+      "amount_g": 17,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Растворимый кофе",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "ст.л.",
+      "note": ""
+     },
+     {
+      "name": "Сахарозаменитель",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Кофе и сахарозаменитель растворить в 2 ст.л. кипяченой воды",
+    "Банан пюрировать в блендере",
+    "Добавить кофе в творог и аккуратно перемешать",
+    "Выложить массу в бокалы и поставить в холодильник на 20 минут",
+    "Перед подачей на стол украсить десерт миндалем и шоколадной стружкой"
+   ],
+   "source_page": 6,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "obzharennoe-soevoe-myaso",
+   "title": "Обжаренное соевое мясо",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Соевое мясо",
+      "amount": 70,
+      "amount_g": 70,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Кунжут",
+      "amount": 7,
+      "amount_g": 7,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Макароны",
+      "amount": 70,
+      "amount_g": 70,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соевый соус",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Перец чили",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Зеленый лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Имбирь",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Соевое мясо замочить в горячей воде на 10-15 минут",
+    "Слить воду, промыть соевое мясо в холодной воде, тщательно отжать кусочки",
+    "Разогреть сковороду на среднем огне, добавить немного растительного масла",
+    "Обжарить соевое мясо до сухой золотистой корочки",
+    "Измельчить мелко чеснок, имбирь и перец чили",
+    "Разогреть чистую сковороду с небольшим количеством масла и обжаривать имбирь, спустя пару секунд добавить чеснок и чили, жарить их до раскрытия аромата",
+    "Влить в сковороду соевый соус, добавить соевые кусочки и тушить до испарения жидкости",
+    "Когда выпарится почти весь соус, добавить порубленный зеленый лук",
+    "Жарить соевые кусочки до полного испарения жидкости",
+    "Перед подачей украсить соевое мясо зеленым луком и жареным кунжутом",
+    "Макароны отварить до готовности с добавлением соли и подать в качестве гарнира"
+   ],
+   "source_page": 6,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "salat-s-tvorogom-morkovyu-i-chernoslivom",
+   "title": "Салат с творогом, морковью и черносливом",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Творог",
+      "amount": 215,
+      "amount_g": 215,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сметана",
+      "amount": 75,
+      "amount_g": 75,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Чернослив",
+      "amount": 60,
+      "amount_g": 60,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Морковь",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Соль",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Чернослив залить теплой водой и отставить в сторону, чтобы он немного размок",
+    "Сырую морковь натереть на крупной терке и добавить к ней зернистый творог",
+    "Сюда же выдавить 2-3 зубчика чеснока",
+    "Разбухший чернослив нарезать небольшими кусочками и отправить к остальным ингредиентам",
+    "Посолить салат по вкусу и заправить сметаной",
+    "Перемешать и подать к столу"
+   ],
+   "source_page": 7,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "smuzi-s-ryazhenkoy-i-chernoy-smorodinoy",
+   "title": "Смузи с ряженкой и черной смородиной",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Ряженка",
+      "amount": 365,
+      "amount_g": 365,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Мак",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Смородина",
+      "amount": 350,
+      "amount_g": 350,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Мед",
+      "amount": 25,
+      "amount_g": 25,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": []
+   },
+   "steps": [
+    "Ягоды черной смородины снять с веточек, промыть и обсушить",
+    "Переложить смородину в чашу блендера, влить ряженку, добавить мед и насыпать мак",
+    "Взбить соединенные компоненты на высокой скорости блендера до получения однородного напитка"
+   ],
+   "source_page": 7,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "shampinony-tushenye-v-grecheskom-yogurte",
+   "title": "Шампиньоны, тушеные в греческом йогурте",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Йогурт",
+      "amount": 300,
+      "amount_g": 300,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 15,
+      "amount_g": 15,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Рис",
+      "amount": 65,
+      "amount_g": 65,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соль, перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     },
+     {
+      "name": "Шампиньоны",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Грибы нарезать мелко. Чеснок очистить и измельчить.",
+    "Обжарить шампиньоны на сильном огне до мягкости, добавить соль, черный молотый перец и чеснок, греческий йогурт, перемешать",
+    "Накрыть сковороду крышкой и тушить грибы в йогурте на медленном огне около 10 минут",
+    "В качестве гарнира отварить рис по инструкции на упаковке"
+   ],
+   "source_page": 8,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Шампиньоны: количество не указано"
+   ]
+  },
+  {
+   "id": "salat-iz-fruktov-s-tvorogom",
+   "title": "Салат из фруктов с творогом",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Творог",
+      "amount": 215,
+      "amount_g": 215,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сметана",
+      "amount": 65,
+      "amount_g": 65,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Банан",
+      "amount": 70,
+      "amount_g": 70,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Курага",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Мандарин, яблоко",
+      "amount": 101,
+      "amount_g": 101,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": []
+   },
+   "steps": [
+    "Банан нарезать тонкими кружочками, яблоко - квадратиками",
+    "Мандарины очистить, разобрать на дольки и разрезать пополам",
+    "Смешать в салатнике зернистый творог, измельченные фрукты, курагу",
+    "Добавить сметану и все перемешать"
+   ],
+   "source_page": 8,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Мандарин, яблоко - 101 гр.: общий вес указан одной строкой на два продукта, раздельных граммовок нет"
+   ]
+  },
+  {
+   "id": "yogurtovaya-granita-s-klubnikoy",
+   "title": "Йогуртовая гранита с клубникой",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Йогурт",
+      "amount": 300,
+      "amount_g": 300,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Орехи",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Клубника",
+      "amount": 250,
+      "amount_g": 250,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Шоколад",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": []
+   },
+   "steps": [
+    "В миске смешать размороженную клубнику и йогурт, тщательно раздавить толкушкой",
+    "Выложить смесь в форму и, не накрывая, поставить в морозилку на 1 час",
+    "Достать из морозилки и хорошо перемешать, разбивая комки",
+    "Вернуть в морозилку и оставить на 2 часа, пока гранита не замерзнет",
+    "Выложить граните шариками в креманки и украсить тертым шоколадом и орехами"
+   ],
+   "source_page": 9,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "kuskus-s-ovoshchami",
+   "title": "Кускус с овощами",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Адыгейский сыр",
+      "amount": 100,
+      "amount_g": 100,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 7,
+      "amount_g": 7,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Сметана",
+      "amount": 40,
+      "amount_g": 40,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Кускус",
+      "amount": 65,
+      "amount_g": 65,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соль, перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     },
+     {
+      "name": "Сладкий перец, помидор",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Цукини, морковь",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Петрушка, зеленый лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Зира, кориандр, корица",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Сушеный чили",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Перец, цукини и помидоры нарезать кубиками в 1 см.",
+    "Очистить чеснок и измельчить",
+    "Очистить морковь и нарезать тонкими ломтиками",
+    "Нарезать по отдельности белую и зеленую части зеленого лука",
+    "В широкой кастрюле разогреть масло на среднем огне, добавить белую часть зеленого лука, перец, цукини, помидоры и морковь, жарить 5-8 мин",
+    "Добавить чеснок и все специи, посолить, поперчить и жарить еще 1 мин, залить овощи в кастрюле водой, снова довести до кипения, варить на слабом огне около 5 мин. Крышкой кастрюлю не накрывать",
+    "Адыгейский сыр нарезать маленькими кубиками или просто раскрошить вилкой, оборвать с веточек петрушки листочки и мелко нарезать",
+    "Сметану перемешать с нарезанным зеленым луком, посолить и поперчить, можно добавить зубчик чеснока, пропущенного через пресс",
+    "Добавить к кускусу с овощами нарезанную петрушку, перемешать, сверху посыпать сыром",
+    "Кускус подавать с соусом из сметаны и лука"
+   ],
+   "source_page": 9,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "salat-iz-pasty-s-ovoshchami-i-tvorogom",
+   "title": "Салат из пасты с овощами и творогом",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Творог",
+      "amount": 215,
+      "amount_g": 215,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Оливковое масло",
+      "amount": 15,
+      "amount_g": 15,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Паста",
+      "amount": 50,
+      "amount_g": 50,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соль, перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     },
+     {
+      "name": "Уксус бальзамич.",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "ст.л.",
+      "note": ""
+     },
+     {
+      "name": "Помидоры черри",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Лук зеленый",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Редис",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Огурец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Укроп",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Отварить пасту",
+    "Редис, огурец и помидоры нарезать одинаковыми кусочками",
+    "Смешать творог с рубленым укропом, солью и перцем, размять все вилкой",
+    "Приготовить заправку из оливкового масла и бальзамического уксуса",
+    "Смешать остывшую пасту с овощами",
+    "С помощью двух чайных или десертных ложек сформировать небольшие творожные кнели",
+    "Красиво выложить их поверх макарон и овощей, полить заправкой и украсить рубленым зеленым луком",
+    "Перемешивать салат больше не стоит, иначе творог смешается со всеми ингредиентами, и салат потеряет свою привлекательность",
+    "Такой салат можно есть сразу, а можно оставить настояться на 1-2 часа в холодильнике"
+   ],
+   "source_page": 10,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "lenivaya-ovsyanka-s-exponenta",
+   "title": "Ленивая овсянка с Exponenta",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Exponenta",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Орехи",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Хлопья овсяные",
+      "amount": 30,
+      "amount_g": 30,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Фрукты",
+      "amount": 150,
+      "amount_g": 150,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Шоколад",
+      "amount": 13,
+      "amount_g": 13,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": []
+   },
+   "steps": [
+    "Фрукты нарезать",
+    "В емкость с крышкой добавить все перечисленные ингредиенты, залить Exponenta и поставить на ночь в холодильник",
+    "Украсить шоколадной стружкой"
+   ],
+   "source_page": 10,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Exponenta: продукт (спортивное питание/смесь) указан без пояснений, 1 шт без веса"
+   ]
+  },
+  {
+   "id": "omlet-iz-tofu",
+   "title": "Омлет из тофу",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Сыр тофу",
+      "amount": 275,
+      "amount_g": 275,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Оливковое масло",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Кунжут",
+      "amount": 7,
+      "amount_g": 7,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Хлебцы",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Шоколад",
+      "amount": 30,
+      "amount_g": 30,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соль, перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     },
+     {
+      "name": "Шпинат",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Куркума",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидоры вяленые",
+      "amount": 100,
+      "amount_g": 100,
+      "unit": "г",
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "В сковороде разогреть оливковое масло, выложить замороженный шпинат, накрыть крышкой и дать разморозиться на небольшом огне",
+    "Вяленые томаты вынуть из масла, хорошо промокнуть салфеткой, чтобы масла не осталось",
+    "Нарезать кусочками и добавить к шпинату, увеличить нагрев и готовить еще минуты",
+    "Тофу раскрошить руками прямо в сковороду, добавить куркуму и соль и готовить, помешивая, 2-3 минуты",
+    "Готовый омлет посыпать семенами кунжута и подавать горячим, с хлебцами, а также с шоколадом к чаю"
+   ],
+   "source_page": 11,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Шаг 3: «готовить еще минуты» - число минут в PDF не указано"
+   ]
+  },
+  {
+   "id": "roll-s-seytanom",
+   "title": "Ролл с сейтаном",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Сейтан",
+      "amount": 60,
+      "amount_g": 60,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 5,
+      "amount_g": 5,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Сметана",
+      "amount": 50,
+      "amount_g": 50,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Лаваш",
+      "amount": 65,
+      "amount_g": 65,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соль, перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     },
+     {
+      "name": "Карри",
+      "amount": 0.5,
+      "amount_g": null,
+      "unit": "ч.л.",
+      "note": ""
+     },
+     {
+      "name": "Аджика",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "ч.л.",
+      "note": ""
+     },
+     {
+      "name": "Помидор, огурец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок, зелень",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Капуста",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Сейтан нарезать произвольными кусочками и дать постоять пару минут, чтобы с него стек весь сок",
+    "Капусту мелко нашинковать, присыпать солью и перцем, помять руками или вилкой",
+    "Огурцы нарезать кружочками, помидоры - тонкими пластинами",
+    "Сейтан обжарить на масле со специями в течение семи минут",
+    "В сметану добавить измельченный чеснок и зелень",
+    "На лист лаваша выложить половину всех ингредиентов, добавить аджику и сметану",
+    "Скрутить лаваш с начинкой в плотный рулет, подогнув края, чтобы начинка не выглядывала",
+    "Разрезать ролл пополам"
+   ],
+   "source_page": 11,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "risovaya-kasha-s-yagodami-i-yogurtom",
+   "title": "Рисовая каша с ягодами и йогуртом",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Йогурт",
+      "amount": 300,
+      "amount_g": 300,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Орехи",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Рис",
+      "amount": 40,
+      "amount_g": 40,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Ягоды",
+      "amount": 100,
+      "amount_g": 100,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Овсяное молоко",
+      "amount": 85,
+      "amount_g": 85,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Сахарозаменитель, соль",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     }
+    ]
+   },
+   "steps": [
+    "Перед тем как варить рис, его необходимо хорошенько промыть под проточной водой",
+    "Поставить кастрюлю на плиту и довести до кипения",
+    "Всыпать щепотку соли и сахам по вкусу и перемешать",
+    "Перед тем как добавлять сахар, обязательно попробовать кашу, так как овсяное молоко уже сладкое само по себе",
+    "В готовую кашу добавить любые ягоды и орехи",
+    "Подавать с йогуртом"
+   ],
+   "source_page": 12,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Строка «Сахарозаменитель, соль - по вкусу»: два продукта в одной записи"
+   ]
+  },
+  {
+   "id": "baklazhany-pod-belym-sousom-iz-tofu",
+   "title": "Баклажаны под белым соусом из тофу",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Сыр тофу",
+      "amount": 275,
+      "amount_g": 275,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Масло",
+      "amount": 5,
+      "amount_g": 5,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Грецкие орехи",
+      "amount": 13,
+      "amount_g": 13,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Хлебцы",
+      "amount": 65,
+      "amount_g": 65,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Соль, перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     },
+     {
+      "name": "Баклажан",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "зубчика",
+      "note": ""
+     },
+     {
+      "name": "Укроп свежий",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "веточка",
+      "note": ""
+     },
+     {
+      "name": "Кинза",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "веточка",
+      "note": ""
+     },
+     {
+      "name": "Лук зеленый (перья)",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Баклажан вымыть и нарезать небольшими брусочками, посолить и оставить на 5-7 минут",
+    "На сковороде с добавлением масла обжарить баклажаны",
+    "Жарить под крышкой в течение 15 минут, периодически помешивая, до золотистой корочки",
+    "Для соуса в блендер смешать до однородной консистенции: тофу, очищенный чеснок и измельченный укроп, соль и перец",
+    "В полученный соус добавить измельченный зеленый лук, перемешать",
+    "В салатницу выложить обжаренные баклажаны и щедро полить их соусом из сыра тофу, чеснока и зелени",
+    "Готовое блюдо из баклажанов под соусом из тофу посыпать крошкой из грецких орехов"
+   ],
+   "source_page": 12,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Масло: вид не указан"
+   ]
+  },
+  {
+   "id": "bananovyy-smuzi-s-lnyanoy-mukoy",
+   "title": "Банановый смузи с льняной мукой",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Йогурт",
+      "amount": 190,
+      "amount_g": 190,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Льняная мука",
+      "amount": 35,
+      "amount_g": 35,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Грецкие орехи",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [
+     {
+      "name": "Банан",
+      "amount": 190,
+      "amount_g": 190,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Мед",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "other": [
+     {
+      "name": "Мята",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": "по вкусу"
+     }
+    ]
+   },
+   "steps": [
+    "В чашу блендера положить нарезанный банан и грецкие орехи",
+    "Добавить льняную муку",
+    "Влить мед",
+    "Залить ингредиенты йогуртом и перемешать в блендере",
+    "Готовый смузи украсить веточками мяты"
+   ],
+   "source_page": 13,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Льняная мука указана в блоке БЕЛКИ"
+   ]
+  }
+ ],
+ "checks": {
+  "kcal_sum_per_day": [
+   {
+    "day": 1,
+    "sum_kcal": null
+   },
+   {
+    "day": 2,
+    "sum_kcal": null
+   },
+   {
+    "day": 3,
+    "sum_kcal": null
+   },
+   {
+    "day": 4,
+    "sum_kcal": null
+   },
+   {
+    "day": 5,
+    "sum_kcal": null
+   },
+   {
+    "day": 6,
+    "sum_kcal": null
+   },
+   {
+    "day": 7,
+    "sum_kcal": null
+   }
+  ],
+  "status": "not_verifiable",
+  "comment": "В PDF нет КБЖУ ни у одного блюда: сверка суммы ккал с 1600 невозможна. Все kcal/protein/fat/carb/fiber = null. Количество рецептов 21 = 7 дней x 3 приема; перекусов нет.",
+  "structural": {
+   "pages": 13,
+   "recipes_expected": 21,
+   "recipes_extracted": 21
+  }
+ }
+}

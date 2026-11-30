@@ -1,0 +1,3864 @@
+{
+  "collection": "breakfasts",
+  "source_pdf": "3a3e5b6c 2.pdf",
+  "note_calories": "Граммовка в рецептах указана из расчета 1500 ккал в день (сноска на каждой странице рецептов)",
+  "intro": null,
+  "recipes": [
+    {
+      "id": "syrno-gribnoy-omlet",
+      "title": "Сырно-грибной омлет",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 25,
+            "amount_g": 25,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "помидоры черри",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "грибы",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Яйца взбить с солью, перцем.",
+        "Нарезать слайсами грибы и черри пополам.",
+        "Смешать яичную смесь с овощами и грибами, вылить на сковороду.",
+        "Сверху натереть сыр.",
+        "Томить под закрытой крышкой до готовности.",
+        "Подавать с хлебцами"
+      ],
+      "source_page": 5,
+      "uncertain": []
+    },
+    {
+      "id": "gerkules-s-yaytsami-i-syrom",
+      "title": "Геркулес с яйцами и сыром",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо куриное",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр твердый",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "семечки",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "геркулес",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "Свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "листья салата",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": "по желанию"
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую, подсоленую воду насыпать хлопья геркулес, отварить до готовности. Посолить",
+        "Отвариваем яйца",
+        "Сыр натираем на терку",
+        "Выкладываем кашу на тарелку, посыпаем сыром, семечками"
+      ],
+      "source_page": 5,
+      "uncertain": []
+    },
+    {
+      "id": "syrniki-s-syrom-i-zelenyu",
+      "title": "Сырники с сыром и зеленью",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр твердый",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Смешиваем творог и яйцо. Мелко рубим зелень, трем сыр на терке.",
+        "Овсяные хлопья измельчаем в муку. Постепенно всыпаем муку, рубленую зелень, сыр, хорошо перемешиваем массу.",
+        "Формируем сырники.",
+        "Выкладываем на сухую разогретую сковороду, накрываем крышкой.",
+        "Обжариваем с двух сторон по 3-4 минуты на небольшом огне."
+      ],
+      "source_page": 6,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "shokoladnye-bliny",
+      "title": "Шоколадные блины",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "йогурт греческий",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "молоко",
+            "amount": 50,
+            "amount_g": null,
+            "unit": "мл",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "ореховая паста",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "мука",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "ягоды",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "какао",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "ст.л.",
+            "note": ""
+          },
+          {
+            "name": "сода",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "сахзам по вкусу",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Муку, яйцо, соль, какао, молоко, сахзам смешать",
+        "Испечь блинчики на сковороде без масла",
+        "Подавать с ореховой пастой и греческим йогуртом"
+      ],
+      "source_page": 6,
+      "uncertain": []
+    },
+    {
+      "id": "shakshuka-s-khlebtsami",
+      "title": "Шакшука с хлебцами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сл. масло",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "перец болгарский",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидора",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Томаты надрезаем, ошпариваем кипятком, снимаем кожицу, нарезаем кубиком.",
+        "Измельчить лук, перец и обжарить на масле, помешивая 3 минуты, добавить помидор, специи и тушить еще 10 минут.",
+        "Вбить яйца в овощную смесь, довести до готовности.",
+        "Посыпать зеленью и подавать с хлебцами."
+      ],
+      "source_page": 7,
+      "uncertain": []
+    },
+    {
+      "id": "kuskus-s-syrom-i-yaytsami-pashot",
+      "title": "Кускус с сыром и яйцами пашот",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйца",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сл. масло",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "сыр",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "кускус",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Сварить кускус, в соответствии с инструкцией на упаковке. Добавить масло",
+        "В небольшую кастрюлю налить воды, добавить немного соли и довести до кипения.",
+        "При помощи ложки круговыми движениями образовываем воронку.",
+        "Убавляем огонь вдвое и разбиваем в самый центр воронки яйцо. При помощи ложки извлекаем его как только белок приготовится полностью. Повторяем с остальными яйцами.",
+        "Выкладываем на тарелку кашу, сверху яйца пашот, посыпаем зеленью, сыром и специями."
+      ],
+      "source_page": 7,
+      "uncertain": []
+    },
+    {
+      "id": "lenivye-vareniki-s-makom",
+      "title": "Ленивые вареники с маком",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 130,
+            "amount_g": 130,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "масло сливочное",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "мак",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Овсяные хлопья смолоть в муку",
+        "Смешать творог и муку, добавить мак и сформировать небольшие шарики",
+        "Отвариваем в кипящей подсоленной воде 5-7 минут",
+        "Переложить вареники в тарелку и добавить сливочное масло"
+      ],
+      "source_page": 8,
+      "uncertain": []
+    },
+    {
+      "id": "ovsyanye-blinchiki-s-orekhami",
+      "title": "Овсяные блинчики с орехами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "орехи",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "сливочное масло",
+            "amount": 5,
+            "amount_g": 5,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "вода",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Запарить горячей водой овсянку. Подождать 5-10 минут, пока овсянка набухнет.",
+        "Яйца добавить к овсянке, перемешать, посолить.",
+        "Вылить смесь на горячую сковороду, смазанную каплей масла.",
+        "Обжарить с двух сторон.",
+        "При подаче посыпать орешками."
+      ],
+      "source_page": 8,
+      "uncertain": []
+    },
+    {
+      "id": "grechnevaya-kasha-s-yogurtom-i-sukhofruktami",
+      "title": "Гречневая каша с йогуртом и сухофруктами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "йогурт",
+            "amount": 285,
+            "amount_g": 285,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "масло сливочное",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "гречка",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "сухофрукты (курага, чернослив)",
+            "amount": 25,
+            "amount_g": 25,
+            "unit": "г",
+            "note": "Соль по вкусу"
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Гречку отварить",
+        "Слить воду и добавить сливочное масло",
+        "Сухофрукты промыть, порезать и добавить в кашу",
+        "Подавать с йогуртом"
+      ],
+      "source_page": 9,
+      "uncertain": []
+    },
+    {
+      "id": "syrniki-s-kokosovoy-struzhkoy",
+      "title": "Сырники с кокосовой стружкой",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "кокосовая стружка",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "мука из овсяных хлопьев",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Творог перемешиваем с яйцом",
+        "Добавляем к творожной массе муку из овсяных хлопьев",
+        "К творожной массе добавить кокосовую стружку. Формируем сырники",
+        "Обжариваем на сухой сковороде с двух сторон"
+      ],
+      "source_page": 9,
+      "uncertain": []
+    },
+    {
+      "id": "zharenye-yaytsa-s-fasolyu",
+      "title": "Жареные яйца с фасолью",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сл. масло",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "фасоль",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Фасоль, предварительно замоченную, отвариваем до готовности.",
+        "Сваренную фасоль выкладываем в сковородку, добавляем мелко нарезанный помидор и обжариваем 3-4 минуты.",
+        "Добавляем 2 яйца и обжариваем тщательно, перемешивая, на среднем огне.",
+        "Делаем углубление в фасоли и вбиваем туда еще одно яйцо, накрываем крышкой и готовим 3-4 минуты до готовности яйца.",
+        "Подаем со свежими овощами."
+      ],
+      "source_page": 10,
+      "uncertain": []
+    },
+    {
+      "id": "pshennaya-kasha-i-yogurt",
+      "title": "Пшенная каша и йогурт",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "йогурт",
+            "amount": 285,
+            "amount_g": 285,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "масло сливочное",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "орехи",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "пшенная крупа",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "заменитель сахара по вкусу",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую воду засыпаем пшенную крупу. Варим на слабом огне, под крышкой около 20 минут. Добавляем сливочное масло",
+        "Перед подачей даем немного остыть, подаем с орехами",
+        "Йогурт вприкуску"
+      ],
+      "source_page": 10,
+      "uncertain": []
+    },
+    {
+      "id": "makarony-s-kurinym-file-i-syrom",
+      "title": "Макароны с куриным филе и сыром",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "куриное филе",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр твердый",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "макароны",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "листья салата по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую воду забрасываем макароны, варим до готовности, в зависимости от вида.",
+        "Сыр натираем на терку.",
+        "Выкладываем макароны на тарелку, посыпаем сыром, нарезаем филе (предварительно отварить).",
+        "По желанию выкладываем свежие овощи, листья салата."
+      ],
+      "source_page": 11,
+      "uncertain": []
+    },
+    {
+      "id": "ovsyanoblin-s-syrom-i-ovoschami",
+      "title": "Овсяноблин с сыром и овощами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйца",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр твердый",
+            "amount": 40,
+            "amount_g": 40,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Слегка взбиваем в миске яйца, добавляем тертый сыр и мелко рубленный помидор, солим, перчим",
+        "Добавляем овсяные хлопья и оставляем для набухания хлопьев на 5 минут",
+        "Выливаем нашу смесь на хорошо разогретую антипригарную сковороду. Накрываем крышкой",
+        "Жарим на маленьком огне до готовности (пока верх не запечется), затем оставляем под крышкой еще на пару минут"
+      ],
+      "source_page": 11,
+      "uncertain": []
+    },
+    {
+      "id": "omlet-s-syrom",
+      "title": "Омлет с сыром",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "молоко",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Яйца взбить вилкой с молоком. Посолить по вкусу",
+        "На разогретую сковороду без масла влить яичную смесь.",
+        "Сверху посыпать сыром",
+        "Готовить под закрытой крышкой на медленном огне",
+        "Посыпать зеленью и подавать с хлебцами"
+      ],
+      "source_page": 12,
+      "uncertain": []
+    },
+    {
+      "id": "kasha-s-tvorogom-i-yagodami",
+      "title": "Каша с творогом и ягодами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "ягоды",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Овсяные хлопья сварить в воде.",
+        "Добавить масло, творог и ягоды к каше.",
+        "Можно есть отдельно."
+      ],
+      "source_page": 12,
+      "uncertain": []
+    },
+    {
+      "id": "blinchiki",
+      "title": "Блинчики",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "орехи",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "масло",
+            "amount": 5,
+            "amount_g": 5,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "вода",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Запарить горячей водой овсянку. Подождать 5-10 минут, пока овсянка набухнет. Яйца добавить к овсянке, перемешать, посолить",
+        "Вылить смесь на горячую сковороду, смазанную маслом.",
+        "Обжарить с двух сторон",
+        "При подаче посыпать орешками"
+      ],
+      "source_page": 13,
+      "uncertain": []
+    },
+    {
+      "id": "yaichnitsa-iz-trekh-yaits-s-zelenyu",
+      "title": "Яичница из трех яиц с зеленью",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Яйца поджарить на сухой сковороде.",
+        "Подавать с хлебцами и нарезанным кусочком сыра."
+      ],
+      "source_page": 13,
+      "uncertain": []
+    },
+    {
+      "id": "lenivye-vareniki-s-yagodami",
+      "title": "Ленивые вареники с ягодами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "масло сливочное",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "мука из овсяных хлопьев",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "ягоды",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Смешиваем творог и яйцо",
+        "В смесь творога и яйца, постепенно всыпаем муку, тщательно вымешиваем массу",
+        "Тесто получается мягкое и липкое",
+        "Посыпаем стол мукой и формируем из теста две колбаски, примерно 1,5 см в диаметре. Немного наискосок нарезаем колбаску на кусочки шириной 1 см",
+        "В кипящую воду опускаем наши вареники. Ждем пока всплывут и варим еще",
+        "5 минут",
+        "Ягоды сминаем в пюре, добавляем по желанию подсластитель. К готовым вареникам добавляем масло и ягоды"
+      ],
+      "source_page": 14,
+      "uncertain": [
+        "нет граммовки: творог",
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "nezhnyy-rulet-s-syrom",
+      "title": "Нежный рулет с сыром",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "йогурт",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Яйца взбить с половиной порции йогурта и посолить.",
+        "Смесь вылить на противень с пергаментной бумагой и выпекать при 180 С",
+        "10 минут.",
+        "Дать немного остыть и перевернуть.",
+        "Сыр натереть на терке, добавить зелень и йогурт (25 г).",
+        "Намазать омлет начинкой и завернуть в рулет."
+      ],
+      "source_page": 14,
+      "uncertain": []
+    },
+    {
+      "id": "blinchiki-s-tvorogom",
+      "title": "Блинчики с творогом",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 130,
+            "amount_g": 130,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "молоко",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "подсластитель по вкусу",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Овсянку смолоть до состояния муки",
+        "Добавить к молотым хлопьям молоко, яйцо, размешать. Влить немного воды",
+        "Вылить смесь на горячую сковороду, смазанную каплей маслом.",
+        "Обжарить с двух сторон",
+        "Творог смешать с подсластителем. Завернуть в блинчики"
+      ],
+      "source_page": 15,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "yaichnitsa-s-tomatami-i-syrom",
+      "title": "Яичница с томатами и сыром",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "растительное масло",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "сухофрукты",
+            "amount": 70,
+            "amount_g": 70,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "томаты",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Томаты порезать кружочками и положить на смазанную каплей растительного масла сковороду.",
+        "К томатам добавить яйца, посыпать зеленью. Жарить до готовности",
+        "Подавать яйца с сыром.",
+        "Сухофрукты съесть с чаем, кофе."
+      ],
+      "source_page": 15,
+      "uncertain": []
+    },
+    {
+      "id": "yaichnitsa-s-tvorogom-i-syrom",
+      "title": "Яичница с творогом и сыром",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "яблоко",
+            "amount": 370,
+            "amount_g": 370,
+            "unit": "г",
+            "note": "или хлебцы"
+          }
+        ],
+        "other": [
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "укроп",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "шпинат",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Творог хорошо размять вилкой с яйцами.",
+        "Добавить тертый сыр, соль, укроп.",
+        "Жарим на сковороде без масла. Под закрытой крышкой на маленьком огне.",
+        "При желании посыпать шпинатом.",
+        "Подавать с фруктами или хлебцами"
+      ],
+      "source_page": 16,
+      "uncertain": []
+    },
+    {
+      "id": "grechnevaya-kasha-s-yaytsom",
+      "title": "Гречневая каша с яйцом",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 8,
+            "amount_g": 8,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "сыр",
+            "amount": 25,
+            "amount_g": 25,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "гречка",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Яйца отварить в течение 8 минут.",
+        "Гречку отварить в подсоленой воде.",
+        "Кашу заправить маслом. Подавать с сыром и отварными яйцами."
+      ],
+      "source_page": 16,
+      "uncertain": []
+    },
+    {
+      "id": "buterbrod-s-avokado-i-yaytsom",
+      "title": "Бутерброд с авокадо и яйцом",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "авокадо",
+            "amount": 65,
+            "amount_g": 65,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "лимонный сок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Мякоть авокадо размять вилкой и смешать с лимонным соком",
+        "Приготовить яйцо пашот",
+        "Пасту из авокадо нанести на хлебцы и сверху порезать яйцо"
+      ],
+      "source_page": 17,
+      "uncertain": []
+    },
+    {
+      "id": "yaichnitsa-s-khlebtsami-i-pomidorom",
+      "title": "Яичница с хлебцами и помидором",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 25,
+            "amount_g": 25,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "помидоры",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Яйца поджарить на сковороде.",
+        "Добавить порезанные томаты.",
+        "Сверху натереть сыр и посыпать зеленью. Накрыть крышкой и подождать пока не расплавиться сыр.",
+        "Подавать с хлебцами"
+      ],
+      "source_page": 17,
+      "uncertain": []
+    },
+    {
+      "id": "omlet-s-gribami",
+      "title": "Омлет с грибами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 25,
+            "amount_g": 25,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яблоко",
+            "amount": 180,
+            "amount_g": 180,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "помидоры черри",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "грибы",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "вода",
+            "amount": 50,
+            "amount_g": null,
+            "unit": "мл",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Яйца взбить с солью, перцем и небольшим количеством воды.",
+        "Грибы нарезать слайсами, черри разрезать пополам.",
+        "Смешать яичную смесь с овощами и грибами, вылить на сковороду.",
+        "Сверху натереть сыр.",
+        "Томить под закрытой крышкой до готовности.",
+        "Подавать с хлебцами и фруктами."
+      ],
+      "source_page": 18,
+      "uncertain": []
+    },
+    {
+      "id": "gerkulesovaya-kasha-s-yaytsom",
+      "title": "Геркулесовая каша с яйцом",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 7,
+            "amount_g": 7,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "орехи",
+            "amount": 7,
+            "amount_g": 7,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "сыр",
+            "amount": 15,
+            "amount_g": 15,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "геркулес",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Яйца отварить в течение 8 минут.",
+        "Геркулес отварить. Добавить сливочное масло, орешки.",
+        "Подавать кашу с сыром и отварными яйцами."
+      ],
+      "source_page": 18,
+      "uncertain": []
+    },
+    {
+      "id": "omlet-s-brokkoli",
+      "title": "Омлет с брокколи",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "фрукты",
+            "amount": 370,
+            "amount_g": 370,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Брокколи отварить в подсоленой воде.",
+        "Яйца взбить вилкой с солью, вылить на сковороду.",
+        "Поверх уложить соцветия капусты и потереть сыром.",
+        "Томить под крышкой. После омлета к приему пищи добавить еще фрукты."
+      ],
+      "source_page": 19,
+      "uncertain": []
+    },
+    {
+      "id": "syrniki-s-orekhami-i-semechkami",
+      "title": "Сырники с орехами и семечками",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "орехи/тыквенные семечки",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Смешиваем творог и яйцо. Мелко рубим орехи/семечки",
+        "Всыпаем муку из овсянки, рубленые орехи/ семечки, хорошо перемешиваем массу.",
+        "Формируем из полученной массы шарики. Немного сплющиваем их.",
+        "Выкладываем сырники на сухую разогретую сковороду, накрываем крышкой и выпекаем с двух сторон."
+      ],
+      "source_page": 20,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "khachapuri-po-adzharski",
+      "title": "Хачапури по-аджарски",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр твердый",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Желток отделяем от белка. Белок смешиваем с творогом и мукой из овсяных хлопьев.",
+        "Выкладываем смесь на бумагу для запекания, формируем лодочку.",
+        "Выпекаем в духовке до золотистой корочки на температуре 180 градусов.",
+        "Достаем, посыпаем тертым сыром и отправляем в духовку, чтобы сыр расплавился.",
+        "Далее делаем углубление в лодочке, добавляем желток и запекаем еще",
+        "1-2 минуты. Посыпаем зеленью."
+      ],
+      "source_page": 20,
+      "uncertain": []
+    },
+    {
+      "id": "tvorog-s-yogurtom-i-yagodami",
+      "title": "Творог с йогуртом и ягодами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог мягкий",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "йогурт натуральный",
+            "amount": 100,
+            "amount_g": null,
+            "unit": "мл",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "орехи",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "ягоды свежие или замороженные",
+            "amount": 370,
+            "amount_g": 370,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "несколько листиков мяты или базилика",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Для десерта нам понадобится мягкий творог и йогурт. В данном случае смешиваем все до однородной консистенции, по желанию добавляем заменитель сахара.",
+        "В миску или стакан выкладываем слоями ягоды и творог.",
+        "По желанию украшаем листиком мяты или базилика и орешками."
+      ],
+      "source_page": 21,
+      "uncertain": []
+    },
+    {
+      "id": "ovsyanyy-blin-s-syrom-i-ovoschami",
+      "title": "Овсяный блин с сыром и овощами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр твердый",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "помидоры",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Слегка взбиваем в миске 3 яйца, солим, перчим. Геркулес заливаем кипятком на 3 минуты.",
+        "Добавляем к яйцам овсяные хлопья и оставляем для набухания еще на",
+        "1 минуту.",
+        "Выливаем нашу смесь на хорошо разогретую антипригарную сковороду. Посыпаем тертым сыром и укладываем дольки помидора.",
+        "Накрываем крышкой.",
+        "Жарим на маленьком огне до готовности (пока верх не запечется), затем оставляем под крышкой еще на пару минут."
+      ],
+      "source_page": 21,
+      "uncertain": []
+    },
+    {
+      "id": "vafli",
+      "title": "Вафли",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "орехи или ореховая паста",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "геркулес",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "разрыхлитель",
+            "amount": 0.5,
+            "amount_g": null,
+            "unit": "ч.л.",
+            "note": ""
+          },
+          {
+            "name": "щепотка соли",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Смешиваем творог и яйцо. По желанию добавляем заменитель сахара, соль",
+        "Всыпаем муку из геркулеса, хорошо перемешиваем массу",
+        "Кисточкой, смазанной каплей масла слегка пройдите по поверхности вафельницы. Выкладываем ложку теста и готовим вафли. Подаем с орешками или ореховой пастой"
+      ],
+      "source_page": 22,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "kokosovye-blinchiki",
+      "title": "Кокосовые блинчики",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "кефир",
+            "amount": 250,
+            "amount_g": 250,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "кокосовая стружка",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "геркулес (смолоть в муку)",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "разрыхлитель",
+            "amount": 0.3,
+            "amount_g": null,
+            "unit": "ч.л.",
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Взбить венчиком яйцо и кефир.",
+        "Добавить остальные ингредиенты",
+        "Выпекать блинчики на сухой сковороде"
+      ],
+      "source_page": 22,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "morkovnye-vafli",
+      "title": "Морковные вафли",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "ягоды",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "морковь небольшая",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "корица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Морковь натереть на мелкой терке.",
+        "Размять творог, добавить яйцо, размешать, добавить морковь, молотый геркулес, заменитель сахара и корицу.",
+        "Снова все хорошенько перемешать до однородной массы.",
+        "Выпекать в вафельнице. Подавать с ягодами и сливочным маслом."
+      ],
+      "source_page": 23,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "keks-v-kruzhke-s-myagkim-tvorogom",
+      "title": "Кекс в кружке с мягким творогом",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог мягкий",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "кефир",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "ст.л.",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "орехи",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "геркулес",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "какао",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "ч.л.",
+            "note": ""
+          },
+          {
+            "name": "ванилин",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "разрыхлитель",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Смешиваем все ингредиенты кроме творога и орехов.",
+        "Переложить в огнеупорную кружку тесто и отправить в микроволновку на",
+        "4 минуты.",
+        "Подавать с мягким творогом и орешками."
+      ],
+      "source_page": 23,
+      "uncertain": []
+    },
+    {
+      "id": "risovaya-kasha-i-skrembl",
+      "title": "Рисовая каша и скрэмбл",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "рисовая крупа",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую воду засыпаем рисовую крупу. Варим на слабом огне, в готовую кашу добавляем масло",
+        "На предварительно разогретую сковороду с антипригарным покрытием выливаем 3 яйца.",
+        "Пока яйца не успели схватиться, лопаткой снизу вверх начинаем перемешивать их.",
+        "Жарим скрэмбл до готовности яиц, у нас должен получится омлет, но не блинчиком, а хлопьями.",
+        "Подавать рис и скрэмбл, украсив овощами и зеленью"
+      ],
+      "source_page": 24,
+      "uncertain": []
+    },
+    {
+      "id": "vafli-s-avokado-i-yaytsom",
+      "title": "Вафли с авокадо и яйцом",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "кефир",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "авокадо",
+            "amount": 65,
+            "amount_g": 65,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "свежие овощи по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Овсяные хлопья измельчаем в муку. Смешиваем яйцо, кефир и муку.",
+        "Тщательно перемешиваем. По желанию солим, добавляем рубленую зелень",
+        "Выкладываем тесто в разогретую вафельницу.",
+        "Оставшееся яйцо жарим, варим всмятку или готовим яйцо пашот.",
+        "Выкладываем вафли на тарелку.",
+        "Авокадо нарезаем слайсами. Выкладываем поверх вафель",
+        "Сверху кладем яйцо."
+      ],
+      "source_page": 24,
+      "uncertain": []
+    },
+    {
+      "id": "kukuruznaya-kasha-s-yaytsom-pashot-i-rukoloy",
+      "title": "Кукурузная каша с яйцом пашот и руколой",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "кукурузная крупа",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "рукола",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую воду засыпаем кукурузную крупу. Варим на слабом огне, под крышкой около 25 минут.",
+        "В небольшую кастрюльку или сотейник наливаем воду, добавляем немного соли и доводим до кипения.",
+        "При помощи ложки круговыми движениями образовываем воронку.",
+        "Убавляем огонь вдвое и разбиваем в самый центр воронки яйцо..",
+        "При помощи ложки извлекаем его как только белок приготовится полностью, а желток будет еще жидким (3-4 минуты).",
+        "Выкладываем на тарелку кашу, зелень и сверху яйца пашот."
+      ],
+      "source_page": 25,
+      "uncertain": []
+    },
+    {
+      "id": "syrniki",
+      "title": "Сырники",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "орехи",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "рис или овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "заменитель сахара по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Овсяные хлопья или рис измельчаем в муку.",
+        "Смешиваем творог и яйцо. Мелко рубим орехи. По желанию добавляем заменитель сахара.",
+        "Формируем из полученной массы шарики.",
+        "Обваливаем шарики в оставшейся муке и немного расплющиваем их, в виде лепешек. Выкладываем лепешки на сухую разогретую сковороду, накрываем крышкой. Обжариваем с двух сторон по 3-4 минуты на небольшом огне."
+      ],
+      "source_page": 25,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "kuskus-s-yaytsom-pashot",
+      "title": "Кускус с яйцом пашот",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "кускус",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень и оливки по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую подсоленную воду засыпаем кускус, варим до готовности. В небольшую кастрюльку, добавляем немного соли и доводим до кипения.",
+        "При помощи ложки круговыми движениями образовываем воронку.",
+        "Убавляем огонь вдвое и разбиваем в самый центр воронки яйцо.",
+        "При помощи ложки извлекаем его как только белок приготовится полностью, а желток будет еще жидким (3-4 минуты). Повторяем с остальными яйцами. Выкладываем кашу, добавляем масло, и сверху яйца."
+      ],
+      "source_page": 26,
+      "uncertain": []
+    },
+    {
+      "id": "makarony-s-syrom-i-yaytsami",
+      "title": "Макароны с сыром и яйцами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр твердый",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "макароны",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "молоко",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Варим макароны.",
+        "Яйца смешиваем с молоком, добавляем соль, перец",
+        "Отваренные макароны выкладываем в жаропрочную форму, заливаем смесью яиц и молока. Сверху посыпаем сыром",
+        "Ставим в разогретую до 180 градусов духовку, выпекаем 10-15 минут.",
+        "Выкладываем макароны на тарелку, добавляем гарнир из свежих овощей, посыпаем зеленью."
+      ],
+      "source_page": 26,
+      "uncertain": []
+    },
+    {
+      "id": "shokoladnyy-magkeyk",
+      "title": "Шоколадный магкейк",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "йогурт или кефир",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "растительное масло",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "какао порошок",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "разрыхлитель теста",
+            "amount": 2,
+            "amount_g": 2,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "заменитель сахара - по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Овсяные хлопья измельчаем в муку. Смешиваем муку, какао порошок, разрыхлитель теста, по желанию заменитель сахара.",
+        "Добавляем яйца, йогурт и растительное масло. Тщательно перемешиваем.",
+        "Получившуюся смесь выливаем в форму (желательно силиконовую) и ставим в разогретую до 200°С духовку на 7-10 минут. В этом случае форма должна быть маленькой, либо магкейк нужно готовить на двоих в стандартной форме для выпечки.",
+        "Получившуюся смесь выливаем в глубокую чашку или другую посуду и отправляем в микроволновую печь на 3-5 минут. Время зависит от мощности печи. Магкейк должен подняться."
+      ],
+      "source_page": 27,
+      "uncertain": []
+    },
+    {
+      "id": "syrniki-s-kuragoy-i-kokosovoy-struzhkoy",
+      "title": "Сырники с курагой и кокосовой стружкой",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "кокосовая стружка",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 25,
+            "amount_g": 25,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "курага",
+            "amount": 35,
+            "amount_g": 35,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Творог растираем с яйцом. Овсяные хлопья измельчаем в муку.",
+        "Добавляем к творожной массе овсяную муку, кокосовую стружку.",
+        "Курагу залить кипятком на 15 минут, порезать на кусочки и добавить к творожной массе. Формируем сырники.",
+        "Обжариваем на сухой сковороде с двух сторон"
+      ],
+      "source_page": 27,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "vafli-s-zharenym-yaytsom",
+      "title": "Вафли с жареным яйцом",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "кефир",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "растительное масло",
+            "amount": 10,
+            "amount_g": 10,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Овсяные хлопья измельчаем в муку. Смешиваем яйцо, кефир, муку и растительное масло. Тщательно перемешиваем. По желанию солим, добавляем рубленую зелень",
+        "Выкладываем тесто в разогретую вафельницу.",
+        "Жарим оставшееся яйцо.",
+        "Выкладываем яйцо поверх вафель."
+      ],
+      "source_page": 28,
+      "uncertain": []
+    },
+    {
+      "id": "oladi-s-yablokom",
+      "title": "Оладьи с яблоком",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "йогурт",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "кефир",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "растительное масло",
+            "amount": 15,
+            "amount_g": 15,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 40,
+            "amount_g": 40,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яблоко",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Овсяные хлопья измельчаем в муку. Натираем яблоко на крупной терке.",
+        "Смешиваем яйцо, кефир, растительное масло, муку. Тщательно вымешиваем тесто.",
+        "Добавляем тертое яблоко и еще раз перемешиваем.",
+        "Выпекаем оладьи на предварительно разогретой сухой сковороде на медленном огне до готовности с двух сторон",
+        "Подаем оладьи с йогуртом."
+      ],
+      "source_page": 28,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    },
+    {
+      "id": "yogurt-s-chia-i-yagodami",
+      "title": "Йогурт с чиа и ягодами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "йогурт",
+            "amount": 285,
+            "amount_g": 285,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "семена чиа",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "ягоды",
+            "amount": 300,
+            "amount_g": 300,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Замачиваем семена чиа в половине йогурта на 10-15 минут.",
+        "Выкладываем к йогурту йогурт с чиа, добавляем ягоды."
+      ],
+      "source_page": 29,
+      "uncertain": []
+    },
+    {
+      "id": "risovaya-kasha-i-zharenye-yaytsa",
+      "title": "Рисовая каша и жареные яйца",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сливочное масло",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую воду засыпаем рис. Варим на умеренном огне до готовности, по желанию можно добавить молоко.",
+        "В готовую кашу добавляем сливочное масло.",
+        "На сухой разогретой сковороде с антипригарным покрытием жарим яйца.",
+        "Выкладываем кашу, яйца на тарелку, по желанию добавляем свежие овощи, зелень."
+      ],
+      "source_page": 29,
+      "uncertain": []
+    },
+    {
+      "id": "pasta-s-moreproduktami",
+      "title": "Паста с морепродуктами",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "морепродукты",
+            "amount": 185,
+            "amount_g": 185,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сл масло",
+            "amount": 5,
+            "amount_g": 5,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "сыр сливочный",
+            "amount": 15,
+            "amount_g": 15,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "макароны тв сортов",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "чеснок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Обжарить на сливочном масле чеснок, добавить морепродукты и специи. Потушить.",
+        "В конце приготовления добавить сливочный сыр и перемешать.",
+        "Подавать с отваренными макаронами."
+      ],
+      "source_page": 30,
+      "uncertain": []
+    },
+    {
+      "id": "ovsyanoblin-klassicheskiy",
+      "title": "Овсяноблин классический",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр",
+            "amount": 20,
+            "amount_g": 20,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Слегка взбиваем в миске 3 яйца, солим, перчим.",
+        "Добавляем к яйцам овсяные хлопья и оставляем для набухания.",
+        "Минимум 5 минут.",
+        "Выливаем нашу смесь на хорошо разогретую антипригарную сковороду.",
+        "Посыпаем тертым сыром. Накрываем крышкой.",
+        "Жарим на маленьком огне до готовности (пока верх не запечется), затем оставляем под крышкой еще на пару минут."
+      ],
+      "source_page": 30,
+      "uncertain": []
+    },
+    {
+      "id": "belkovye-maffiny-s-kurinym-file",
+      "title": "Белковые маффины с куриным филе",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "филе отварное",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "сыр твердый",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "молоко",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "разрыхлитель теста",
+            "amount": 0.5,
+            "amount_g": null,
+            "unit": "ч.л.",
+            "note": ""
+          },
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "томаты или перец по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Нарезаем отваренное филе, лук, томаты, перец мелким кубиком.",
+        "Сыр трем на крупной терке",
+        "Смешиваем молоко,яйца, муку, филе и овощи, зелень. Добавляем сыр и хорошенько вымешиваем массу.",
+        "Выкладываем тесто в формочки для маффинов.",
+        "Запекаем в предварительно разогретой духовке при температуре 180 градусов около 12-15 минут."
+      ],
+      "source_page": 31,
+      "uncertain": []
+    },
+    {
+      "id": "tvorozhnaya-zapekanka",
+      "title": "Творожная запеканка",
+      "category": "breakfast",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [
+          {
+            "name": "орехи",
+            "amount": 15,
+            "amount_g": 15,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "сливочное масло",
+            "amount": 3,
+            "amount_g": 3,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "ванилин",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "разрыхлитель",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "щепотка соли",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "заменитель сахара",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Творог размять вилкой, добавить соль, ванилин, разрыхлитель, заменитель сахара.",
+        "Все хорошо размешать и добавить молотый геркулес, орехи.",
+        "Чашу мультиварки смазать сливочным маслом.",
+        "Готовить в мультиварке 20 минут (режим Выпечка)."
+      ],
+      "source_page": 31,
+      "uncertain": [
+        "нет граммовки: яйцо"
+      ]
+    }
+  ]
+}

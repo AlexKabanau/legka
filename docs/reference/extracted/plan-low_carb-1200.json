@@ -1,0 +1,1813 @@
+{
+ "plan_type": "low_carb",
+ "base_plan_kcal": 1200,
+ "source_pdf": "c301c887 2.pdf",
+ "days": [
+  {
+   "day": 1,
+   "breakfast": "buterbrod-v-pertse",
+   "lunch": "shchavelevyy-sup",
+   "dinner": "salat-s-zharenym-adygeyskim-syrom"
+  },
+  {
+   "day": 2,
+   "breakfast": "omlet-s-baklazhanami",
+   "lunch": "pyure-iz-tsvetnoy-kapusty-s-kotletami",
+   "dinner": "tvorozhnoe-zhele"
+  },
+  {
+   "day": 3,
+   "breakfast": "smuzi-iz-kefira-i-avokado",
+   "lunch": "kabachok-s-kuritsey-na-skovorode",
+   "dinner": "sloenyy-salat-s-tuntsom"
+  },
+  {
+   "day": 4,
+   "breakfast": "yaichnyy-blin-s-ryboy",
+   "lunch": "pechen-svinaya-s-ovoshchami",
+   "dinner": "salat-s-syrom-tofu"
+  },
+  {
+   "day": 5,
+   "breakfast": "zhulen",
+   "lunch": "shashlyk-izumrudnyy",
+   "dinner": "salat-s-vetchinoy"
+  },
+  {
+   "day": 6,
+   "breakfast": "pp-shaurma",
+   "lunch": "farshirovannye-lodochki",
+   "dinner": "kalmary-s-tushennoy-kapustoy"
+  },
+  {
+   "day": 7,
+   "breakfast": "yaichnye-maffiny-s-kuritsey-i-kurkumoy",
+   "lunch": "zapechennyy-mintay",
+   "dinner": "ovoshchnoy-salat-s-tvorogom"
+  }
+ ],
+ "recipes": [
+  {
+   "id": "buterbrod-v-pertse",
+   "title": "Бутерброд в перце",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Ветчина",
+      "amount": 140,
+      "amount_g": 140,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сыр",
+      "amount": 35,
+      "amount_g": 35,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Сметана",
+      "amount": 17,
+      "amount_g": 17,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Французская горчица",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Перец болгарский",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Листья салата",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Огурец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Болгарский перец разрезать пополам и очистить от зерен",
+    "Смешать сметану и горчицу, смазать соусом половинки перца внутри",
+    "Положить в одну половину перца листья салата, ветчину, сыр и огурец, нарезанный тонкими пластами",
+    "Закрыть второй частью перца",
+    "Бутерброд можно подогреть в микроволновке до расплавления сыра"
+   ],
+   "source_page": 3,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "shchavelevyy-sup",
+   "title": "Щавелевый суп",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Куриная грудка",
+      "amount": 70,
+      "amount_g": 70,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Яйцо",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Сметана",
+      "amount": 20,
+      "amount_g": 20,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Щавель",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Морковь",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Сварить бульон из куриной грудки до готовности, добавить соль и перец по вкусу",
+    "На разогретую сковороду добавить растительное масло, обжарить лук и морковь",
+    "После закипания бульона добавить зажарку",
+    "Щавель мелко нарезать, после повторного закипания добавить в кастрюлю и варить еще 5 минут",
+    "Яйца предварительно отварить, очистить, нарезать кубиками и добавить в кастрюлю",
+    "Дождаться закипания и выключить суп",
+    "Подавать со сметаной"
+   ],
+   "source_page": 3,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "salat-s-zharenym-adygeyskim-syrom",
+   "title": "Салат с жареным адыгейским сыром",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Адыгейский сыр",
+      "amount": 120,
+      "amount_g": 120,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 9,
+      "amount_g": 9,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Сливочное масло",
+      "amount": 8,
+      "amount_g": 8,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидоры черри",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Болгарский перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Салат Айсберг",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Укроп",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Паприка",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Помидоры черри разрезать пополам",
+    "У болгарского перца удалить плодоножку и семена, мякоть нарезать небольшими кусочками",
+    "Зелень укропа мелко порубить, листья салата порвать руками",
+    "В салатнике соединить овощи и зелень, посолить, поперчить, заправить маслом и перемешать",
+    "Адыгейский сыр нарезать пластинками или кубиками",
+    "Очищенный зубчик чеснока пропустить через пресс",
+    "На сковороде разогреть сливочное масло на небольшом огне, добавить чеснок, специи и обжарить их в течение 30 секунд",
+    "Выложить в сковороду кусочки сыра и жарить их около 4 минут с каждой стороны до образования золотистой корочки",
+    "На блюдо выложить салат, а в его центр - обжаренный сыр"
+   ],
+   "source_page": 4,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "omlet-s-baklazhanami",
+   "title": "Омлет с баклажанами",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Яйцо",
+      "amount": 3,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Майонез",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Растительное масло",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Баклажан",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидор",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Зелень",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "С баклажана убрать кожуру, а затем нарезать его кружочками толщиной примерно 5 мм",
+    "Помидор разрезать пополам, а затем нарезать полукольцами",
+    "На разогретую сковороду влить растительное масло",
+    "Одним слоем выложить кружочки баклажана, посолить, поперчить и обжарить около 2-3 минут, затем перевернуть",
+    "Свободное пространство на сковороде заполнить дольками помидора",
+    "В миску разбить яйца, добавить майонез, посолить, поперчить и взбить миксером или венчиком",
+    "Получившейся яичной массой залить овощи на сковороде",
+    "Когда яичная масса схватится, сверху присыпать зеленью"
+   ],
+   "source_page": 4,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "pyure-iz-tsvetnoy-kapusty-s-kotletami",
+   "title": "Пюре из цветной капусты с котлетами",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Свинина",
+      "amount": 133,
+      "amount_g": 133,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Яйцо",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сливочное масло",
+      "amount": 9,
+      "amount_g": 9,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Растительное масло",
+      "amount": 8,
+      "amount_g": 8,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Цветная капуста",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Кусочки свинины прокрутить через мясорубку",
+    "Добавить в фарш мелко нарезанную зелень и яйцо, посолить, приправить черным молотым перцем и тщательно вымесить фарш",
+    "Сформировать не очень большие мясные котлеты",
+    "В сковороду налить растительное масло, хорошо его разогреть",
+    "В сковороду поместить котлетки и жарить с каждой стороны по 10 минут на среднем или чуть выше среднего огне",
+    "Последние 5 минут можно накрыть сковороду крышкой и протушить котлеты",
+    "Отварить цветную капусту, предварительно разделить ее на соцветия",
+    "Переложить в блендер, залить четвертью теплого овощного бульона и взбить до консистенции пюре",
+    "Добавить соль, перец и сливочное масло по вкусу, посыпать зеленым луком и подавать"
+   ],
+   "source_page": 5,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Зеленый лук/зелень в шагах упомянуты, но в списке ингредиентов отсутствуют"
+   ]
+  },
+  {
+   "id": "tvorozhnoe-zhele",
+   "title": "Творожное желе",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Творог",
+      "amount": 255,
+      "amount_g": 255,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сливки",
+      "amount": 60,
+      "amount_g": 60,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Сахарозаменитель",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Какао",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "ч.л.",
+      "note": ""
+     },
+     {
+      "name": "Желатин",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Желатин залить холодной водой и оставить на 30 минут для набухания",
+    "Влить сливки, добавить какао и сахарозаменитель",
+    "Поместить на слабый огонь и нагреть до растворения какао, не доводя до кипения",
+    "Добавить творог, перемешать и переложить в чашу блендера",
+    "Взбить до однородности и разлить приготовленную массу в креманки",
+    "Поместить в холодильник и оставить на 2 часа, можно больше"
+   ],
+   "source_page": 5,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "smuzi-iz-kefira-i-avokado",
+   "title": "Смузи из кефира и авокадо",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Кефир",
+      "amount": 440,
+      "amount_g": 440,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Авокадо",
+      "amount": 65,
+      "amount_g": 65,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Имбирь свежий",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "ч.л.",
+      "note": ""
+     },
+     {
+      "name": "Мята",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "В чашу миксера влить кефир, положить мякоть авокадо, тертый имбирь и мяту",
+    "С помощью блендера смешать все ингредиенты на высокой скорости",
+    "Готовый напиток сразу подавать к столу"
+   ],
+   "source_page": 6,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "kabachok-s-kuritsey-na-skovorode",
+   "title": "Кабачок с курицей на сковороде",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Куриное бедро",
+      "amount": 140,
+      "amount_g": 140,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 15,
+      "amount_g": 15,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Кабачок",
+      "amount": 250,
+      "amount_g": 250,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Лук, морковь",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Зелень",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Специи",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Мясо куриного бедра нарезать небольшими кусочками",
+    "В разогретую сковороду добавить растительное масло, выложить куриное мясо, обжарить на среднем огне 5-7 минут до румяности",
+    "Лук и чеснок мелко нарезать, морковь натереть на крупной тёрке, добавить к курице, перемешать и обжарить до мягкости 3-5 минут",
+    "Кабачок очистить от кожицы и семян, мякоть нарезать не крупными кусочками (как курицу) и отправить к остальным ингредиентам, добавить соль, перец, любимые приправы, перемешать и тушить под крышкой 15 минут до готовности",
+    "Петрушку и укроп мелко нарезать, вместе с чесноком добавить к остальным ингредиентам, перемешать и тушить еще 1-2 минуты без крышки"
+   ],
+   "source_page": 6,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Петрушка и укроп в шагах упомянуты, в списке ингредиентов указана только «Зелень\""
+   ]
+  },
+  {
+   "id": "sloenyy-salat-s-tuntsom",
+   "title": "Слоёный салат с тунцом",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Консервированный тунец",
+      "amount": 100,
+      "amount_g": 100,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Яйцо",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Майонез",
+      "amount": 15,
+      "amount_g": 15,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Сыр",
+      "amount": 23,
+      "amount_g": 23,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидоры",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Лук зеленый",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Отварить яйца вкрутую, остудить в холодной воде",
+    "Отварные яйца очистить от скорлупы и разделить на белки и желтки, отдельно натереть их на мелкой тёрке",
+    "Твёрдый сыр натереть на средней терке",
+    "Лук мелко нарезать, помидоры - кубиками",
+    "Размять тунец при помощи вилки и выложить первым слоем в тарелку, смазать небольшим количеством майонеза",
+    "Поверх выложить слой желтков, смазать майонезом, посолить и поперчить",
+    "Следующий слой - нарезанные помидоры, далее - натертый сыр и сверху майонез",
+    "Поверх сыра выложить натертые яичные белки",
+    "Посыпать салат зеленым луком и можно дополнительно посолить и поперчить"
+   ],
+   "source_page": 7,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "yaichnyy-blin-s-ryboy",
+   "title": "Яичный блин с рыбой",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Форель",
+      "amount": 50,
+      "amount_g": 50,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Яйцо",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Творожный сыр",
+      "amount": 45,
+      "amount_g": 45,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Зелень",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Яйца поместить в глубокую миску, добавить соль, перец и тщательно перемешать вилкой",
+    "На разогретую сковороду вылить яичную смесь и жарить 2-3 минуты под крышкой",
+    "Выложить блин на тарелку и на одну сторону намазать творожный сыр, сверху добавить зелень и рыбу"
+   ],
+   "source_page": 7,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Масло для жарки блина в PDF не указано"
+   ]
+  },
+  {
+   "id": "pechen-svinaya-s-ovoshchami",
+   "title": "Печень свиная с овощами",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Печень свиная",
+      "amount": 190,
+      "amount_g": 190,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 15,
+      "amount_g": 15,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Сушеный чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Шампиньоны",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Грибы нарезать слайсами, лук - полукольцами",
+    "На разогретую сковороду добавить растительное масло, выложить туда лук и обжарить до прозрачности",
+    "К луку добавить шампиньоны и жарить еще 3 минуты постоянно помешивая",
+    "Печень нарезать на небольшие кусочки, добавить на сковороду и обжарить со всех сторон",
+    "Добавить на сковороду стручковую фасоль, соль, перец, чеснок, налить немного воды и тушить под крышкой до готовности"
+   ],
+   "source_page": 8,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Стручковая фасоль в шагах упомянута, в списке ингредиентов отсутствует; количество не указано"
+   ]
+  },
+  {
+   "id": "salat-s-syrom-tofu",
+   "title": "Салат с сыром тофу",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Тофу",
+      "amount": 100,
+      "amount_g": 100,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Креветки",
+      "amount": 200,
+      "amount_g": 200,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Оливковое масло",
+      "amount": 15,
+      "amount_g": 15,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соевый соус",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "ч.л.",
+      "note": ""
+     },
+     {
+      "name": "Шпинат свежий",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Сок лимона",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Орегано",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Паприка",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Тофу поломать на кусочки, побрызгать соевым соусом и оставить промариноваться на 30 минут",
+    "Разогреть на сковороде оливковое масло, добавить в него мелко рубленый чеснок, орегано и паприку",
+    "Высыпать на сковороду очищенные креветки, обжарить их 2-3 минуты на слабом огне и полить лимонным соком",
+    "В салатник положить листья шпината, на них сыр тофу, добавить креветки",
+    "Заправкой салата будет тот соус, который образовался на сковороде во время жарки креветок",
+    "Подавать салат в теплом виде сразу после приготовления"
+   ],
+   "source_page": 8,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Чеснок в шагах упомянут, в списке ингредиентов отсутствует"
+   ]
+  },
+  {
+   "id": "zhulen",
+   "title": "Жульен",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Куриная грудка",
+      "amount": 200,
+      "amount_g": 200,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сыр",
+      "amount": 30,
+      "amount_g": 30,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Сметана",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Растительное масло",
+      "amount": 3,
+      "amount_g": 3,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Грибы",
+      "amount": 300,
+      "amount_g": 300,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Репчатый лук мелко нарезать, выложить в хорошо разогретую сковороду с растительным маслом и жарить 5 минут",
+    "Грибы хорошо помыть, нарезать, выложить к луку и жарить 10-12 минут",
+    "Курицу отварить, мелко нарезать и выложить в сковороду",
+    "Добавить сметану, посолить и поперчить, тушить все 5-6 минут на среднем огне",
+    "Посыпать тертым сыром и отправить в предварительно разогретую духовку до 180°C на 15 минут"
+   ],
+   "source_page": 9,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "shashlyk-izumrudnyy",
+   "title": "Шашлык \"Изумрудный\"",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Пангасиус",
+      "amount": 290,
+      "amount_g": 290,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сметана",
+      "amount": 75,
+      "amount_g": 75,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Сухой чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Соевый соус",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Зелень",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Пангасиус разрезать вдоль на полосы",
+    "Сметану смешать с соевым соусом, добавить измельченную зелень и погружным блендером превратить все это в однородную красивую \"изумрудную\" массу",
+    "Рыбу положить в емкость, залить маринадом и оставить на пару часов мариноваться",
+    "Нанизать гармошкой на шпажки или шампура",
+    "Остатки маринада аккуратно выложить сверху рыбы",
+    "Отправить в разогретую до 200°C духовку на 20 минут"
+   ],
+   "source_page": 9,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "salat-s-vetchinoy",
+   "title": "Салат с ветчиной",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Ветчина",
+      "amount": 140,
+      "amount_g": 140,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сыр",
+      "amount": 30,
+      "amount_g": 30,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Маслины",
+      "amount": 25,
+      "amount_g": 25,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Майонез",
+      "amount": 10,
+      "amount_g": 10,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Болгарский перец - 1",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     },
+     {
+      "name": "Огурец - 1",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     },
+     {
+      "name": "Петрушка",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Нарезать ветчину, сыр, огурец и перец тонкой соломкой",
+    "Маслины нарезать колечками",
+    "Мелко нарезать зелень и натереть сыр на терке",
+    "В салатнике соединить все ингредиенты, посолить по вкусу",
+    "Заправить майонезом"
+   ],
+   "source_page": 10,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "pp-shaurma",
+   "title": "ПП шаурма",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Куриное филе",
+      "amount": 150,
+      "amount_g": 150,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Йогурт",
+      "amount": 90,
+      "amount_g": 90,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Авокадо",
+      "amount": 65,
+      "amount_g": 65,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Болгарский перец",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Листья салата",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидор",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Горчица",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Смешать в ёмкости йогурт и горчицу",
+    "Отварить куриное филе до готовности",
+    "Мелко нарезать болгарский перец, помидоры и авокадо",
+    "Филе нарезать тонкими ломтиками",
+    "Развернуть салатные листья и выложить на них одинаковое количество мяса с овощами и заправить соусом на основе йогурта"
+   ],
+   "source_page": 10,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "farshirovannye-lodochki",
+   "title": "Фаршированные лодочки",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Свинина",
+      "amount": 200,
+      "amount_g": 200,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сыр",
+      "amount": 30,
+      "amount_g": 30,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Растительное масло",
+      "amount": 5,
+      "amount_g": 5,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидор",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Укроп",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Разрезать баклажаны вдоль на две равные части и с помощью острого ножа достать мякоть не повредив кожуру",
+    "Посолить каждый овощ и оставить в стороне",
+    "Сковороду разогреть, налить растительное масло",
+    "Обжарить нарезанный лук и чеснок до прозрачности",
+    "Свинину перемолоть в фарш, выложить на сковороду и обжарить до изменения цвета, добавить нарезанную мякоть баклажана и нарезанный помидор",
+    "Обжарить всё вместе до выпаривания жидкости, добавить соль и перец по вкусу",
+    "Когда масса будет готова, добавить нарезанную зелень укропа и перемешать",
+    "Лодочки из баклажанов выложить в форму для запекания",
+    "В каждую половинку баклажана выложить подготовленную начинку из фарша и посыпать натертым сыром",
+    "Поставить форму для запекания в предварительно разогретую до 180°C духовку на 50-60 минут"
+   ],
+   "source_page": 11,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Баклажаны в шагах упомянуты как основа блюда, но в списке ингредиентов отсутствуют; количество не указано"
+   ]
+  },
+  {
+   "id": "kalmary-s-tushennoy-kapustoy",
+   "title": "Кальмары с тушенной капустой",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Кальмары",
+      "amount": 290,
+      "amount_g": 290,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 15,
+      "amount_g": 15,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Капуста белокочанная",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Томатная паста",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Морковь",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Укроп",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Капусту нашинковать",
+    "Кальмары очистить от шкурки, удалить внутренности и хитиновую пластину и нарезать кольцами, хвостовые плавники нарезать соломкой",
+    "Морковь натереть на крупной терке, чеснок очистить и нарезать кружочками, укроп вымыть, обсушить и мелко нарубить",
+    "Соединить томатную пасту с водой и перемешать до однородности, разбивая все комочки",
+    "В сковороде на медленном огне разогреть растительное масло",
+    "Выложить капусту с морковью и чесноком, влить воду с томатной пастой и перемешать, тушить под крышкой, периодически помешивая, около 20 минут до готовности овощей",
+    "Добавить нарезанные кольцами кальмары и тушить все вместе, помешивая, не дольше 3 минут",
+    "Выключить огонь, добавить измельченный укроп и перемешать"
+   ],
+   "source_page": 11,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "yaichnye-maffiny-s-kuritsey-i-kurkumoy",
+   "title": "Яичные маффины с курицей и куркумой",
+   "category": "breakfast",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Яйцо",
+      "amount": 2,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     },
+     {
+      "name": "Куриное филе",
+      "amount": 67,
+      "amount_g": 67,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сыр",
+      "amount": 45,
+      "amount_g": 45,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Куркума",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Натереть сыр на мелкой терке",
+    "Куриное филе предварительно отварить и нарезать маленьким кубиком или пропустить через мясорубку",
+    "Смешать куриное филе и сыр, добавить куркуму, посолить и поперчить",
+    "Разложить массу по силиконовым формочкам и запечь 20 минут при 200°C"
+   ],
+   "source_page": 12,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано",
+    "Яйца в шагах не упомянуты (в списке ингредиентов 2 шт.)"
+   ]
+  },
+  {
+   "id": "zapechennyy-mintay",
+   "title": "Запеченный минтай",
+   "category": "lunch",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Минтай",
+      "amount": 195,
+      "amount_g": 195,
+      "unit": "г",
+      "note": ""
+     },
+     {
+      "name": "Яйцо",
+      "amount": 1,
+      "amount_g": null,
+      "unit": "шт",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Сметана",
+      "amount": 75,
+      "amount_g": 75,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Соль, перец - по вкусу",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Прованские травы",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Брокколи",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Лук",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "Нарезать минтай кусочками и выложить в форму",
+    "Разложить кольца лука и соцветия брокколи",
+    "Взбить сметану с яйцом, добавить специи и травы, перемешать",
+    "Равномерно залить минтай этой массой",
+    "Запекать блюдо в духовке под фольгой около 30 минут при 190°C"
+   ],
+   "source_page": 12,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  },
+  {
+   "id": "ovoshchnoy-salat-s-tvorogom",
+   "title": "Овощной салат с творогом",
+   "category": "dinner",
+   "prep_time_min": null,
+   "portions": 1,
+   "kcal": null,
+   "protein": null,
+   "fat": null,
+   "carb": null,
+   "fiber": null,
+   "ingredients": {
+    "protein": [
+     {
+      "name": "Творог",
+      "amount": 255,
+      "amount_g": 255,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "fat": [
+     {
+      "name": "Растительное масло",
+      "amount": 15,
+      "amount_g": 15,
+      "unit": "г",
+      "note": ""
+     }
+    ],
+    "carb": [],
+    "other": [
+     {
+      "name": "Листья салата",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Огурцы",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Помидоры",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Укроп",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     },
+     {
+      "name": "Чеснок",
+      "amount": null,
+      "amount_g": null,
+      "unit": null,
+      "note": ""
+     }
+    ]
+   },
+   "steps": [
+    "В миску произвольно нарвать листья салата, нарезать укроп",
+    "Нарезать полукольцами огурец, а помидоры - кубиками",
+    "К овощам выдавить один зубчик чеснока",
+    "Добавить растительное масло, творог и хорошо все перемешать"
+   ],
+   "source_page": 13,
+   "uncertain": [
+    "kcal/protein/fat/carb/fiber: в PDF отсутствуют",
+    "prep_time_min: общее время в PDF не указано"
+   ]
+  }
+ ],
+ "checks": {
+  "kcal_sum_per_day": [
+   {
+    "day": 1,
+    "sum_kcal": null
+   },
+   {
+    "day": 2,
+    "sum_kcal": null
+   },
+   {
+    "day": 3,
+    "sum_kcal": null
+   },
+   {
+    "day": 4,
+    "sum_kcal": null
+   },
+   {
+    "day": 5,
+    "sum_kcal": null
+   },
+   {
+    "day": 6,
+    "sum_kcal": null
+   },
+   {
+    "day": 7,
+    "sum_kcal": null
+   }
+  ],
+  "status": "not_verifiable",
+  "comment": "В PDF нет КБЖУ ни у одного блюда: сверка суммы ккал невозможна. Все kcal/protein/fat/carb/fiber = null. Количество рецептов 21 = 7 дней x 3 приема. ",
+  "structural": {
+   "pages": 13,
+   "recipes_expected": 21,
+   "recipes_extracted": 21
+  }
+ }
+}

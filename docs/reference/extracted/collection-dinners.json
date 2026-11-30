@@ -1,0 +1,3720 @@
+{
+  "collection": "dinners",
+  "source_pdf": "e7038d9e 2.pdf",
+  "note_calories": "Граммовка в рецептах указана из расчета 1500 ккал в день (сноска на страницах с рецептами). Приёмов пищи не указано.",
+  "intro": "",
+  "recipes": [
+    {
+      "id": "spicy-fish-vegetables",
+      "title": "Пряная рыба с овощами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе белой рыбы",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "натуральный йогурт",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "перец болгарский",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Рыбу моем, нарезаем кусочками и оставляем мариноваться в соевом соусе на 10 минут.",
+        "Йогурт смешиваем со специями. Форму для выпекания выкладываем нашу рыбу. Смазываем её соусом из йогурта, посыпаем луком, потом помидор с перцем.",
+        "Накрываем фольгой и отправляем в духовку минут на 25-30.",
+        "По истечении времени снимаем фольгу, и отправляем в духовку еще минут на 7. Достаем, посыпаем зеленью."
+      ],
+      "source_page": 4,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны. В «Другое» у перца, лука, помидора, зелени и соевого соуса граммовки нет."
+      ]
+    },
+    {
+      "id": "beef-bell-pepper-salad",
+      "title": "Салат с говядиной и болгарским перцем",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "говядина постная",
+            "amount": 130,
+            "amount_g": 130,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "йогурт натуральный",
+            "amount": 60,
+            "amount_g": 60,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "болгарский перец",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Мясо отварить и нарезать тонкими полосками.",
+        "Овощи нарезать полосками.",
+        "Ингредиенты смешать, заправить йогуртом, посолить, поперчить."
+      ],
+      "source_page": 4,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "veg-chicken-fillet-salad",
+      "title": "Салат с овощами и куриным филе",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "перец болгарский",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "листовая зелень",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "черри",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "горчица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимонный сок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Отвариваем куриное филе 15 минут в подсоленой воде.",
+        "Нарезаем соломкой. Перец и огурец нарезаем полосками, салат рвем руками.",
+        "Готовим заправку из горчицы и лимонного сока.",
+        "Овощи выкладываем на тарелку и поливаем сверху заправкой."
+      ],
+      "source_page": 5,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "liver-stewed-yogurt",
+      "title": "Печень, тушенная с йогуртом",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "куриное филе",
+            "amount": 130,
+            "amount_g": 130,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "натуральный йогурт",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "лук",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "морковь",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Лук и морковь измельчить, потушить на сковороде в небольшом количестве воды. К моркови и луку добавить печень, перемешать и томить еще 5 минут.",
+        "Йогуртом, залить печень, при необходимости добавить немного воды. Посолить, поперчить и томить до готовности под закрытой крышкой.",
+        "Рис отварить в подсоленой воде. Подавать с тушеной печенью и зеленью."
+      ],
+      "source_page": 5,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "В блоке «Б» указано «куриное филе 130 г», хотя блюдо называется «Печень» и в шагах используется печень (возможна ошибка в исходнике). Печень в ингредиентах не названа."
+      ]
+    },
+    {
+      "id": "stewed-chicken-broccoli",
+      "title": "Тушеная курица с брокколи",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "лук репчатый",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "зуб",
+            "note": ""
+          },
+          {
+            "name": "брокколи",
+            "amount": 200,
+            "amount_g": 200,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "ст.л.",
+            "note": ""
+          },
+          {
+            "name": "томатная паста",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "ст.л.",
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Курицу порезать на кусочки, обжарить на сухой сковороде",
+        "Добавить брокколи, резаный лук, чеснок и немного воды.",
+        "Тушить 7 минут. Добавить соль, специи, соевый соус и томатную пасту.",
+        "Томить еще 3-4 минуты.",
+        "Подавать с хлебцами."
+      ],
+      "source_page": 6,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "meat-green-bean-salad",
+      "title": "Салат с мясом и стручковой фасолью",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "говядина",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "стручковая фасоль",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "перец болгарский",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "лимонный сок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Отвариваем говядину. Лучше в мультиварке, для салата оно будет мягче и вкуснее. Зеленую фасоль отварить, перец порезать полосками.",
+        "Измельчаем зелень.",
+        "В глубокой тарелке смешать нарезанное мясо и овощи, заправить натуральным йогуртом или лимонным соком."
+      ],
+      "source_page": 6,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "Йогурт упомянут в шагах, но в ингредиентах не указан."
+      ]
+    },
+    {
+      "id": "vegetable-omelette-crispbread",
+      "title": "Омлет с овощами, хлебцы",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "вода",
+            "amount": 50,
+            "amount_g": null,
+            "unit": "мл",
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Брокколи отварить в подсоленой воде 2 минуты.",
+        "Яйца взбить с водой, добавить специи.",
+        "Яичную смесь смешать с брокколи, вылить на сковороду и томить 2-3 минуты.",
+        "Готовый омлет посыпать зеленью и подавать с хлебцами."
+      ],
+      "source_page": 7,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "stewed-liver-crispbread",
+      "title": "Тушеная печень, хлебцы",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "куриная печень",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "лук",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "головка",
+            "note": ""
+          },
+          {
+            "name": "морковь",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "огурцы",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Куриную печень помыть. Лук и морковь очистить, измельчить. Отправить на сковороду.",
+        "К луку и морковь влить немного воды и немного протушить, добавить куриную печень. Посолить, поперчить.",
+        "Накрыть крышкой и тушить 10 минут. Подавать с овощами."
+      ],
+      "source_page": 7,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "broccoli-chicken",
+      "title": "Брокколи с курицей",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "куриное филе",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Отвариваем куриное филе 15 минут в подсоленой воде до готовности.",
+        "Брокколи отвариваем в подсоленой воде.",
+        "Посыпаем зеленью и специями.",
+        "Куриное филе подаем с брокколи и хлебцами."
+      ],
+      "source_page": 8,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "baked-fish-cauliflower",
+      "title": "Рыба запеченная с цветной капустой",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "треска или другая нежирная рыба",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "цветная капуста",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимон",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Стейк рыбы натереть специями и сбрызнуть лимонным соком. Отправить в духовку запекаться на 15-20 минут.",
+        "Рис отварить в подсоленой воде. Воду слить. Цветную капусту отварить в течение 1-2 минут.",
+        "Подавать рыбу с гарниром из риса и цветной капустой."
+      ],
+      "source_page": 8,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "veg-seafood-salad",
+      "title": "Салат с овощами и морепродуктами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "морепродукты",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "смесь салатных листьев",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "болгарский перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "томаты черри",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "сельдерей",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "ст.л.",
+            "note": ""
+          },
+          {
+            "name": "горчица",
+            "amount": 0.5,
+            "amount_g": null,
+            "unit": "ч.л.",
+            "note": ""
+          },
+          {
+            "name": "кунжут",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "щепотка",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кастреле в кипящей воде отварить морской коктейль.",
+        "Примерно 5–7 минут. Затем морепродукты откинуть в дуршлаг и промыть холодной водой.",
+        "Нарезать помидоры и перец кубиками, листья салата нарвать руками, сельдерей полукольцами. Все вместе с морепродуктами положить в салатник и перемешать.",
+        "Заправить салат соевым соусом и горчицей, посолить и поперчить по вкусу."
+      ],
+      "source_page": 9,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "beef-salad",
+      "title": "Салат с говядиной",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "говядина",
+            "amount": 70,
+            "amount_g": 70,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо отварное",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "пучок листьев салата",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "небольшой огурец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Листья салата рвем и выкладываем в салатник.",
+        "Измельчаем овощи, яйца и отправляем в общую миску.",
+        "Добавляем отварную говядину, нарезанную полосками.",
+        "Заправляем салат соевым соусом. Подаем с хлебцами."
+      ],
+      "source_page": 9,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "stewed-chicken-buckwheat",
+      "title": "Тушеная курица, гречка",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "куриное филе",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "гречка",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "лук",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "головка",
+            "note": ""
+          },
+          {
+            "name": "морковь",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидоры",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Курицу помыть и порезать кубиками. Лук и морковь очистить, измельчить. Отправить на сковороду.",
+        "К луку и морковь влить немного воды и немного протушить, добавить куриное филе. Посолить, поперчить.",
+        "Накрыть крышкой и тушить 10 минут.",
+        "Подавать с овощами и сваренной гречневой кашей."
+      ],
+      "source_page": 10,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "oven-beef-crispbread",
+      "title": "Говядина в духовке, хлебцы",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "говядина",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "сок лимона",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": 4,
+            "amount_g": null,
+            "unit": "ст.л.",
+            "note": ""
+          },
+          {
+            "name": "прованские травы",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "дижонская горчица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "смесь перцев",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Говядину хорошо вымыть, уложить в емкость, приготовить маринад. Не разрезать на мелкие куски. Для маринада смешиваем соевый соус, горчицу, сок одного лимона, репчатый лук, специи, чеснок.",
+        "Мясо хорошо со всех сторон обмазать маринадом и оставить мариноваться не менее одного часа.",
+        "Мясо завернуть в фольгу. Выпекать 40 минут при температуре 200 градусов. Подавать мясо с овощами и хлебцами."
+      ],
+      "source_page": 10,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "baked-vegetables-chicken",
+      "title": "Запеченные овощи с курицей",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "куриное филе",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "перец болгарский",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "кабачок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "баклажан",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Кабачок и баклажан нарезаем кружочками. Перец дольками.",
+        "На фольгу на дно укладываем овощи, посолить и добавить специи.",
+        "Сверху уложить куриное филе. Закрутить в фольгу.",
+        "Отправить в духовку на 20 минут. Подавать с хлебцами."
+      ],
+      "source_page": 11,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "stewed-pork-green-beans",
+      "title": "Тушеное мясо со стручковой фасолью",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "свинина (вырезка)",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "стручковая фасоль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "красный лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимонный сок или бальзамический уксус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Мясо отварить в воде со специями или тушить в мультиварке до готовности. Овощи отварить в подсоленой воде.",
+        "Лук мелко порезать, замариновать в соевом соусе.",
+        "Мясо нарезать полосками, смешать со всеми ингредиентами и заправить лимонным соком или бальзамическим уксусом. Подавать с хлебцами."
+      ],
+      "source_page": 11,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "Название «Тушеное мясо», в ингредиентах свинина (вырезка)."
+      ]
+    },
+    {
+      "id": "veg-tuna-salad-crispbread",
+      "title": "Салат с овощами и тунцом, хлебцы",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "тунец консервированный",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зеленый салат",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "сок лимона",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Нарезаем овощи, салатные листья рвем руками.",
+        "Выкладываем на тарелку.",
+        "Сливаем с консервированного тунца сок, выкладываем кусочки на тарелку поверх салата.",
+        "Сбрызгиваем наш салат лимонным соком.",
+        "Подавать с хлебцами."
+      ],
+      "source_page": 12,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "squid-rice-salad",
+      "title": "Салат с кальмаром и рисом",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "кальмар (кольца)",
+            "amount": 90,
+            "amount_g": 90,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "йогурт",
+            "amount": 70,
+            "amount_g": 70,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "маленькая луковица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "уксус или лимонный сок по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую подсоленную воду засыпаем рис, варим до готовности. Тушку кальмара вымойте, очистите от пленок и варите после закипания в подсоленной воде около 3 минут. Остудите.",
+        "Отвариваем яйцо вкрутую. Лук нарезаем мелким кубиком, ошпариваем, по желанию можно сбрызнуть его уксусом или лимонным соком.",
+        "Смешиваем рис, кольца кальмара, лук, нарезанное яйцо. Добавляем зелень и йогурт, добавляем соль, перец, перемешиваем."
+      ],
+      "source_page": 12,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "white-fish-veg-crispbread",
+      "title": "Филе белой рыбы с овощами, хлебцы",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе трески (другая белая рыба)",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "томат",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимонный сок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Филе трески посыпаем специями и тушим на сковороде в небольшом количестве воды 4-5 минут на умеренном огне.",
+        "Выкладываем рыбу, хлебцы и свежие овощи на тарелку.",
+        "Поливаем лимонным соком."
+      ],
+      "source_page": 13,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "fish-lemon",
+      "title": "Рыба с лимоном",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "нежирная рыба (треска, хек, минтай, сибас)",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "горчица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимон",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Тщательно очищаем рыбу от чешуи, отрезаем плавники, потрошим ее промываем. Кладем рыбу на фольгу, делаем на рыбе надрезы.",
+        "Посыпаем рыбу солью, перцем и паприкой, нарезанный полукольцами лимон вставляем в надрезы и кладем в брюшко. Кладем в фольгу. Кладем рыбу на противень и запекаем в духовке 25 минут при 180 градусах.",
+        "Перед подачей рыбу стоит сбрызнуть лимонным соком. Крупу отвариваем в подсоленной воде, сливаем воду и подаем вместе с рыбой и овощами."
+      ],
+      "source_page": 13,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "warm-eggplant-tofu-salad",
+      "title": "Теплый салат из баклажана с тофу",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "тофу",
+            "amount": 175,
+            "amount_g": 175,
+            "unit": "г",
+            "note": "(можно заменить творогом)"
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "булгур",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "баклажан",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Баклажан и помидор нарезаем кубиком и тушим в небольшом количестве подсоленной воды.",
+        "В кипящую подсоленную воду засыпаем булгур, варим под крышкой на умеренном огне 10-12 минут. Сливаем воду.",
+        "В готовые баклажаны добавляем соль, специи по вкусу.",
+        "Выкладываем овощи на тарелку, сверху выкладываем кусочки тофу или творога."
+      ],
+      "source_page": 14,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "pork-broccoli",
+      "title": "Свинина с брокколи",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "свинина (вырезка)",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Брокколи отварить. Воду сцедить.",
+        "Свинину отварить или потушить в мультиварке. Порезать полосочками.",
+        "Подавать овощи с мясом и хлебцами. Заправить лимонным соком или соевым соусом."
+      ],
+      "source_page": 14,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "cutlets-buckwheat",
+      "title": "Котлеты с гречкой",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "фарш из куриного филе",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 0.5,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "гречка",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Крупу отвариваем в подсоленой воде",
+        "Фарш смешиваем с яйцом, добавляем специи. Даем постоять 2-3 минуты.",
+        "Запекаем на сухой сковороде без масла или готовим на пар.",
+        "Подаем с овощами и гречневой кашей."
+      ],
+      "source_page": 15,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "homemade-sausages-crispbread",
+      "title": "Домашние сосиски, хлебцы",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "куриное филе",
+            "amount": 70,
+            "amount_g": 70,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          },
+          {
+            "name": "ряженка",
+            "amount": 60,
+            "amount_g": 60,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Куриное филе, яйцо, ряженку, чеснок, соль, специи в блендер и перемолоть.",
+        "Свинину отварить или потушить в мультиварке. Порезать полосочками.",
+        "Затем разделить полученный фарш на отдельные порции и завернуть в пищевую пленку, формируя сосиски.",
+        "Отварить в кипящей воде в течение 10 минут.",
+        "Подавать с отварным брокколи и хлебцами."
+      ],
+      "source_page": 15,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "Второй шаг про свинину не соответствует ингредиентам (в составе куриное филе); похоже на ошибку в исходнике, текст скопирован как есть."
+      ]
+    },
+    {
+      "id": "protein-casserole-broccoli",
+      "title": "Белковая запеканка с брокколи",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "яйцо",
+            "amount": 3,
+            "amount_g": null,
+            "unit": "шт",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Брокколи разрезаем на мелкие соцветия.",
+        "Яйца перемешиваем с рисом. Добавляем соль, перец по вкусу. Выкладываем брокколи в силиконовую форму.",
+        "Сверху заливаем смесью яйца и риса.",
+        "Ставим в разогретую духовку и выпекаем при температуре 180 градусов около 20 минут."
+      ],
+      "source_page": 16,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "meatballs-tomato-cauliflower-puree",
+      "title": "Митболы в томатном соусе с пюре из цветной капусты",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": null,
+            "unit": "кг",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "томатная паста",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "ст.л.",
+            "note": ""
+          },
+          {
+            "name": "цветная капуста",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Отвариваем цветную капусту.",
+        "С помощью блендера делаем пюре.",
+        "Отвариваем рис до готовности.Измельчаем филе в фарш. Солим, перчим, добавляем специи и зелень по вкусу.",
+        "Обжариваем на сухой разогретой сковороде с антипригарным покрытием на умеренной температуре по 1-2 минуты со всех сторон. Добавляем томатную пасту, накрываем крышкой и тушим еще 3-4 минуты."
+      ],
+      "source_page": 16,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "В PDF написано «рис 30 кг», вероятно опечатка и имелось в виду 30 г; значение записано как в исходнике (amount 30, unit «кг», amount_g null)."
+      ]
+    },
+    {
+      "id": "cottage-cheese-dried-fruits",
+      "title": "Творог с сухофруктами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 175,
+            "amount_g": 175,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "курага, чернослив",
+            "amount": 45,
+            "amount_g": 45,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Мелко рубим сухофрукты.",
+        "Смешиваем с творогом. Или посыпаем сверху."
+      ],
+      "source_page": 17,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "В «Другое» стоит «-» (нет ингредиентов). Курага и чернослив указаны суммарно 45 г."
+      ]
+    },
+    {
+      "id": "turkey-orange-salad",
+      "title": "Салат из индейки с апельсином",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе индейки",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "апельсин",
+            "amount": 225,
+            "amount_g": 225,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "микс салата",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Филе индейки отвариваем до готовности или обжариваем на гриле. Нарезаем филе тонкими слайсами.",
+        "Апельсин чистим, делим на дольки и разрезаем их вдоль.",
+        "Выкладываем на тарелку микс салата, нарезанные свежие овощи, слайсы индейки, апельсин.",
+        "Сверху слегка сбрызгиваем соевым соусом."
+      ],
+      "source_page": 17,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "pink-salmon-veg-salad",
+      "title": "Салат с горбушей и овощами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "горбуша консервированная",
+            "amount": 175,
+            "amount_g": 175,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "микс салата",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "сок лимона",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Нарезаем овощи, смешиваем с салатным миксом. Выкладываем на тарелку.",
+        "Сливаем с консервированной горбуши жидкость, выкладываем кусочки на тарелку поверх салата.",
+        "Сбрызгиваем наш салат лимонным соком и соевым соусом.",
+        "По желанию хлебцы можно добавить в салат или есть вприкуску."
+      ],
+      "source_page": 18,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "trout-asparagus-rice",
+      "title": "Форель со спаржей и рисом",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "форели радужной (или другая белая рыба)",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "спаржа",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лайм(лимон)",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль/перец черный по вкусу",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Рыбу натереть солью, перцем, сверху сбрызнуть лимонным соком.",
+        "Дать постоять в этом маринаде 10 минут и отправить в духовку, разогретую до 180С, на 5-7 минут.",
+        "В это же время отварить рис, в конце добавить приправу.",
+        "Обжарить спаржу с мелко нарезанным чесноком.",
+        "Рис смешать выложить горкой, рядом положить спаржу и сверху — рыбу."
+      ],
+      "source_page": 18,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "Брокколи указана в ингредиентах, но в шагах не используется."
+      ]
+    },
+    {
+      "id": "hake-rice-vegetables",
+      "title": "Филе хека и рис с овощами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе хека",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Филе хека солим, перчим и на сковороде с обеих сторон по 3-4 минуты на умеренном огне.",
+        "Отвариваем рис, промываем его.",
+        "Нарезаем овощи.",
+        "Готовое филе можно сбрызнуть лимонным соком и подаем с рисом и овощами."
+      ],
+      "source_page": 19,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "cottage-cheese-berries",
+      "title": "Творог с ягодами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 175,
+            "amount_g": 175,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "ягоды",
+            "amount": 225,
+            "amount_g": 225,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": []
+      },
+      "steps": [
+        "Смешиваем с творогом с ягодами или посыпаем сверху."
+      ],
+      "source_page": 19,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "В «Другое» стоит «-» (нет ингредиентов)."
+      ]
+    },
+    {
+      "id": "chicken-broccoli-puree-soup",
+      "title": "Куриный суп-пюре с брокколи",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В подсоленной воде отвариваем филе вместе с брокколи до готовности.",
+        "Измельчаем с помощью блендера в однородное пюре.",
+        "Суп наливаем в тарелку, подаем с хлебцами."
+      ],
+      "source_page": 20,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "beef-bulgur-vegetables",
+      "title": "Говядина с булгуром и овощами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "говядина",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "булгур",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежий перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "спаржевая фасоль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "томатная паста",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Нарезаем говяжью вырезку соломкой и обжариваем на сухой сковороде вместе с чесноком.",
+        "В кипящую воду добавляем булгур, варим 10-12 минут. Сливаем воду.",
+        "Перец нарезаем соломкой, слегка обжариваем вместе с говядиной и спаржевой фасолью. Добавляем томатную пасту. Тушим под крышкой до готовности около 10 минут.",
+        "Выкладываем на тарелку говядину, булгур. Посыпаем зеленью."
+      ],
+      "source_page": 20,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "chicken-pocket-vegetables",
+      "title": "Кармашек из куриного филе с овощами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимон",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Помидор и лук нарезаем кольцами. Филе разрезаем вдоль, чтоб получился небольшой кармашек, солим, натираем специями.",
+        "В середину кармашка выкладываем колечки помидора и лука. Выкладываем филе и брокколи в форму для запекания, заправляем соевым соусом и дольками лимона.",
+        "Духовку разогреваем до 180 градусов, запекаем филе около 20-25 минут. Выкладываем филе на тарелку, по желанию добавляем свежие овощи и зелень, кушаем с хлебцами."
+      ],
+      "source_page": 21,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "kefir-okroshka",
+      "title": "Окрошка на кефире",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "говядина",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "кефир",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "вода газированная",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "горчица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "редис",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Отвариваем говядину и яйцо.",
+        "Огурец, яйцо и говядину нарезаем кубиком. Редис кольцами или полукольцами. Измельчаем зелень.",
+        "В глубокой тарелке смешиваем кефир с половиной чайной ложки горчицы, добавляем соль, перец. Выкладываем овощи, говядину, яйцо, посыпаем зеленью. Добавляем газированную воду."
+      ],
+      "source_page": 21,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "Количество яиц не указано. Кефир записан в блок «Б» как в PDF."
+      ]
+    },
+    {
+      "id": "lazy-cabbage-rolls-broccoli",
+      "title": "Ленивые голубцы с брокколи",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "луковица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "морковь",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "томатная паста",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Брокколи разделить на соцветия, нарезать, залить кипятком и оставить на 10 минут. Слить жидкость.",
+        "Рис отварить на небольшом огне до полуготовности. Мелко нарезать лук, морковь натереть на крупной терке. Обжарить на небольшом огне постоянно помешивая. Филе измельчить в фарш. Смешать фарш, брокколи, рис и овощи. Сформировать небольшие котлеты.",
+        "Котлеты выложить в сковороду, залить водой, смешанной с томатной пастой, накрыть крышкой и тушить на небольшом огне в течении 35-40 минут."
+      ],
+      "source_page": 22,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "liver-lentil-salad",
+      "title": "Салат с печенью и чечевицей",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "печень говяжья",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "чечевица",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимонный сок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Печень промываем, нарезаем кусочками и отвариваем в подсоленной воде в течение 10 минут на небольшом огне.",
+        "Приготовьте чечевицу, следуя инструкциям на упаковке. Нарезаем лук кубиком, ошпариваем кипятком.",
+        "Нарезаем кубиком помидор, огурец, смешиваем с луком, чечевицей и кусочками печени. Сбрызгиваем соевым соусом и соком лимона, посыпаем зеленью"
+      ],
+      "source_page": 22,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "cottage-cheese-pancakes-yogurt",
+      "title": "Сырники с йогуртом",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "творог",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "йогурт",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис или овсяные хлопья",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "заменитель сахара, по желанию",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Смешиваем творог и яйцо. По желанию добавляем заменитель сахара. Овсяные хлопья или рис измельчаем в муку, добавляем и хорошо перемешиваем творожную массу.",
+        "Формируем из полученной массы шарики. Расплющиваем шарики, в виде лепешек.",
+        "Выкладываем лепешки на сухую разогретую сковороду, накрываем крышкой. Обжариваем с двух сторон по 3-4 минуты на небольшом огне под крышкой."
+      ],
+      "source_page": 23,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "Количество яиц не указано."
+      ]
+    },
+    {
+      "id": "stuffed-peppers",
+      "title": "Перец фаршированный",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "говяжья вырезка",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "рис",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "сладкий перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лук",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Рис засыпаем в кипящую подсоленную воду, отвариваем до полуготовности. Из говядины делаем фарш. Лук нарезаем мелким кубиком, смешиваем с фаршем, добавляем рис, соль, специи.",
+        "Срезаем верхушку с перца, или разрезаем перец вдоль пополам. Наполняем перец смесью фарша, риса и лука.",
+        "Запекаем перец в духовке при температуре 180 градусов около 30-35 минут."
+      ],
+      "source_page": 23,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "chicken-skewers",
+      "title": "Шашлычки из курицы",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "йогурт",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "цукини",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "свежий перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "зуб",
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "бамбуковые шпажки",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Нарезаем куриное филе кубиком. Мелко рубим чеснок, половину смешиваем с соевым соусом и маринуем в этой смеси кусочки филе.",
+        "Нарезаем цукини кружочками и перец кубиком. Нанизываем на шпажки попеременно филе-перец-филе-цукини. Запекаем в предварительно разогретой духовке при 180 градусах 10-12 минут. Или обжариваем на сковороде со всех сторон",
+        "Смешиваем оставшийся чеснок с йогуртом, добавляем по вкусу соль и перец. Подаем шашлычки вместе с хлебцами и йогуртовым соусом."
+      ],
+      "source_page": 24,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "quinoa-vegetables-chicken",
+      "title": "Киноа с овощами и курицей",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "киноа",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "перец свежий",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "цукини",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В кипящую подсоленную воду засыпаем киноа, варим около 15 минут. Цукини, свежий перец и куриное филе нарезаем кубиком.",
+        "На разогретую сковороду выкладываем овощи, куриное филе, добавляем соль, специи по вкусу.",
+        "Обжариваем на небольшом огне около 5-7 минут.",
+        "Смешиваем овощи с филе и киноа, выкладываем на тарелку."
+      ],
+      "source_page": 24,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "fruit-salad",
+      "title": "Фруктовый салат",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "йогурт",
+            "amount": 285,
+            "amount_g": 285,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "яблоко, мандарин",
+            "amount": 225,
+            "amount_g": 225,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "цукини",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "свежий перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "зуб",
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "бамбуковые шпажки",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Нарезаем фрукты кубиком.",
+        "Добавляем йогурт."
+      ],
+      "source_page": 25,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "В блоке «Другое» в PDF перечислены цукини, свежий перец, чеснок, соевый соус, бамбуковые шпажки (скопировано из «Шашлычков», в шагах не используются); записано как в исходнике. Яблоко и мандарин указаны суммарно 225 г."
+      ]
+    },
+    {
+      "id": "mussels-cherry-quinoa",
+      "title": "Мидии с черри и киноа",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "мидии",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "киноа",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "черри",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "чеснок",
+            "amount": 2,
+            "amount_g": null,
+            "unit": "зуб",
+            "note": ""
+          },
+          {
+            "name": "сок лимона",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Мидии очищаем и тщательно промываем",
+        "На разогретую сковороду выкладываем мидии, через пресс выдавливаем чеснок и обжариваем все на сухой сковороде в течении 3-5 минут постоянно перемешивая. Добавляем нарезанные половинками помидоры черри.",
+        "Добавляем сок лимона, соевый соус, перец. В кипящую подсоленную воду засыпаем киноа.Варим до готовности около 15 минут.",
+        "Выкладываем мидии на тарелку, сверху выкладываем киноа и посыпаем зеленью."
+      ],
+      "source_page": 25,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "peas-chicken-salad",
+      "title": "Салат с горошком и куриным филе",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 75,
+            "amount_g": 75,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "йогурт натуральный",
+            "amount": 140,
+            "amount_g": 140,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "морковь",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "стручковая фасоль",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": 100,
+            "amount_g": 100,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "горошек",
+            "amount": 50,
+            "amount_g": 50,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "горчица",
+            "amount": 1,
+            "amount_g": null,
+            "unit": "ч.л.",
+            "note": ""
+          },
+          {
+            "name": "соль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "зелень",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Морковь и стручковую фасоль отварить, овощи порезать кубиками.",
+        "Куриное филе порезать кусочками. Смешать все ингредиенты.",
+        "Приготовить заправку: смешать йогурт, горчицу, соль, перец.",
+        "Заправить салат и дать немного настояться."
+      ],
+      "source_page": 26,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "chicken-broccoli-puree-soup-croutons",
+      "title": "Куриный суп-пюре с брокколи и гренками",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "брокколи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "В подсоленной воде отвариваем филе вместе с брокколи до готовности.",
+        "Измельчаем с помощью блендера в однородное пюре.",
+        "Суп наливаем в тарелку, подаем с хлебцами."
+      ],
+      "source_page": 26,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "Название упоминает гренки, в составе хлебцы."
+      ]
+    },
+    {
+      "id": "beef-vegetables-spaghetti",
+      "title": "Говядина с овощами и спагетти",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "вырезка говяжья",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "спагетти из твердых сортов пшеницы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежий перец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "спаржевая фасоль",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "специи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Отвариваем спагетти по инструкции на упаковке",
+        "Нарезаем говядину и перец тонкими полосками. На разогретую сковороду выкладываем спаржевую фасоль, перец и говядину, постоянно помешивая жарим 3-4 минуты.",
+        "Накрываем крышкой и тушим на медленном огне ещё 5 минут.",
+        "Смешиваем овощи с мясом и лапшой, выкладываем на тарелку."
+      ],
+      "source_page": 27,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "chicken-napa-cabbage-tomato-salad",
+      "title": "Салат с курицей, пекинской капустой и помидорами",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 150,
+            "amount_g": 150,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "хлебцы",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "пекинская капуста",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "огурец",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "помидор",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "соевый соус",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "лимонный сок",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          },
+          {
+            "name": "горчица",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Отвариваем куриное филе в подсоленной воде до готовности, или нарезаем тонкими слайсами и обжариваем на сухой сковороде пока мясо не побелеет.",
+        "Нарезаем огурец и помидор соломкой, пекинскую капусту тонкими полосками.",
+        "Готовим заправку: смешиваем соевый соус, лимонный сок, специи или черный перец, горчицу.",
+        "Смешиваем куриное филе с овощами, поливаем заправкой."
+      ],
+      "source_page": 27,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны"
+      ]
+    },
+    {
+      "id": "chicken-fritters-fresh-vegetables",
+      "title": "Куриные оладьи с гарниром из свежих овощей",
+      "category": "dinner",
+      "portions": 1,
+      "prep_time_min": null,
+      "kcal": null,
+      "protein": null,
+      "fat": null,
+      "carb": null,
+      "fiber": null,
+      "ingredients": {
+        "protein": [
+          {
+            "name": "филе куриное",
+            "amount": 120,
+            "amount_g": 120,
+            "unit": "г",
+            "note": ""
+          },
+          {
+            "name": "яйцо",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ],
+        "fat": [],
+        "carb": [
+          {
+            "name": "овсяные хлопья",
+            "amount": 30,
+            "amount_g": 30,
+            "unit": "г",
+            "note": ""
+          }
+        ],
+        "other": [
+          {
+            "name": "свежие овощи",
+            "amount": null,
+            "amount_g": null,
+            "unit": null,
+            "note": ""
+          }
+        ]
+      },
+      "steps": [
+        "Овсяные хлопья измельчаем в муку, филе перерезаем в фарш. Смешиваем куриный фарш с яйцом, добавляем муку из овсяных хлопьев.",
+        "Формируем котлетки-оладьи.",
+        "Жарим на предварительно разогретой сковороде с антипригарным покрытием. С каждой стороны по 4-5 минут под крышкой.",
+        "Подаем со свежими овощами. По желанию в фарш можно добавить мелко рубленную зелень, помидор или перец."
+      ],
+      "source_page": 28,
+      "uncertain": [
+        "КБЖУ и время приготовления в PDF не указаны",
+        "Количество яиц не указано."
+      ]
+    }
+  ]
+}
