@@ -1,3 +1,5 @@
+import { withBase } from './base-path';
+
 export interface Ing {
   n: string;
   /** граммы, если указаны */
@@ -61,7 +63,7 @@ export const CAT_TITLES: Record<string, string> = {
 let cache: Promise<RecipeDb> | null = null;
 export function loadRecipes(): Promise<RecipeDb> {
   if (!cache) {
-    cache = fetch('/data/recipes.json').then((r) => {
+    cache = fetch(withBase('/data/recipes.json')).then((r) => {
       if (!r.ok) throw new Error(`recipes.json: ${r.status}`);
       return r.json() as Promise<RecipeDb>;
     });
