@@ -9,7 +9,9 @@ import AddSheet from '@/components/AddSheet';
 import { deriveFor } from '@/lib/derive';
 import { stepKcal } from '@/lib/steps';
 import Link from 'next/link';
-import { PiggyBank, Settings } from 'lucide-react';
+import { PiggyBank, Search, Settings } from 'lucide-react';
+import FoodSearchSheet from '@/components/food/FoodSearchSheet';
+import CustomFoodForm from '@/components/food/CustomFoodForm';
 import { summarize } from '@/lib/day';
 import PiggySheet from '@/components/PiggySheet';
 
@@ -26,8 +28,11 @@ const shiftDate = (d: string, n: number) => {
 export default function PlanPage() {
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
-  const { profiles, activeSlug, entries, setActive, addEntry, removeEntry, patchLog } = useStore();
+  const { profiles, activeSlug, entries, setActive, addEntry, removeEntry, patchLog, addCustomFood, removeCustomFood } = useStore();
+  const allCustom = useStore((s) => s.customFoods);
   const [piggy, setPiggy] = useState(false);
+  const [searching, setSearching] = useState(false);
+  const [creating, setCreating] = useState(false);
   const p0 = profiles.find((x) => x.slug === activeSlug)!;
   const today = todayStr();
   const measurements = useStore((s) => s.measurements[p0.slug]) ?? [];
@@ -39,6 +44,8 @@ export default function PlanPage() {
   const [slot, setSlot] = useState('breakfast');
   const [adding, setAdding] = useState<FoodGroup | null>(null);
 
+  const myFoods = allCustom.filter((f) => f.owner === p.slug);
+  const usedIds = new Set(Object.entries(entries).filter(([k]) => k.startsWith(`${p.slug}|`)).flatMap(([, l]) => l.map((e) => e.groupId)));
   const dayEntries = entries[dayKey(p.slug, date)] ?? [];
   const budgets = useMemo(() => eng.mealBudgets(p.targetKcal, p.mealsPerDay), [p.targetKcal, p.mealsPerDay]);
   const slots = Object.keys(budgets);
@@ -66,6 +73,7 @@ export default function PlanPage() {
     }, 0);
 
   const hint = (g: FoodGroup): { text: string; grams: number | null } => {
+    if (g.category === 'veggie' || g.category === 'combo') return { text: `${g.kcal} ккал/100 г`, grams: null };
     const rem = quota[g.category as 'protein' | 'fat' | 'carb'] - eatenInCat(g.category);
     const gr = eng.gramsToCloseQuota(rem, g.kcal);
     if (gr == null) return { text: 'норма закрыта', grams: null };
@@ -145,7 +153,7 @@ export default function PlanPage() {
       </div>
 
       {CATS.map((cat) => {
-        const list = FOOD_GROUPS.filter((g) => g.category === cat);
+        const list = [...FOOD_GROUPS, ...myFoods].filter((g) => g.category === cat);
         const sumG = slotEntries.filter((e) => groupById(e.groupId)?.category === cat).reduce((s, e) => s + e.grams, 0);
         return (
           <section key={cat} className="card mt-4 overflow-hidden">
@@ -179,6 +187,36 @@ export default function PlanPage() {
         );
       })}
 
+      <section className="mt-4 overflow-hidden rounded-3xl bg-white shadow-sm">
+        <div className="flex items-center justify-between p-4">
+          <div className="font-display text-xl">{CATEGORY_TITLES.veggie.emoji} {CATEGORY_TITLES.veggie.title}</div>
+          <div className="text-sm text-gray-400">{Math.round(slotEntries.filter((e) => groupById(e.groupId)?.category === 'veggie').reduce((s, e) => s + e.grams, 0))} г</div>
+        </div>
+        <div className="bg-[#ECFDF5]">
+          {FOOD_GROUPS.filter((g) => g.category === 'veggie').map((g) => (
+            <div key={g.id}>
+              {slotEntries.filter((e) => e.groupId === g.id).map((e) => (
+                <div key={e.id} className="flex items-center gap-3 bg-sky-100 px-4 py-2">
+                  <span className="text-3xl">{g.emoji}</span>
+                  <div className="flex-1"><div>{g.name}</div><div className="text-sm text-gray-500">{e.grams} г</div></div>
+                  <button onClick={() => removeEntry(p.slug, date, e.id)} aria-label="Убрать"><X size={20} className="text-gray-400" /></button>
+                </div>
+              ))}
+              <button onClick={() => setAdding(g)} className="flex w-full items-center gap-3 px-4 py-2 text-left">
+                <span className="relative text-3xl">{g.emoji}<span className="absolute -left-1 -top-1 h-2.5 w-2.5 rounded-sm bg-emerald-500" /></span>
+                <div className="flex-1"><div>{g.name}</div></div>
+                <Plus size={20} className="text-gray-400" />
+              </button>
+            </div>
+          ))}
+        </div>
+        <p className="p-3 text-xs text-gray-500">Рекомендуем не меньше 400 г овощей в сутки. Значения на 100 г — из USDA FoodData Central (сырые).</p>
+      </section>
+
+      <button onClick={() => setSearching(true)} className="mt-4 flex w-full items-center justify-center gap-2 rounded-full bg-white py-4 text-brand shadow-sm">
+        <Search size={18} /> Найти / свой продукт
+      </button>
+
       <p className="mt-6 text-xs text-gray-400">
         «Лёгка» — не медицинская услуга и не заменяет консультацию врача. Планы и показатели носят справочный характер.
       </p>
@@ -188,6 +226,14 @@ export default function PlanPage() {
         const sum = summarize({ p: { ...p, startDate: p.startDate ?? date }, entries, logs, date, moveKcal: stepKcal(L?.steps ?? 0, dv.weightKg, dv.heightCm, p.gender) + (L?.workoutKcal ?? 0) });
         return <PiggySheet balance={sum.points.available} s={sum} onCheat={(on) => patchLog(p.slug, date, { cheat: on })} onClose={() => setPiggy(false)} />;
       })()}
+
+      {searching && (
+        <FoodSearchSheet custom={myFoods} usedIds={usedIds}
+          onPick={(g) => { setSearching(false); setAdding(g); }}
+          onCreate={() => { setSearching(false); setCreating(true); }}
+          onRemove={removeCustomFood} onClose={() => setSearching(false)} />
+      )}
+      {creating && <CustomFoodForm onSave={(f) => { addCustomFood(f, p.slug); }} onClose={() => { setCreating(false); setSearching(true); }} />}
 
       {adding && (
         <AddSheet

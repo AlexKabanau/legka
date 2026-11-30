@@ -17,6 +17,10 @@ export interface FoodGroup {
   pieceG?: number;
   pieceUnit?: string;
   emoji: string;
+  /** откуда значения на 100 г: USDA (id записи) или «своё» */
+  source?: string;
+  /** профиль-владелец своего продукта */
+  owner?: string;
 }
 
 /** Только позиции, у которых КБЖУ есть в ТЗ. Остальное добавим после разбора справочника. */
@@ -50,6 +54,18 @@ export const FOOD_GROUPS: FoodGroup[] = [
   { id: 'corn-peas', name: 'Кукуруза и горошек', category: 'carb', light: 'green', kcal: 95, p: 6, f: 1, c: 15, fiber: 4.5, emoji: '🌽' },
   { id: 'crispbread', name: 'Хлебцы', category: 'carb', light: 'green', kcal: 310, p: 10, f: 2, c: 62, fiber: 10, emoji: '🍘' },
   { id: 'potato', name: 'Картофель', category: 'carb', light: 'green', kcal: 77, p: 2, f: 0.4, c: 16.3, fiber: 2.2, emoji: '🥔' },
+
+  // Овощи: значения на 100 г из USDA FoodData Central (SR Legacy), «raw». fdcId — запись в базе USDA.
+  { id: 'veg-mushrooms', name: 'Грибы (любые, свежие)', category: 'veggie', light: 'green', kcal: 22, p: 3.09, f: 0.34, c: 3.26, fiber: 1.0, emoji: '🍄', source: 'USDA 169251 Mushrooms, white, raw' },
+  { id: 'veg-greenbeans', name: 'Фасоль стручковая', category: 'veggie', light: 'green', kcal: 31, p: 1.83, f: 0.22, c: 6.97, fiber: 2.7, emoji: '🫛', source: 'USDA 169961 Beans, snap, green, raw' },
+  { id: 'veg-cucumber', name: 'Огурец', category: 'veggie', light: 'green', kcal: 15, p: 0.65, f: 0.11, c: 3.63, fiber: 0.5, emoji: '🥒', source: 'USDA 168409 Cucumber, with peel, raw' },
+  { id: 'veg-tomato', name: 'Помидор', category: 'veggie', light: 'green', kcal: 18, p: 0.88, f: 0.2, c: 3.89, fiber: 1.2, emoji: '🍅', source: 'USDA 170457 Tomatoes, red, ripe, raw' },
+  { id: 'veg-pepper', name: 'Перец болгарский', category: 'veggie', light: 'green', kcal: 26, p: 0.99, f: 0.3, c: 6.03, fiber: 2.1, emoji: '🫑', source: 'USDA 170108 Peppers, sweet, red, raw' },
+  { id: 'veg-greens', name: 'Зелень (салат)', category: 'veggie', light: 'green', kcal: 17, p: 1.23, f: 0.3, c: 3.29, fiber: 2.1, emoji: '🥬', source: 'USDA 169247 Lettuce, cos or romaine, raw' },
+  { id: 'veg-cabbage', name: 'Капуста белокочанная', category: 'veggie', light: 'green', kcal: 25, p: 1.28, f: 0.1, c: 5.8, fiber: 2.5, emoji: '🥬', source: 'USDA 169975 Cabbage, raw' },
+  { id: 'veg-zucchini', name: 'Кабачок', category: 'veggie', light: 'green', kcal: 17, p: 1.21, f: 0.32, c: 3.11, fiber: 1.0, emoji: '🥒', source: 'USDA 169291 Squash, summer, zucchini, raw' },
+  { id: 'veg-spinach', name: 'Шпинат', category: 'veggie', light: 'green', kcal: 23, p: 2.86, f: 0.39, c: 3.63, fiber: 2.2, emoji: '🌿', source: 'USDA 168462 Spinach, raw' },
+  { id: 'veg-broccoli', name: 'Брокколи', category: 'veggie', light: 'green', kcal: 34, p: 2.82, f: 0.37, c: 6.64, fiber: 2.6, emoji: '🥦', source: 'USDA 170379 Broccoli, raw' },
 ];
 
 export const CATEGORY_TITLES: Record<MacroCategory, { title: string; emoji: string }> = {
@@ -60,5 +76,10 @@ export const CATEGORY_TITLES: Record<MacroCategory, { title: string; emoji: stri
   veggie: { title: 'Овощи и клетчатка', emoji: '🥦' },
 };
 
+/** Свои продукты профилей. Заполняется из хранилища (см. store.ts), чтобы groupById оставался чистой функцией для расчётов. */
+let CUSTOM: FoodGroup[] = [];
+export const setCustomFoods = (list: FoodGroup[]): void => { CUSTOM = list; };
+export const customFoods = (): FoodGroup[] => CUSTOM;
+
 export const groupById = (id: string): FoodGroup | undefined =>
-  FOOD_GROUPS.find((g) => g.id === id);
+  FOOD_GROUPS.find((g) => g.id === id) ?? CUSTOM.find((g) => g.id === id);

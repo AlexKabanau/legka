@@ -65,7 +65,7 @@ describe('сопоставление с справочником', () => {
     expect(matchGroup('Томатная паста')).toBeNull();
     expect(matchGroup('Печень трески')).toBeNull();
     expect(matchGroup('Соль, перец')).toBeNull();
-    expect(matchGroup('Огурец')).toBeNull();
+    expect(matchGroup('Лимонный сок')).toBeNull();
     expect(matchGroup('Чеснок')).toBeNull();
   });
 
@@ -99,9 +99,9 @@ describe('сопоставление с справочником', () => {
   });
 
   it('значимое без группы попадает в skipped, мелочь молча', () => {
-    const r = mapVariant({ i: { p: [], f: [], c: [{ n: 'Кабачок', g: 200 }], o: [{ n: 'Соль' }] } }, 1);
+    const r = mapVariant({ i: { p: [], f: [], c: [{ n: 'Баклажан', g: 200 }], o: [{ n: 'Соль' }] } }, 1);
     expect(r.items).toEqual([]);
-    expect(r.skipped).toEqual(['Кабачок']);
+    expect(r.skipped).toEqual(['Баклажан']);
   });
 });
 
@@ -114,5 +114,38 @@ describe('поиск', () => {
     expect(searchText(r)).toContain('омлет');
     expect(searchText(r)).toContain('тофу');
     expect(searchText(r)).toContain('шпинат');
+  });
+});
+
+describe('овощи в справочнике', () => {
+  it.each([
+    ['Шампиньоны', 'veg-mushrooms'],
+    ['Огурец', 'veg-cucumber'],
+    ['Помидоры черри', 'veg-tomato'],
+    ['Помидор', 'veg-tomato'],
+    ['Болгарский перец', 'veg-pepper'],
+    ['Фасоль стручковая', 'veg-greenbeans'],
+    ['Кабачок', 'veg-zucchini'],
+    ['Шпинат', 'veg-spinach'],
+    ['Брокколи', 'veg-broccoli'],
+    ['Капуста белокочанная', 'veg-cabbage'],
+    ['Листья салата', 'veg-greens'],
+  ])('%s → %s', (name, id) => expect(matchGroup(name)).toBe(id));
+  it('цветная, брюссельская капуста и зелёный лук не подменяются', () => {
+    expect(matchGroup('Цветная капуста')).toBeNull();
+    expect(matchGroup('Брюссельская капуста')).toBeNull();
+    expect(matchGroup('Зелёный лук')).toBeNull();
+  });
+  it('«лён» и «чиа» ловятся как слова, но не внутри «зелёный»', () => {
+    expect(matchGroup('Семена льна')).toBe('nuts');
+    expect(matchGroup('Лён')).toBe('nuts');
+    expect(matchGroup('Семена чиа')).toBe('nuts');
+    expect(matchGroup('Зелёная фасоль')).not.toBe('nuts');
+  });
+  it('томатная паста по-прежнему не помидор', () => expect(matchGroup('Томатная паста')).toBeNull());
+  it('с граммовкой овощи теперь попадают в дневник', () => {
+    const r = mapVariant({ i: { p: [], f: [], c: [], o: [{ n: 'Огурец', g: 150 }, { n: 'Помидор', g: 100 }] } }, 1);
+    expect(r.items.map((x) => x.groupId).sort()).toEqual(['veg-cucumber', 'veg-tomato']);
+    expect(r.skipped).toEqual([]);
   });
 });

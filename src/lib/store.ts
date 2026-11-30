@@ -6,6 +6,7 @@ import { dayKey as dk, todayStr as ts } from './dates';
 import { INITIAL_STEP_GOAL, reviewStepGoal, stepHistory } from './steps';
 import { ageYears } from './medical-engine';
 import { toggleInList } from './articles';
+import { setCustomFoods, type FoodGroup } from '@/data/food-groups';
 
 export type { Profile, Measurement } from './types';
 
@@ -88,6 +89,10 @@ interface State {
   programs: Record<string, number[]>;
   /** slug → id статей в закладках */
   bookmarks: Record<string, string[]>;
+  /** свои продукты (видны только создавшему профилю) */
+  customFoods: FoodGroup[];
+  addCustomFood: (f: Omit<FoodGroup, 'id' | 'owner' | 'source'>, owner: string) => string;
+  removeCustomFood: (id: string) => void;
   toggleBookmark: (slug: string, articleId: string) => void;
   toggleWorkout: (slug: string, date: string, id: string) => void;
   addCustomWorkout: (slug: string, date: string, w: { name: string; minutes: number; kcal: number }) => void;
@@ -109,6 +114,23 @@ export const useStore = create<State>()(
       measurements: {},
       programs: {},
       bookmarks: {},
+      customFoods: [],
+
+      addCustomFood: (f, owner) => {
+        const id = `my-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 5)}`;
+        set((s) => {
+          const list = [...s.customFoods, { ...f, id, owner, source: 'своё' }];
+          setCustomFoods(list);
+          return { customFoods: list };
+        });
+        return id;
+      },
+      removeCustomFood: (id) =>
+        set((s) => {
+          const list = s.customFoods.filter((x) => x.id !== id);
+          setCustomFoods(list);
+          return { customFoods: list };
+        }),
 
       toggleBookmark: (slug, articleId) =>
         set((s) => ({ bookmarks: { ...s.bookmarks, [slug]: toggleInList(s.bookmarks[slug] ?? [], articleId) } })),
@@ -262,6 +284,6 @@ export const useStore = create<State>()(
           return { entries: { ...s.entries, [k]: (s.entries[k] ?? []).filter((x) => x.id !== id) } };
         }),
     }),
-    { name: STORE_KEY },
+    { name: STORE_KEY, onRehydrateStorage: () => (st) => { if (st) setCustomFoods(st.customFoods ?? []); } },
   ),
 );
